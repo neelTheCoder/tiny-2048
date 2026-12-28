@@ -37,6 +37,9 @@ One building block does have a golfed record: merging a single row takes [61 byt
 | Minimax, 4 deep | 71% | 100 | [Nie, Hou, and An, Stanford CS229](https://cs229.stanford.edu/proj2016/report/NieHouAn-AIPlays2048-report.pdf) |
 | Expectimax with snake weights, 4 deep, best version | 64% | 100 | same |
 | Reinforcement learning on three board features | 0.7% | 100 | same |
+| Expectimax, 2 to 8 deep | 79% | 100 | [NwobiaDavid](https://github.com/NwobiaDavid/2048-Algorithm-Comparison) |
+| Random playouts, 25 to 50 per move | 15% | 100 | same |
+| Evolved neural network | 0% | 100 | same |
 | Best entry in a MATLAB contest | over 70% | 1,000 | [MathWorks](https://blogs.mathworks.com/pick/2014/05/02/2048-algorithms/?from=en) |
 | Expectimax, 4 to 7 deep, three-part board score | 92.8% | 250 | [LK Forge](https://lkforge.com/games/2048/blog-how-the-ai-solver-works) |
 | Language model evolving its own scoring code | 5.3% | see paper | [arXiv 2510.20205](https://arxiv.org/html/2510.20205v1) |
@@ -51,7 +54,7 @@ One building block does have a golfed record: merging a single row takes [61 byt
 | nneonneo's 2048-ai | 2,048 and 4,096 in all 1,000 games | compiled C++ with lookup tables | [Randal Olson](https://www.randalolson.com/2015/04/27/artificial-intelligence-has-crushed-all-human-records-in-2048-heres-how-the-ai-pulled-it-off/) |
 | Multi-stage learning | 32,768 in 31.75% | large weight tables | [arXiv 1606.07374](https://arxiv.org/pdf/1606.07374) |
 
-There is also a video comparing three kinds of player, [I Built an AI that DESTROYS 2048](https://www.youtube.com/watch?v=Dpd7GfsYioA). Only its description could be read from here, and that gives no win rate.
+There is also a video comparing three kinds of player, [I Built an AI that DESTROYS 2048](https://www.youtube.com/watch?v=Dpd7GfsYioA). The video itself couldn't be watched from here. Its numbers come from the author's repository, which matches the shortened link in the description.
 
 These numbers come from each author's own tests, under their own rules and time limits. They are not a like-for-like ranking.
 

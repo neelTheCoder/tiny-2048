@@ -4,7 +4,8 @@
 #include <thread>
 #include <atomic>
 using namespace std; typedef uint64_t B; typedef uint16_t R; typedef double D;
-static R L[65536],LR[65536],A[65536],Z[65536]; static D E[4][65536]; static int DEP,PS,PATH;static D NN; static B SP=1;static int OV=0; static D GAM=1;
+static R L[65536],LR[65536],A[65536],Z[65536]; static D E[4][65536]; static int DEP,PS,PATH;static D NN; static B SP=1;static int OV=0;static const char*TAB=0; // TAB[n] = lookahead when n squares are empty
+ static D GAM=1;
 static R rev(int r){return (r>>12)|((r>>4)&0xF0)|((r<<4)&0xF00)|((r<<12)&0xF000);}
 static R slide(int r){int a[4],o[4]={0},n=0,c=0;for(int i=0;i<4;i++){a[i]=r>>4*i&15;if(a[i]){if(c&&o[n-1]==a[i]&&a[i]<15){o[n-1]++;c=0;}else{o[n++]=a[i];c=1;}}}return o[0]|o[1]<<4|o[2]<<8|o[3]<<12;}
 static R sloppy(int r,int up){ // move toward index 0 (up=0) or 3 (up=1), cells visited in ascending order, PS passes
@@ -23,15 +24,15 @@ static D best(B b,int d,int*bm){static const int O[4]={2,0,1,3};D r=bm?0:0;int g
 static int empt(B x){int k=0;for(int i=0;i<16;i++)k+=!(x>>4*i&15);return k;}
 static B spawn(B b,mt19937_64&g){int k=g()%empt(b);int v=g()%10?1:2;for(int i=0;i<16;i++)if(!(b>>(4*i)&15)&&!k--)return b|(B)v<<(4*i);return b;}
 static int top(B b){int mx=0;for(int j=0;j<16;j++)mx=max<int>(mx,b>>(4*j)&15);return mx;}
-int main(int ac,char**av){DEP=atoi(av[1]);PS=atoi(av[2]);NN=atof(av[3]);PATH=atoi(av[4]);string w=av[5];D ba=atof(av[6]);
+int main(int ac,char**av){DEP=atoi(av[1]);TAB=getenv("TAB");PS=atoi(av[2]);NN=atof(av[3]);PATH=atoi(av[4]);string w=av[5];D ba=atof(av[6]);
  for(int r=0;r<65536;r++){L[r]=slide(r);LR[rev(r)]=rev(L[r]);}
  for(int r=0;r<65536;r++){A[r]=sloppy(r,0);Z[r]=sloppy(r,1);if(getenv("EXACT")){A[r]=L[r];Z[r]=LR[r];}for(int y=0;y<4;y++){D s=0;for(int x=0;x<4;x++){int i=4*y+x;D v=r>>4*x&15?1<<(r>>4*x&15):0,q;
    if(w=="key")q=ba*(y+1)+x+1;else if(w=="key0")q=ba*y+x;else if(w=="pow")q=pow(ba,i);else if(w=="sq")q=pow(ba*y+x,2);else if(w=="ksq")q=pow(ba*(y+1)+x+1,2);else if(w=="kcu")q=pow(ba*(y+1)+x+1,3);else if(w=="kp4")q=pow(ba*(y+1)+x+1,4);else if(w[0]=='P'){D k=atof((getenv("K")?getenv("K"):"1"));q=pow(5*y+x+k,ba);}else if(w=="SH")q=pow(ba,5*y+x);else if(w=="v2"){q=ba*(y+1)+x+1;v*=v;}else q=0;s+=q*v;}E[y][r]=s;}}
- if(getenv("POS")){string l;while(getline(cin,l)){B b=strtoull(l.c_str(),0,16);int m;m=1;best(b,DEP,&m);printf("%d\n",m);}return 0;}
+ if(getenv("POS")){string l;while(getline(cin,l)){B b=strtoull(l.c_str(),0,16);int m;m=1;best(b,TAB?TAB[empt(b)]-'0':DEP,&m);printf("%d\n",m);}return 0;}
  if(getenv("OV"))OV=atoi(getenv("OV"));if(getenv("G"))GAM=atof(getenv("G"));if(getenv("SP4"))SP=2;
  int N=atoi(av[7]);uint64_t seed=ac>8?atoll(av[8]):1;int stop=getenv("STOP")?atoi(getenv("STOP")):12;
  atomic<int> ix{0};int hist[16]={0};atomic<long> mvs{0};mutex mu;auto t0=chrono::steady_clock::now();vector<thread> th;
- for(int t=0;t<4;t++)th.emplace_back([&]{int i;while((i=ix++)<N){mt19937_64 g(seed*1000003+i);B b=spawn(spawn(0,g),g);long n=0;while(1){int m;best(b,DEP,&m);if(m<0)for(int q=0;q<4;q++)if(mv(b,q,L,LR)!=b){m=q;break;}if(m<0)break;b=spawn(mv(b,m,L,LR),g);n++;if(top(b)>=stop)break;}
+ for(int t=0;t<4;t++)th.emplace_back([&]{int i;while((i=ix++)<N){mt19937_64 g(seed*1000003+i);B b=spawn(spawn(0,g),g);long n=0;while(1){int m;best(b,TAB?TAB[empt(b)]-'0':DEP,&m);if(m<0)for(int q=0;q<4;q++)if(mv(b,q,L,LR)!=b){m=q;break;}if(m<0)break;b=spawn(mv(b,m,L,LR),g);n++;if(top(b)>=stop)break;}
   lock_guard<mutex> l(mu);hist[top(b)]++;mvs+=n;}});
  for(auto&x:th)x.join();double T1=chrono::duration<double>(chrono::steady_clock::now()-t0).count();
  int q=0,w4=0,w1=0;for(int i=10;i<16;i++){w1+=hist[i];if(i>=11)q+=hist[i];if(i>=12)w4+=hist[i];}

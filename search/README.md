@@ -15,6 +15,6 @@ The arguments are lookahead, slide passes, divisor (0 means average), whether to
 
 `playouts.cpp` tests a random-playout player for comparison: `./playouts 100 15 600 20281228`.
 
-`TAB` sets the lookahead by the number of empty squares, from 0 to 16. `TAB=33322211100000000` is `player_248.py`.
+`TAB` sets the lookahead by the number of empty squares, from 0 to 16. `TAB=33322211100000000` is `player_249.py`.
 
 Practice runs used seeds 1, 7, 9, 31, 32, and 777. The seeds behind the published numbers were first used after the player was committed.

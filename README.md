@@ -21,6 +21,29 @@ No imports, no training, no stored weights.
 
 It's the smallest reliable 2048 player I could find, which isn't the same as a world record. [SURVEY.md](SURVEY.md) lists what already existed and where I couldn't look. If you can beat it, please do.
 
+## A stronger one in 249 bytes
+
+```python
+def f(b,d=0,*v):
+ e=d or 4-str(b).count(' 0')//3
+ for D in-5,-1,1,5:
+  c=b|{}
+  for p in[*b]*3:
+   if c.get(p+D)in(0,c[p]):c[p+D]+=c[p];c[p]=0
+  v+=(c!=b and sum(p*p*c[p]or 1<e and f(c|{p:2},e-1)/str(c).count(' 0')for p in c),D),
+ return max(v)[d<1]
+```
+
+It wins more and takes less than half the time per move. When the board is nearly empty there's little to work out, so it looks one round ahead or less. When the board is crowded it looks three rounds ahead.
+
+| Player | Bytes | Reached 2048 | Games | Time per move |
+|---|---|---|---|---|
+| `player.py` | 213 | 90.5% | 10,000 | about 15 ms |
+| **`player_249.py`** | **249** | **93.2%** (92.9% to 93.5%) | 20,000 | about 6 ms |
+| `player.py` with `d=3` and `d>2` | 213 | 94.5% (93.8% to 95.1%) | 5,000 | about 325 ms |
+
+These games were played by the C++ copy. The Python file itself won 926 of 1,000 unseen games: 92.6% (95% interval 90.8% to 94.1%).
+
 ## Try it
 
 You need Python 3.9 or later.
@@ -30,7 +53,7 @@ python watch.py                  # watch one game in the terminal
 python evaluate.py --games 20    # play 20 games and count the wins
 ```
 
-Each move takes about 20 thousandths of a second.
+Each move takes about 15 thousandths of a second. Add `--player player_249.py` to test the stronger one.
 
 ## What the 213 bytes do
 
@@ -75,10 +98,11 @@ All on unseen games, from [results/ladder.csv](results/ladder.csv):
 
 ## How it was tested
 
-About 500 designs were compared on practice games. The player was then committed, and only after that were the final games run. Their seeds are in [results/final_python.csv](results/final_python.csv), so anyone can replay them:
+About 500 designs were compared on practice games. The player was then committed, and only after that were the final games run. The 249-byte player was found later and tested the same way, on new seeds. All the Python games are listed in [results/](results), so anyone can replay them:
 
 ```
 python evaluate.py --games 400 --tag final
+python evaluate.py --player player_249.py --games 1000 --tag final249
 ```
 
 [search/](search) holds the C++ used for the search, and [check.py](check.py) confirms that the copy and `player.py` agree on 3,000 boards from real games.

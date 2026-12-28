@@ -44,6 +44,20 @@ One building block does have a golfed record: merging a single row takes [61 byt
 | Expectimax, 4 to 7 deep, three-part board score | 92.8% | 250 | [LK Forge](https://lkforge.com/games/2048/blog-how-the-ai-solver-works) |
 | Language model evolving its own scoring code | 5.3% | see paper | [arXiv 2510.20205](https://arxiv.org/html/2510.20205v1) |
 
+## Size against win rate
+
+Of eight repositories opened to measure their code, these had both a published win rate and a clear main file.
+
+| Player | Main player file | Reaches 2048 |
+|---|---|---|
+| [nneonneo](https://github.com/nneonneo/2048-ai) | 15,746 bytes, C++ | [all 1,000 games](https://www.randalolson.com/2015/04/27/artificial-intelligence-has-crushed-all-human-records-in-2048-heres-how-the-ai-pulled-it-off/) |
+| [LK Forge](https://github.com/lucian-devops/2048-ai-solver) | 9,909 bytes, JavaScript | [92.8% of 250 games](https://lkforge.com/games/2048/blog-how-the-ai-solver-works) |
+| [ronzil](https://github.com/ronzil/2048-AI) | 2,206 bytes plus its game code, JavaScript | 80% |
+| `player_249.py` here | 249 bytes, Python | 93.2% of 20,000 games |
+| `player.py` here | 213 bytes, Python | 90.5% of 10,000 games |
+
+These are ordinary source files with comments. Their authors weren't trying to be small.
+
 ## The strongest players
 
 | Player | Result | What it needs | Source |

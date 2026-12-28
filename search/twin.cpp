@@ -25,8 +25,8 @@ static B spawn(B b,mt19937_64&g){int k=g()%empt(b);int v=g()%10?1:2;for(int i=0;
 static int top(B b){int mx=0;for(int j=0;j<16;j++)mx=max<int>(mx,b>>(4*j)&15);return mx;}
 int main(int ac,char**av){DEP=atoi(av[1]);PS=atoi(av[2]);NN=atof(av[3]);PATH=atoi(av[4]);string w=av[5];D ba=atof(av[6]);
  for(int r=0;r<65536;r++){L[r]=slide(r);LR[rev(r)]=rev(L[r]);}
- for(int r=0;r<65536;r++){A[r]=sloppy(r,0);Z[r]=sloppy(r,1);for(int y=0;y<4;y++){D s=0;for(int x=0;x<4;x++){int i=4*y+x;D v=r>>4*x&15?1<<(r>>4*x&15):0,q;
-   if(w=="key")q=ba*(y+1)+x+1;else if(w=="key0")q=ba*y+x;else if(w=="pow")q=pow(ba,i);else if(w=="sq")q=pow(ba*y+x,2);else if(w=="ksq")q=pow(ba*(y+1)+x+1,2);else if(w=="kcu")q=pow(ba*(y+1)+x+1,3);else if(w=="kp4")q=pow(ba*(y+1)+x+1,4);else if(w[0]=='P'){D k=atof(getenv("K"));q=pow(5*y+x+k,ba);}else if(w=="SH")q=pow(ba,5*y+x);else if(w=="v2"){q=ba*(y+1)+x+1;v*=v;}else q=0;s+=q*v;}E[y][r]=s;}}
+ for(int r=0;r<65536;r++){A[r]=sloppy(r,0);Z[r]=sloppy(r,1);if(getenv("EXACT")){A[r]=L[r];Z[r]=LR[r];}for(int y=0;y<4;y++){D s=0;for(int x=0;x<4;x++){int i=4*y+x;D v=r>>4*x&15?1<<(r>>4*x&15):0,q;
+   if(w=="key")q=ba*(y+1)+x+1;else if(w=="key0")q=ba*y+x;else if(w=="pow")q=pow(ba,i);else if(w=="sq")q=pow(ba*y+x,2);else if(w=="ksq")q=pow(ba*(y+1)+x+1,2);else if(w=="kcu")q=pow(ba*(y+1)+x+1,3);else if(w=="kp4")q=pow(ba*(y+1)+x+1,4);else if(w[0]=='P'){D k=atof((getenv("K")?getenv("K"):"1"));q=pow(5*y+x+k,ba);}else if(w=="SH")q=pow(ba,5*y+x);else if(w=="v2"){q=ba*(y+1)+x+1;v*=v;}else q=0;s+=q*v;}E[y][r]=s;}}
  if(getenv("POS")){string l;while(getline(cin,l)){B b=strtoull(l.c_str(),0,16);int m;m=1;best(b,DEP,&m);printf("%d\n",m);}return 0;}
  if(getenv("OV"))OV=atoi(getenv("OV"));if(getenv("G"))GAM=atof(getenv("G"));if(getenv("SP4"))SP=2;
  int N=atoi(av[7]);uint64_t seed=ac>8?atoll(av[8]):1;int stop=getenv("STOP")?atoi(getenv("STOP")):12;

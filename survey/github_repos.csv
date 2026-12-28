@@ -1,0 +1,1553 @@
+repo,stars,language,repo_size_kb,last_push,description
+nneonneo/2048-ai,1225,Python,156,2026-03-18,AI for the 2048 game
+xwjdsh/2048-ai,318,Go,490,2019-12-10,An simple AI for the 2048 game.
+navjindervirdee/2048-deep-reinforcement-learning,224,Jupyter Notebook,38119,2018-09-19,Trained A Convolutional Neural Network To Play 2048 using Deep-Reinforcement Learning
+FelixNeutatz/2048_M-A-Star,200,Java,60,2016-10-30,2048 solver
+game-difficulty/2048EndgameTablebase,168,C++,81369,2026-10-17,SOTA 2048 AI (65536 success rate 8.4%；32768 86%) and table generator
+opendilab/DI-1024,158,Python,1125,2024-07-23,1024 + 深度强化学习（Deep Reinforcement Learning + 1024 Game/ 2048 Game)
+duducheng/2048-api,127,Jupyter Notebook,2179,2025-04-18,Educational API for developing ML (imitation learning or reinforcement learning) agents to play game 2048
+codeyam-ai/Sui8192,97,JavaScript,18811,2023-10-04,A fully on-chain version of the popular 2048 game. Built on Sui by Ethos.
+aszczepanski/2048,90,C++,1425,2017-03-04,2048 AI
+FelipeMarcelino/2048-Gym,88,Python,539537,2022-11-21,This projects aims to use reinforcement learning algorithms to play the game 2048. 
+kcwu/2048-python,79,Python,148,2020-06-25,2048 ai in python
+rgal/gym-2048,78,Python,398,2026-12-26,Open AI gym environment for the game 2048
+Jonathan-Greve/AstrilVPN_2048_solver,74,Python,51,2023-10-09,Python code for automatically solving the AstrillVPN 2048 minigame.
+datumbox/Game-2048-AI-Solver,73,Java,204,2014-05-05,Implementation of Game 2048 with an Artificial Intelligence Solver written in JAVA. 
+macroxue/2048-ai,69,C++,9586,2023-08-01,"A strong AI for the popular 2048 game. It reaches the 65536 tile 3% of the time, without undos."
+aj-r/2048-AI,65,CSS,884,2014-12-20,An AI that plays 2048
+Code-Bullet/2048-AI,56,Processing,4,2020-08-02,Using a look ahead algorithm I create an AI to play 2048
+gaberomualdo/2048-monte-carlo-ai,54,JavaScript,3878,2022-12-06,A Monte-Carlo based AI to beat 2048
+georgwiese/2048-rl,53,Python,6118,2018-06-17,2048 Reinforcement Learning
+jdleesmiller/twenty48,53,C++,9732,2025-07-25,Research code for solvers and models of the game of 2048
+Nicola17/term2048-AI,51,Python,41,2025-01-13,2048 in your terminal with an Artificial Intelligence
+booirror/game-2048,44,C++,4646,2015-06-07,"My 2048, a number puzzle with AI, writes in C++11,by using Cocos2d-x3.x"
+YangRui2015/2048_env,40,Python,3298,2022-05-27,2048 environment for Reinforcement Learning and DQN algorithm
+mmcenta/left-shift,36,Python,169490,2023-03-25,Using deep reinforcement learning to tackle the game 2048.
+qpwoeirut/2048-solver,35,C++,1445501,2023-03-20,A set of AIs for the 2048 tile-merging game. Includes an expectimax strategy that reaches 16384 with 34.6% success and an ML model trained with temporal differe
+ziap/2048-ai,32,Zig,1563,2026-12-11,2048 AI with WebAssembly
+thomasahle/mcts-2048,30,Java,44,2020-05-24,A Monte Carlo Tree Search AI for the game 2048
+moporgic/TDL2048,29,C++,2038,2025-09-29,The Most Efficient Temporal Difference Learning Framework for 2048
+SergioIommi/DQN-2048,29,Python,21625,2018-08-12,Deep Reinforcement Learning to Play 2048 (with Keras)
+LeeYiyuan/2048ai,25,CSS,1400,2020-04-30,A 2048 AI based on Expectimax
+SrinidhiRaghavan/AI-2048-Puzzle,24,Python,21,2017-07-14,2048 puzzle using minimax algorithm 
+zongzhengli/2048-bot,21,JavaScript,30,2017-08-04,Bot for 2048 web game
+mszubert/2048,20,Java,70816,2015-01-13,N-Tuple Networks for the Game 2048
+Underflow/reinforcement-2048,20,Python,356,2014-03-25,A reinforcement learning algorithm for the 2048 game
+Naruil/2048-AI,19,C,126,2014-03-21,Smart 2048 AI that can reach the 8192 block
+TheoKanning/2048-Python-Bot,19,Python,6,2020-06-19,A 2048 Bot written in Python using an adversarial search algorithm. Uses screen grabbing to determine the game state and a basic tree search to calculate moves.
+darksidecat/telegram-2048-bot,18,Python,81,2021-12-25,
+vpn1997/2048-Ai,18,Python,671,2018-04-15,Bot playing 2048
+MaartenBaert/2048-ai-emscripten,17,JavaScript,2344,2014-05-29,Expectimax AI for the game 2048
+Crazy-Marvin/2048TelegramBot,16,CSS,340,2026-01-13,2048 Telegram Bot
+moporgic/TDL2048-Demo,16,Python,164,2024-05-10,Temporal Difference Learning for the Game of 2048 (Demo)
+helgefmi/c2048,15,C,122,2014-03-12,A wicked fast 2048 game engine with AI
+lucasvenez/2048AI,15,JavaScript,10,2022-10-24,Simple Artificial Intelligence to solve the 2048 game.
+WuDi-ZhanShen/AI-2048,15,Java,155,2026-05-01,一个100KB的内置强大AI的安卓2048小游戏。每秒5次移动的情况下，AI有94%概率合成16384。A 100KB android 2048 game with a powerful AI !!!
+c4fsharp/Dojo-Canopy-2048,13,F#,20,2018-11-08,"Create a simple bot to play the game ""2048"", using the web testing framework Canopy!"
+dsgiitr/rl_2048,13,Jupyter Notebook,2614,2021-10-03,Implementation of Deep Q-network to play the game 2048 using Keras.
+272437543/DQN_2048,12,Python,360,2021-02-11,DQN play <2048> game
+kcwu/2048-c,12,C++,220,2014-07-30,2048 ai in C
+ov3y/2048-AI,12,-,1,2016-01-23,
+gil9red/2048_bot,11,Python,3384,2024-02-10,Game 2048 bot
+Honkl/general-ai,11,Python,290656,2017-07-14,"General artificial intelligence for game playing. Using evolutionary techniques learning networks and reinforcement methods. Experimenting with games 2048, Mari"
+nathom/solve2048,11,JavaScript,620,2025-03-28,Solving 2048
+tsangwpx/ml2048,10,Jupyter Notebook,5787,2024-09-17,Yet another 2048 in reinforcement learning
+codetiger/MachineLearning-2048,9,Python,4297,2017-07-24,AI player for 2048 game using Machine Learning concepts
+goldengrape/2048,9,Matlab,121,2014-03-23,solve 2048 game
+j201/2048-ai,9,JavaScript,37,2016-04-01,Now your computer can lose for you!
+lesaun/2048-expectimax-ai,9,Python,6,2022-04-20,2048 game solved with Expectimax
+martin-xia0/2048_Planning,9,Jupyter Notebook,135,2019-11-28,"2048 Agent using Monte Carlo method, can reach 4096 "
+rcbyron/2048-ai,9,Python,98,2016-10-23,Artificial intelligence for 2048 game
+thethclup/2048-RIFT,9,TypeScript,234,2026-11-15,"2048 RIFT is a high-performance AI Agent specialized in 2048 Rift mechanics, real-time automation, dimension management, competitive optimization, and ecosystem"
+wjaskowski/mastering-2048,9,Java,50976,2017-03-04,An efficient reinforcement learning algorithm for learning a strategy for game 2048
+FelipeMarcelino/2048-DDQN-PER-Reinforcement-Learning,8,Python,196,2018-09-22,This project aims apply Dueling Deep Q Learning with Prioritized experience to play game 2048
+kairess/2048_expectimax_ai,8,Python,2,2018-11-25,AI Plays 2048 Game using Expectimax Algorithm
+Kulbear/endless-2048,8,Python,257,2018-03-11,[WIP] Aim to build an AI player for the 2048 game with a remarkable winning rate.
+mllobet/gym-2048,8,Python,8,2018-05-25,2048 Open-Ai gym environment
+qwert12500/2048_rl,8,Jupyter Notebook,79,2022-06-10,Reinforcement Learning Model playing 2048
+QYHcrossover/dqn2048,8,Python,14154,2020-07-07,dqn for 2048 大三下大作业，项目情况请戳右边链接👉
+Rtwotwo/Python-2048,8,Python,97235,2025-03-15,"This program mainly designs the player mode and AI mode of Python 2048. The AI mode mainly uses the Alpha-Beta pruning algorithm to implement the 2048 game, bri"
+alanhyue/RL-2048-with-n-tuple-network,7,Python,5262,2023-04-23,N-Tuple Networks for the Game 2048 in Python
+AnnyTerfect/MCTS-2048,7,Python,5,2021-05-26,An AI program for 2048 game based on Monte Carlo Tree Search Algorithm.
+Atarity/2048-solver-bot,7,Python,403,2015-08-02,Python bot for 2048 puzzle game. Cause bot do it better than myself
+enzifiri/Ethos2048-Sui-Game-Bot,7,-,18,2023-01-14,2048 Oyunu için robot. 
+joseferben/clj-2048-ai,7,Clojure,349,2018-11-08,Solving 2048 using expectimax and Clojure.
+META-DREAMER/Swift-2048-AI,7,Swift,39,2017-04-03,WWDC 2017 Submission
+Na2SO4-7258/DQN_2048,7,Python,376,2025-08-09,用DQN训练2048
+paradite/2048,7,JavaScript,3148,2023-01-06,:two: 2048 game with an auto solver
+pmarantis/2048-game-gym-custom-Env-for-maskable-PPO,7,Python,265,2023-03-10,This repo includes a basic version of the 2048 game and a custom open ai gym env using the Maskable PPO algorithm from stablebaselines3contrib
+ronzil/2048AI-AllClones,7,CSS,254,2022-04-30,a general 2048 AI for many 2048 clones at once. created as a bookmarklet
+sameetandpotatoes/2048AI,7,Java,908,2015-01-02,Java AI that solves 2048 consecutively.
+shahsahilj/2048,7,Python,8,2016-07-03,Minimax algorithm for 2048 game
+Shilun-Allan-Li/2048-reinforcement_learning,7,Python,10,2020-06-16,
+aju22/DQN-2048,6,Python,116215,2022-10-03,Implementation of Deep Q-network to play game 2048 using Tensorflow2.0/Keras and PyGame
+Alex13832/2048-bot,6,Python,50560,2023-10-18,Solve the 2048 with traditional AI :robot:
+CGI-LAB/Taiwan_Bot_Tournament_2048,6,C++,232,2015-07-17,
+FabDevGit/2048,6,Python,11,2022-06-21,2048 Monte-Carlo bot
+GrantStenger/2048-Reinforcement-Learning,6,Python,48,2022-01-26,AI that uses Deep Q-Learning to play 2048. Also playable in console for humans.
+hemilpanchiwala/2048-AI-Solver,6,Java,467,2020-05-30,🎮 An Artificial Intelligence Solver for 2048 Game.
+lazuxd/playing-2048-with-minimax,6,Jupyter Notebook,6995,2022-07-20,This project implements an AI that plays the 2048 game by using the minimax algorithm and selenium webdriver for interacting with a web version of the game.
+LingXi9374/LingXis-2048-game,6,Kotlin,25763,2025-10-06,The 2048 mini game written with the assistance of Gemini AI
+nikhilsaldanha/2048AI,6,Python,11,2016-10-14,Play 2048 in your terminal or sit back and let the AI solve it.
+yytdfc/DQN-2048,6,Python,14,2018-06-19,AI for 2048 use reinforcement learning
+Zager-Zhang/2048-AI-Python,6,Python,244,2024-06-09,2048game-AI
+AlexFigas/2048-ai,5,Python,70,2024-08-19,
+ARCJ137442/jev-2048,5,TypeScript,319,2026-09-21,"An instrumented 2048 web lab where every move is a Jev (TypeSafe AI System One) Choice, with no heuristic fallback | 用 Jev 决策模型驱动每一步的 2048 网页实验台，概率、置信度、延迟与成本全部摊"
+balta2ar/2048bot,5,JavaScript,120,2014-03-11,A simple and stupid bot for 2048 game (http://gabrielecirulli.github.io/2048/)
+Benricheson101/discord-2048,5,Rust,26,2024-08-16,2048 as a Discord bot!
+bowass/2048-DQN-Agent,5,Jupyter Notebook,34025,2023-05-08,RL DQN Agent for 2048
+ccxyChuzhong/Ultra-Optimized-2048-AI-Assistant,5,JavaScript,36,2025-07-07,超级优化版 2048 AI 智能助手
+chrisvander/2048-Expectimax,5,C++,14,2022-01-25,"A 2048 AI, written in C++ using an ASCII interface and the Expectimax algorithm."
+dcastro/twenty48,5,Haskell,625,2026-02-26,"An AI for the 2048 game using minimax and alpha-beta pruning, as described by John Hughes in the paper ""Why Functional Programming Matters"".  The AI was written"
+devindkim/2048_AI,5,Python,562,2017-04-24,AI that uses genetic algorithms to beat the game 2048
+Dryhz/8192-Liquid-Glass,5,JavaScript,41140,2025-10-04,"8192Game (2048 Game), Liquid Glass, Expectimax"
+hlongng2002241/2048,5,Python,2703,2021-12-28,2048 AI
+kennedymj97/2048-AI,5,Rust,12,2021-01-22,
+MathiasStokholm/Kt2048,5,Kotlin,86,2015-12-01,"AI for the 2048 game, implemented in Kotlin"
+MaxWolf-01/2048JavaFx-Bot,5,Java,251,2021-10-16,"2048-Game in JavaFx, including a bot which gets to 4096 most of the time."
+mmiermans/solver2048,5,C,1332,2026-09-02,Bitboard AI for the game 2048.
+NimaMemari/Final_Project_2048,5,C,568,2025-07-16,"2048 puzzle game built in C featuring dynamic board size, undo/redo, autoplay bot, and a Raylib-powered GUI."
+yzhang793/auto2048,5,Java,357,2018-01-13,A very simple AI program used to play the game 2048 automatically
+acrantel/2048,4,Processing,285,2019-05-23,"solve 2048, a popular tile-merging game"
+AlexRivasMachin/2048AI,4,TypeScript,3132,2024-09-11,2048Game with AI
+amantinband/2048-bot,4,Python,6231,2020-02-16,
+bh0717-dev/2048_bot,4,-,0,2022-09-21,
+cjpearson/2048-AI-iOS,4,C++,160,2014-05-28,
+dark526progamer2/2048-bot,4,-,5,2022-01-26,this is a bot for 2048 the classic game 
+ericwang1409/taiyo-solver,4,Python,17214,2023-11-11,2048/Tetris hybrid game and ML model trained on the game with deep reinforcement learning.
+ethanhusband/2048bot,4,C++,744,2024-01-30,"High-performing Python/CPP 2048 bot which employs expectimax trees, bitboards and fast matrix algorithms"
+FlyingBird95/2048-in-python,4,Python,50345,2018-02-06,Python implementation for the 2048 Game. The game learns itself by using Reinforcement Learning
+jiangyangzhou/2048,4,Python,955,2021-09-28,3 Implements of solving 2048 with monte carlo method (cuda & python & c++)
+Mimocake/AI-learns-to-play-2048,4,C++,2450,2023-07-21,
+mrTSB/2048-reinforcement-learning,4,Jupyter Notebook,7270,2025-06-09,
+muonium-ai/simplegames,4,Python,9433,2026-12-27,"my favourite games coded using AI tools in python with pygame, starting with 2048, minesweeper"
+NathanWine/2048-AI-Solvers,4,C++,89,2021-09-26,Collection of AI algorithms to solve/optimize 2048 games.
+paxbun/2048_bot,4,Python,24,2019-09-10,2048 Bot using Reinforcement Learning
+ponyo877/autoplay-2048,4,TypeScript,645,2026-05-04,A browser-only demo where a pre-trained N-Tuple Network agent plays 2048 on its own
+R2bEEaton/Discord-2048,4,Python,18,2019-06-29,A discord bot made in python for the game 2048.
+radian-software/2048,4,Java,57,2022-05-08,Command-line and graphical implementations of 2048 game and solvers.
+shuding/-2048,4,JavaScript,396,2014-03-20,Reverse 2048 with AI.
+tnmichael309/2048AI,4,C++,27,2017-10-23,My RL Project (2048 World Record + IEEE TCIAIG Journal Source Code)
+VasilisAndritsoudis/2048-dqn,4,Python,6267,2023-03-20,
+wangyuanchuan2022/2048python,4,Python,15191,2024-06-08,the most similar python version of popular game 2048 and autoplay
+youwayx/2048-ql,4,Python,18,2016-03-20,2048 Q-Learning AI
+zhangjw-THU/AI-2048,4,Python,355,2019-06-26,人工智能导论，搜索大作业；2048AI
+ziap/2048-tdl,4,HTML,232,2026-01-14,Temporal difference learning for 2048
+AdnanZahid/TwoZeroFourEight,3,Swift,254,2017-12-13,A stochastic decision tree based 2048 AI written in Swift
+AgapFelg/Telegram-Bot-2048-Game-TG-WebApp,3,Python,3342,2025-09-06,Bot for playing in 2048 in Telegram with inline-buttons or web application / Бот для игры в 2048 в Телеграмме с инлайн-кнопками или через веб-приложение
+alexbaucom17/AI2048,3,Python,480465,2019-10-19,AI learns to play 2048 via neural network and genetic learning
+AMMIROSOH/jev-2048-selenium,3,Python,30,2026-09-25,"Selenium 2048 player powered by expectimax search and TypeSafe Jev, with portrait FFmpeg recording."
+angelworm/2048ai,3,C++,256,2014-06-08,Genetic Proggraming 2048 AI Generator and 2048 AI
+AnthonyCusi/ultimate-2048,3,Jupyter Notebook,6804,2025-03-13,A comparison of reinforcement learning algorithms for the game 2048.
+Avedati/AI2048,3,C++,35,2019-09-27,"This project is a Pure Monte Carlo Tree Search algorithm playing 2048, written in C++ using the SFML library. I wrote this project to test my programming skills"
+avgupta456/2048-solver,3,Rust,3333,2022-12-15,"🤖 2048 AI that reaches the 16,384 Tile"
+birk5437/bitcoin_2048_bot,3,JavaScript,148,2017-03-04,Modified the bitcoin2048 chrome extension to be fully automated.
+Chr0nixz/2048-ai-python,3,JavaScript,595,2025-06-12,人工智能程序设计课程期末大作业
+Continue7777/ReinforcementLearning_2048,3,Jupyter Notebook,66008,2019-12-09,
+DataByteNITT/2048-AI,3,CSS,529,2017-03-25,This is the reinforcement learning based AI on the popular 2048 game. 
+eligrealish/Tensorflow-Deep-Reinforcement-Learning,3,Jupyter Notebook,3340,2021-11-02,Created intelligent agent for game 2048 using deep learning.
+elvisyjlin/2048-rl,3,Python,8,2018-03-28,2048 Reinforcement Learning
+Eppie/2048,3,Python,19,2016-06-28,A Python implementation for the game 2048. Includes simple AI with analyses.
+erensh27/2048-AI,3,HTML,39,2026-06-28,"A lightning-fast, Expectimax-based AI that plays 2048 autonomously."
+FelixStaff/Neuro-2048_Genetic,3,Processing,8,2022-05-12,an Ai that laern to play 2048 with genetic algorithms and neural networks
+GaZ3ll3/2048-console-ai,3,C++,240,2014-07-21,A combination of mevdschee/2048.c and nneonneo/2048-ai
+gbPagano/2048-game-with-interface-and-a.i,3,Python,119,2022-05-07,Jogo 2048 em Pygame com algoritmo de Monte-Carlo
+gdelazzari/2048Solver,3,Haskell,89,2022-10-10,Very simple solver for 2048 written in Haskell.
+GeiduanLiu/2048DQN,3,Python,45,2022-01-07,
+gjdanis/2048,3,Python,7,2016-10-01,A Python 2048 game and AI 
+go2sea/2048AI,3,Java,6,2017-04-27,Java实现的PC版2048游戏AI. Alpha-Beta树，minimax算法.
+gogsbread/2048-Assist,3,C#,762,2015-08-15,Artificial intelligence game solver for the popular 2048 game. Gets 2048 99.99% of the time with just a simple utility function.
+grapefruit623/Monte_carlo_tree_2048,3,Python,21,2017-01-29,Iimplement Monte Carlo tree search to solve 2048 game
+haile1501/2048-AI,3,JavaScript,1665,2022-07-06,
+handeveloper1/PythonBot-2048---with-Python,3,Python,13,2025-04-09,PythonBot-2048
+hczhcz/20sb,3,Python,132,2014-03-14,"A bot for the ""2048"""
+heyslide/emoji2048,3,JavaScript,20,2019-02-03,A Twitter bot that plays 2048 with user input
+humabilgin/2048-Game-With-Expectimax-Algorithm,3,Python,10,2021-07-30,
+jiaruonan/2048-rl,3,Python,147,2023-05-26,2048 Env and DQN
+kouheiszk/2048-solver,3,JavaScript,152,2014-05-10,2048-solver
+Lin775533/2048AI-with-LabVIEW,3,LabVIEW,167223,2024-11-09,"An AI-powered 2048 game implementation using Expectiminimax algorithm for optimal move prediction, featuring a LabVIEW interface for visualization and a compreh"
+lucian-devops/2048-ai-solver,3,JavaScript,23,2026-10-20,Expectimax AI solver for 2048 — reaches the 2048 tile in ~70% of games. The engine behind LK Forge's browser autoplay.
+MartinSeeler/2048-solver,3,Java,176,2014-03-29,A java tool to beat this fucking adictive game!
+Motya83/2048AI,3,C#,708,2014-07-13,2048 C# AI implementation
+ntung110/2048_AI,3,Python,18,2024-07-20,An AI that plays the game 2048 using the Minimax algorithm
+popovitsj/2048-haskell,3,Haskell,132,2014-04-09,A 2048 solver in Haskell
+rafalcieslak/2048bot,3,C++,148,2014-04-05,A simple AI bot that plays 2048.
+Rippp/2048-Bot,3,Python,6,2018-10-09,A bot designed to learn the basics of AI and game theory. 
+sebastian318se/2048,3,Python,114,2026-02-14,2048 Python clone with custom Expectimax AI algorithm and Tkinter GUI
+SegmentationFault11/simulate2048,3,CSS,351,2016-12-17,Attempts to simulate the 2048 game played by an AI
+silverstar194/2048-ai-monte-carlo,3,Java,39091,2017-01-03,AI to play 2048 based on Monte Carlo Algorithm
+smurakami/2048-solver,3,JavaScript,164,2014-04-09,solve 2048 automatically
+sparkai-ca/2048-Game-using-Alpha-Beta-Pruning,3,Python,5,2020-05-23,An AI code deciding best move traversing the tree of a given depth for best results of 2048 game.
+srajangarg/2048-console-solver,3,C++,9,2018-10-13,
+ss-Zhong/2048-Robot,3,Python,34537,2025-09-17,Play the game 2048 using a Deep Q-Network (DQN) agent.
+ssoudan/ai2048,3,Clojure,256,2014-04-15,ai for 2048 in clojure
+SterlingHS/2048-2023,3,Python,31,2023-05-26,HS project to emulate and solve 2048 game
+tiancode/2048-AI,3,C++,6860,2026-05-30,2048 with AI
+TiltMeSenpai/2048AI,3,Python,152,2014-04-05,AI platform for 2048 using Selenium
+TomEccles/2048bot,3,C#,6500,2014-04-19,
+tomoT222/2048-AI,3,C++,68,2023-03-23,
+Uditgulati/2048-Bot,3,Python,147,2018-05-23,A python based bot that plays 2048 game and is based on expectimax Algorithm and some heuristics.
+unleex/2048-solver,3,Python,48,2024-07-17,This solver works with any 2048. Just open the game and it will solve it!
+vbarrielle/ai2048,3,OCaml,23,2017-05-21,A toy solver for the 2048 game in OCaml
+vepo/2048-solver,3,Python,9,2017-10-16,2048 player implementation
+wonliao/2048_AI,3,JavaScript,216,2014-04-14,用 AI 玩 2048
+xiaoxu4452/2048-AI-Software---Meter-2048-Auto,3,C++,3038,2026-10-20,"A 2048 game created using the SFML library, which includes three sizes: 4x4, 3x3, and 5x5. The 2048 AI in it is based on the 2048 algorithm by Zaip."
+ZhengKeli/AI2048,3,Python,575,2018-11-25,An AI for playing game 2048.
+01arcticfox/Liu-2048-ai,2,C++,940,2026-12-04,"2048 solver: C++ expectimax engine, WebAssembly browser build with Web Workers"
+Abhinav-Janga/2048,2,-,9839,2026-04-06,This is an ai implementation on the classic game 2048
+adityaras/2048-Solver-using-TD-Learning,2,Jupyter Notebook,373,2021-04-15,RL Final Project :
+and1hof/Expectimax-2048-AI,2,JavaScript,297,2015-12-15,An artificial intelligence agent that can beat the game 2048 by performing expectation over possible tile spawns.
+Andruida/2048bot,2,Python,31,2021-05-07,
+ardalann/2048-ai-node,2,JavaScript,1084,2021-08-03,AI for the 2048 game using Node
+arshsab/2048-ai,2,Go,172,2015-02-04,
+aveni/2048-java,2,Java,4,2016-12-30,"Java implementation of the popular block game, 2048. Includes CLI for manual play and framework for testing AI strategies."
+bhaubhau/2048ReinforcementLearning,2,HTML,40,2019-08-11,
+BooleanCube/2048-AI,2,Python,17,2023-04-12,Monte Carlo Tree Search Algorithm used to solve 2048 puzzles.
+brianmahove/2048-game-ai-bot,2,Python,1,2025-07-12,
+brunofonseca157/AI-2048,2,C,1058,2021-05-10,A Simple Artificial Intelligence and a Monte Carlo Algorithm for the 2048 game.
+cgilbert250/CSPostBot2048,2,Python,3,2020-09-01,Code for my image posting twitter bot (https://twitter.com/Science2048)
+chiro/parrot,2,Go,152,2014-05-14,My 2048 AI written in Go.
+codeyam-ai/2048-demo,2,JavaScript,21100,2023-01-25,
+curiousleo/2to11,2,Haskell,156,2014-07-12,2048 AI
+czf456789/2048-with-ReinforcementLearning,2,Python,44779,2022-12-16,用强化学习玩2048
+Danielkim002/2048-With-Ai,2,Python,4573,2023-02-19,
+danpush/2048-bot,2,JavaScript,27,2019-12-30,A bot that plays the 2048 game for you
+darkKnight386/2048-ai-solver,2,JavaScript,82,2026-09-14,
+daviddwlee84/ReinforcementLearning2048,2,Python,234,2018-12-29,An AI BOT playing game 2048 by using reinforcement learning
+dee-tee/2048-AI,2,Python,6,2020-06-01,Computer playing the classic game of 2048.
+DeeChael/LetsPlay2048,2,Python,70,2022-08-22,A KOOK (Original Kaiheila) bot can play 2048
+DenBrun/2048-ai,2,JavaScript,48,2023-06-02,"Monte Carlo Tree Search-powered implementation of 2048 game, that plays the game autonomously, aiming to achieve the highest score."
+dev-hints/2048-Nexus,2,Python,1270,2026-04-28,"A production-grade 2048 desktop game built with Python and PyQt6, featuring multiple game modes, AI play, audio, themes, settings, and leaderboards."
+drmingdrmer/2048bot,2,JavaScript,87,2020-01-13,
+EdoardoCaproni/2048,2,Python,38785,2026-11-13,Study on the game 2048 through Dynamic Programming and Reinforcement Learning
+EelaiWind/2048,2,C,140,2015-04-10,2048 AI robot
+EndlessPixel/2048-AI-Game,2,JavaScript,49,2026-01-24,一款基于经典2048游戏开发的AI增强版本，内置智能算法自动玩游戏，具有美观的界面和强大的AI功能。
+eshirazi/2048-bot,2,Python,20,2020-09-27,
+ESultanik/2048-clai,2,C++,248,2014-07-09,"A high performance C++ clone of the popular game 2048, with an ncurses interface and AI gameplaying."
+EthanPeng-2048/MemoChat,2,Python,46,2026-04-06,"A local AI chat system with persistent memory, powered by llama.cpp. It lets conversations remember important details across sessions using structured memory ma"
+EvolutionzXD/DQN-2048-using-C-,2,C++,10870,2026-11-25,C++ để cài đặt mạng neuron và traning mạng
+fee-mendes/g2048,2,Rust,4019,2026-12-03,A 2048 AI model with ScyllaDB
+FelixLeChat/2048-AI-Csharp,2,C#,1369,2016-04-14,Implementation of AI to play the 2048 game with Reinforcement Learning in training mode and visual game.
+fernaper/Game-2048-AI,2,Python,14331,2018-10-21,This is a Neural Network created with tflearn that can play the 2048 Game.
+flateon/2048-AI,2,Python,6282,2022-05-03,A Python AI for 2048 game based on expectimax optimization
+gkiavash/reinforcement-learning-2048-game,2,Python,2,2022-08-02,Q Learning for 2048 game
+HAN-oQo/RL_for_2048,2,Python,63116,2023-05-06,Reinforcement Learning algorithms for playing 2048
+harry101491/AI_Bot_for_2048,2,JavaScript,282,2017-07-07,"An Artificial Intelligence Bot Implementing Random, Greedy, Expectimax, Q-Learning and Monte Carlo algorithms to analyze the best Algorithm for the Game 2048."
+helpingstar/gym-game2048,2,Python,50,2024-09-28,🎲 2048 game-based reinforcement learning environment using Gymnasium
+HermanZzz/Smart-2048,2,Shell,2448,2018-05-26,Solving the game 2048 with different AI algorithms
+heyabdulwahab/2048-Game-Using-Expectimax,2,CSS,611,2018-05-20,2048 Game Using Expectimax
+howardchung/2048-ai,2,Python,10,2017-11-20,Experiments with OpenAI Gym to solve the game 2048
+Infinite-Eternity/2048-AI,2,Python,5,2025-03-16,基于Minimax与蒙特卡洛树搜索的混合算法在2048游戏中的策略优化与实现——结合动态评估与自动复活机制
+Introduction-to-reinforcement-learning/2048_gameAgent,2,Python,44045,2026-12-14,2048_game for Introduction to reinforcement learning
+ishandutta2007/2048-ai,2,C++,61,2026-07-07,2048 AI with WebAssembly 🌟 Star if you like it!  🌟 
+jakobbotsch/Bot2048,2,C#,9,2016-03-29,Bot/AI for 2048
+JamesFator/2048,2,-,148,2014-06-10,2048: Engine and Solver in Java
+JAPLJ/2048-AI,2,-,140,2014-03-26,"An AI for 2048, based on monte-carlo method"
+jhnj/2048ai,2,Scala,7035,2016-04-25,A simple ai for the game 2048 created in scala
+K-MinHyuk/2048_reinforcement,2,Jupyter Notebook,3272,2024-04-29,Solving the 2048 puzzle game through the training of a reinforcement learning model.
+Kanyooooo/2048-AIPlay-Vision,2,Python,142,2026-09-26,一个基于计算机视觉的 2048 游戏自动玩家，使用颜色识别技术而非 OCR 来识别游戏状态，并采用 Expectimax 算法进行智能决策。An automatic player for the 2048 game based on computer vision employs color recognition t
+kjcolley7/2048-Minimax,2,C++,277,2017-12-03,Playable 2048 game with a minimax AI
+kloptops/c2048,2,C,208,2014-04-07,A simple 2048 AI written in C.
+KrishayR/pipsclassroom,2,TypeScript,1348,2026-11-14,"An inspectable agent classroom with 2048, teacher and peer feedback, verified memory, and solo comparisons. Built for the Meta Global AI Hackathon 2026"
+KyleJMcMaster/twenty48,2,Python,63,2023-08-12,2048 game designed for use with AI players. Adapted from project by Noah Ripstein (https://github.com/nripstein/2048)
+KyleJMcMaster/twenty48AI,2,Jupyter Notebook,1636,2024-11-15,"An AI developed to play 2048, built to play game found here: https://github.com/KyleJMcMaster/2048"
+kylemclean/discord-2048,2,TypeScript,844,2022-01-30,2048 bot for Discord.
+league/game2048,2,Haskell,49,2018-03-24,"Attempt at AI for the 2048 puzzle, in Haskell"
+LiuHaoHeng/CS109-SUSTech-2048,2,Java,28021,2025-03-07,A simple 2048 game with AI player from CS109 in SUStech by Liu Haoheng
+liuyi103/DQN-2048,2,Python,599,2016-03-28,
+lossv/yueyue_2048_DQN,2,Python,14938,2019-08-17,play the 2048 by DQN
+louisdenaiffe/2048-AI,2,Python,2527,2026-11-20,
+lucasrafaldini/2048_Game_Bot,2,Python,15670,2026-10-26,Python bot for the game 2048
+lucca11235/2048-PPO,2,Jupyter Notebook,4297,2024-05-24,"As a lover of the game 2048, I decided to test whether the PPO algorithm could solve play the game as good as I play"
+Maaz-Imam/Heuristic-2048-Game,2,Python,87,2024-05-15,This repository contains an implementation of the popular 2048 game along with an AI solver capable of achieving high scores. The game is implemented in Python 
+majbc1999/2048,2,TeX,3555,2023-05-24,Implementation of the famous game 2048 and AI that is good at solving it
+mariamingallonMM/AI-SearchAlgorithm-A2-2048puzzle,2,Python,13141,2020-12-07,Create an agent to intelligently play the 2048-puzzle game
+MeGaCrazy/2048-Puzzle-Solver,2,Python,282,2018-12-23,Implemented AI agent to solve 2048-Puzzle game using different algorithms and heuristic functions
+Men-3/Men-bot-videogame,2,Python,12377,2022-06-09,Due 2048
+meyfa/2048-Solver-Bookmarklet,2,JavaScript,33,2017-09-09,JavaScript bookmarklet that solves the original 2048 game.
+Micka33/2048-BOT,2,JavaScript,144,2014-04-06,A javascript bot that will play 2048 (http://gabrielecirulli.github.io/2048/)
+mickstar/2048-ai-python,2,Python,27,2016-06-25,A python implementation of the 2048 game with an accompanying AI player 
+minyuanyang-life/2048-AI,2,Python,67,2026-04-20,2048 game with UI and automatic AI player
+mmcs-robotics/2048Game,2,C++,618,2017-04-06,Solving 2048 game (original game developed by Italian web developer Gabriele Cirulli) with LEGO EV3 robot.
+mrfuggy/game-2048-engine,2,Rust,123,2026-03-19,The fast rust 2048 game with engine using the minimax algorithm with alpha-beta pruning
+myeongjinshin/DQN-Battle-2048,2,JavaScript,3802,2021-10-31,DQN agent와 간단한 땅따먹기 게임
+NebulaBarycenter/2048Robot,2,Python,5489,2023-05-26,一个2048游戏，带贪心算法和强化学习的AI。
+newaijj/Another-2048-bot,2,Python,15,2023-08-21,
+nimitbhardwaj/2048-Game-AI,2,Python,98,2018-02-04,
+nloginov/2048-ai,2,CSS,480,2020-07-10,JavaScript AI player for the original 2048 game (http://gabrielecirulli.github.io/2048/) that runs from the address bar
+northwind33/2048-Bot,2,Python,18,2021-11-15,
+NwobiaDavid/2048-Algorithm-Comparison,2,Python,36151,2026-02-11,"A performance comparison of Expectimax, Monte Carlo, and NEAT agents in the game 2048."
+officialputuid/claytoncoin,2,JavaScript,11,2024-09-29,"Claytoncoin bot with multi-account, multi-thread, proxy integration, auto farm, tasks, and play game 2048."
+OwaisQuadri/2048-AI,2,Python,474,2021-03-31,2048 game playable by one player or AI. Created in Python using pygame
+p-mckenzie/2048,2,Python,126,2022-06-21,"A multi-part project that implements reinforcement learning and Monte Carlo simulations to ""teach"" a computer to play the game 2048."
+pa1007/2048_Bot,2,Java,16,2020-10-12,Test to create an AI to beat 2048
+philxhuang/2048pseudoAI,2,Python,51773,2019-07-22,2048 Pseudo AI | 15-112 Term Project (Spring 2019)
+pkr5025/2048_AI,2,Jupyter Notebook,1158,2020-02-10,Monte Carlo / Neural network ai to play 2048
+poomstas/2048_MCTS,2,Python,1248,2022-02-13,Solving the 2048 Puzzle using the Monte Carlo Tree Search (MCTS) heuristic search algorithm.
+ribal-aladeeb/reinforcement-learning-2048,2,Jupyter Notebook,2844,2020-12-06,Designing an agent that learns how to play the game 2048 and reach the highest score possible
+Roba1993/2048-Star,2,Java,121,2016-04-16,This is a implement ion of the 2048 game with a bot function.
+robert-giaquinto/mcts_2048,2,Python,108,2015-03-22,Monte Carlo tree search plays 2048 in the terminal
+RobHelgeson/test-2048,2,TypeScript,1109,2025-10-20,Learn Expo and build AI workflows
+saksham117/2048-AI,2,JavaScript,205,2020-11-23,
+scturtle/2048AI,2,Haskell,156,2014-03-30,AI for game 2048 in Haskell
+shikanchen/2048AI,2,JavaScript,54,2022-10-31,Web 2048 with Expectimax for Auto Playing
+ShuKK777/cyberpunk2048,2,Python,6319,2026-12-09,"Where does the AI race end? A multi-agent simulation of the AI era — countries, labs and scientists, replayed from the real 2018 to 2055."
+sicking/2048-ai,2,Rust,15490,2026-09-06,2048 AI implemented using a deep expectimax search 
+SiddhantAttavar/2048-AI,2,Python,161,2023-06-11,"An ""AI"" which plays the popular 2048 game"
+smitbarmase/2048-ai,2,JavaScript,803,2020-09-13,2048 AI uses a recursive look ahead algorithm till certain depth and choose promising game state.
+techno96/2048-expectimax,2,Python,6214,2021-12-15,Simulating an AI playing 2048 using the Expectimax algorithm
+ThanosDi/2048-bot,2,JavaScript,9117,2019-02-24,A bot that tries to win the 2048 game in javascript
+Tiseeee/2048_AI_analysis_cpp,2,C++,42,2025-06-02,AI接入2048游戏
+tobisdev/Cpp-2048,2,C++,2150,2024-10-03,AI learns to play 2048
+tranlynhathao/SwiftUI2048-AI,2,Swift,10979,2026-12-24,"2048 game for iOS written in Swift, with C++ AI to play automatically."
+tsani/game2048-hs,2,Haskell,132,2014-06-06,A clone of 2048 written in Haskell with an AI to play it.
+uniquestartnight/genshin2048-ai,2,Python,3453,2025-10-18,
+Valentin-Laurent/Year-2048,2,Jupyter Notebook,10209,2022-05-06,Train agents to play the game 2048 using reinforcement learning.
+venk221/Reinforcement-Learning-2048-Game,2,Jupyter Notebook,985,2023-05-01,Solve 2048 game using reinforcement learning 
+victoryqwei/2048,2,JavaScript,53,2019-07-28,"Solves 2048 using a heuristic algorithm based on the user-customizable iterations of game samples. The more ""brains"" there are, the slower the speed but better "
+vivek-tiwari-vt/2048-Using-Reinforcement-Learning,2,Python,4253,2025-03-27,
+vp113/2048-ai,2,JavaScript,8675,2026-10-21,"2048 game powered by C++ Expectimax AI, with automated benchmarking and replay"
+xdavidwu/2048-dqn,2,Python,939,2019-10-15,An attempt to slove 2048 by dqn
+Xelar935/Bot_2048,2,C,23,2022-03-11,
+xiaoxu4452/Liu-2048-ai,2,C++,431,2026-11-26,"2048 solver: C++ expectimax engine, WebAssembly browser build with Web Workers"
+yyh-0428/ai2048,2,HTML,5170,2026-10-06,2048 AI V11.8 · 单文件离线可玩，WASM + JS 双引擎自动求解，四档强度（含神级高分残局共识复核）+ 三态安全证明与风险复核 + Web Worker 调度
+1lasor/Monte-Carlo-tree-visualization-game2048-,1,Python,303,2024-09-29,This project utilizes Pyecharts to visualize the tree nodes in the Monte Carlo Tree Search algorithm applied to the game ‘2048’. The interactive game states are
+4n4c0nd4RSA/2048,1,Jupyter Notebook,162849,2024-04-30,"2048 AI Challenge, a fun project where enthusiasts can compete to build and train a TensorFlow model to play the game 2048 and achieve the highest score possibl"
+aarush-salgania/2048-Discord,1,JavaScript,83,2022-01-28,2048 Discord Bot. The classic first developed by web developer Gabriele Cirulli.
+aayush1844/2048-AI,1,Python,7,2021-07-17,Bot uses AI algorithm to find best possible move to win the famous 2048 Game.
+abhinavkolli03/2048AI,1,JavaScript,17517,2024-08-04,A DQN-learning agent that trains and plays 2048 in real-time. The react-flask app is also human playable.
+achraf-azize/2048-DQN,1,Jupyter Notebook,23189,2020-09-26,"Training a double duel Q-learning agent to achieve the 2048 tile in the Puzzle Game 2048, within 3 hours constraint using google Colab GPU."
+AdrianMargel/ai-2048,1,Processing,411,2019-05-15,A recreation of the game 2048 with AI
+adventure-yunfei/react-2048,1,JavaScript,312,2017-01-23,"A 2048 game written by React, and also include auto-bot playing"
+aethon-bot/2048-game-bdfd,1,-,41,2026-07-28,"A complete 2048 game for Discord bots built with Bot Designer For Discord (BDFD) using Components V2. Includes 3 commands, multi-page leaderboard, dynamic color"
+Ai-study-man/2048-Game,1,HTML,25,2025-05-19,2048 Game
+akashrajkn/ai-solver-2048,1,C++,500,2014-12-05,Solver for 2048 game based on expectiminimax-algorithm
+akmsa/2048,1,JavaScript,7,2025-10-17,"This repo is 2048 game made with totally with html, css and javascript. Just a fun project. And yes, AI is involved."
+AlbertoRota/bot-2048-python,1,Python,135,2019-01-15,A 2048 bot written in Python
+Alex426250/2048_ai,1,C++,441,2026-09-11,Design a 2048 AI Agent
+alexandermueller/2048,1,Python,23,2016-10-19,Fully functioning game of 2048 for terminal. Plus working AI that plays it!
+alexcolls/2048_solver,1,-,0,2025-11-25,a python bot to solve https://play2048.co/ game
+alexyzha/2048-Neural-Network,1,C++,25379,2024-11-25,N-Tuple neural network for playing 2048
+alihidson/2048-Game,1,Python,494,2024-12-09,"Implementation of the popular 2048 game with full graphics, along with a Monte Carlo Artificial Intelligence algorithm (AI) for automated gameplay, developed us"
+AloysAugustin/2048,1,C,8,2015-12-03,A 2048 AI
+amicsoniu/2048_Game_AI_Solver,1,Python,3191,2022-07-26,Trained a Feed-Forward Neural Network (FFNN) to predict the next best possible move using weighted parameters. Also includes an image recognition component that
+AnasImloul/twenty48,1,Rust,680,2026-09-30,"A 2048 engine and an expectimax agent that plays it to 32768, with a desktop app to watch it."
+andlon93/2048_ANN,1,Python,3251,2016-01-03,Solving 2048 game with a neural net.
+andreamagnante/2048-DeepQLearning,1,Python,90582,2020-03-20,"Implementation of an agent able to play 2048. Report, evaluation and implementation details in the GitHub repository. During the project I gained experience wit"
+anematode/2048-solver,1,C++,182,2022-11-01,Lol
+angelazqian/2048-AI,1,Jupyter Notebook,43957,2026-10-16,making AI play 2048
+ar-dutta2026/2048GameSolvingAIAgent,1,Python,18,2024-05-28,
+ardacakil/2048-bot,1,Jupyter Notebook,6764,2026-10-31,
+ArnoUUU/2048-bot,1,Python,61,2025-09-28,A bot to beat 2048 in one of the most optimal ways
+Arohi-Shah/2048-autoplay,1,Python,3,2026-08-18,
+asadfgglie/Reinforcement-Learning-2048,1,Jupyter Notebook,72659,2023-05-03,Reinforcement Learning with Evolutionary algorithm
+ASFaust/2048AI,1,C++,2383,2026-12-11,"Solving the 2048 board game with heuristics, MCTS and ML"
+AuroraPKUer/2048_DS_Homework,1,Python,25,2026-06-19,AI for 2048 Game.
+ayushdewan/2048-Expectimax-Solver,1,C,19,2020-08-11,
+azar923/2048-reinforcement-learning,1,Python,6,2021-12-16,The repository that hosts the code that teaches a reinforcement learning - based bot (based on policy gradients method) to play 2048
+barathksd/2048-Bot-Using-Reinforcement-Learning,1,Python,12,2019-05-17,A bot designed using Reinforcement Learning and Neural Networks to play the popular 2048 game.
+bbandeira/ROLLERCOIN-,1,Python,711647,2024-02-08,"BOT AUTOMATIZAR DE 2048, CoinFlip, CoinClick"
+Beiba69/2048-solver,1,Mathematica,11,2023-01-22,2048 solver 
+BestKora/Game2048ChatGPTStatistics,1,Swift,20690,2024-11-18,Statistic research of AI algorithms Monte Carlo and Expectimax for 2048 Game
+BhishmDaslaniya/2048-game-using-cpp,1,C++,5,2019-01-01,This is 2048 game created in C++ using minimax algorithm.
+Billy4195/2584Ai,1,C++,15,2016-12-25,An AI agent using TD-learning solving 2048 like game
+bitonic/2048hs,1,Haskell,136,2014-04-16,2048 + AI in Haskell
+blaise-vignon/DeuxMilleQuaranteHuit,1,F#,148,2014-04-27,Solving 2048
+bliu8/2048-game,1,Java,14,2025-12-23,The 2048 game built using Java Swing and with an implemented Expectimax algorithm.
+bonmotbot/AI2048,1,JavaScript,19,2018-07-27,AI for playing 2048
+boppreh/2048bot,1,Python,8,2016-10-12,"Bot for playing the game ""2048"""
+BraveNewWord/2048-bot,1,Python,132,2020-12-29,A bot that plays 2048 from facebook post reactions
+Capslockhuh/2048-bot,1,Python,3,2022-03-13,plays 2048 by constantly pressing arrow keys
+ccchang1023/CGI-2048,1,C++,73,2017-04-29,"An AI program for Game 2048 based on temporal difference learning, N-Tuple Networks and expectimax search"
+cczhong11/2048-ai,1,Python,74940,2018-08-02,Use ExpectiMax and Deep Reinforcement Learning to play 2048 with Python
+chenchao9208/Artificial_Intelligance,1,Python,268,2015-10-30,"2048, Sudoku and Maze Robotic game players&solvers (Python)"
+chizo4/2048-intelligent-bot,1,Jupyter Notebook,1197,2025-10-27,2048 game implementation solved by AI bot.
+ChristopherWirtOfficial/2048Bot,1,C#,2711,2015-07-23,Command-line 2048 game for bruteforce gameplay testing
+codetiger/MS-DDQN-2048,1,Python,879,2017-08-05,Multi-stage Double DQN for learning 2048
+codyarvonen/2048,1,Jupyter Notebook,2512,2023-05-11,Teaching AI to play the game 2048
+codygillespie/2048-Reinforcement-Learning,1,Python,14,2023-10-26,A simple implementation of 2048 and DQN agent to learn the game
+COMP3211FinalProjectGroup/2048_ai,1,Python,94,2017-11-24,
+CubeyTheCube/2048-Bot,1,JavaScript,149,2020-12-15,2048 Bot 
+cwouyang/2048-bot,1,C++,551,2017-12-08,An expectiminimax tree based AI program solves the well-known game 2048.
+danilt2000/2048MonteCarloSolver,1,C#,30,2023-03-04,2048 - solver in C#
+dantewarhola/2048ai,1,Python,95,2026-10-15,"A self-taught 2048 AI. It trains an n-tuple network with TD learning and plans moves with expectimax search. A desktop app trains it, tracks its progress, and l"
+daviddwlee84/2048-AI-BOT,1,C++,473,2018-05-31,An AI bot of 2048 game for NTU Taiwan 2048 BOT Competition
+DCNick3/Bot2048,1,C#,24,2018-05-06,[WIP] c# realization of bot platform for 2048 game
+DeepinSC/2048-AI,1,Python,193,2017-03-30,2048 AI for Expection Maximization
+Defalt0402/python-reinforcement-learning-vs-expectimax,1,Python,106531,2024-09-23,"A project that will implement reinforcement learning and an expextimax algorithm, to compare performance when playing 2048"
+delightchen1656/2048-AI-player-minimax,1,C++,39,2024-05-01,This is a 2048 AI player using Minimax Algorithm with α-β pruning
+Denbergvanthijs/2048-reinforcement-learning,1,Python,1635,2021-03-24,Playing the game 2048 with deep reinfocement learning agents
+dheerajreddymumma/2048,1,-,120,2015-07-26,The 2048 game and monte carlo simulation
+dimitrov-d/2048-AutoPlayer,1,Python,15,2020-05-17,Python auto-player for the 2048 game @ play2048.co
+DivyaPabba08/2048-Game-Solver,1,Python,7,2020-07-02,"An efficient Adversarial Search Agent to play the 2048 game.Implemented using the principles of expectiminimax, alpha beta pruning and necessary heuristics to g"
+djavorek/easterFunDestroyer,1,JavaScript,28,2021-12-16,Browser extension that solves specific version of 2048 puzzle.
+dletscher/dletscher-classroom-csci4740-summer25-2048-ai_2048,1,Python,51,2025-06-17,dletscher-classroom-csci4740-summer25-2048-ai_2048 created by GitHub Classroom
+Dratui/AI-Arena,1,-,2073,2018-11-23,2048 online
+dsh0416/2048-ai,1,-,1,2017-12-10,An 2048 AI based on DQN
+edwinmanalastas/2048-solver,1,JavaScript,53,2024-12-19,🕹️ A 2048 Game enhanced with an AI Solver that automatically plays the game using advanced algorithms
+EmmanuelMess/2048ReinforcementLearning,1,Python,42,2020-11-27,
+ericbui273/2048GameBot,1,Python,120,2026-10-28,
+esturisky7-ux/2048-ai,1,Python,2268,2026-11-10,"A high-performance 2048 AI laboratory: TD(0) afterstate n-tuple learning, a pure-Python bitboard engine, seeded evaluation with confidence intervals, and a loca"
+evenboos/2048-rainbowDQN,1,Python,27,2025-05-29,
+evenmn/2048,1,Python,35,2020-03-13,2048 game written in Python with simple solver
+fabricerenard12/2048-Solver,1,C++,56,2024-09-13,"A Remake of my 2048 Solver, but with better optimization"
+felipemaiafe/2048,1,Python,71,2025-07-15,"This project is a Python implementation of the classic game 2048, featuring a graphical user interface built with Tkinter. The script includes an intelligent AI"
+ferrodim/2048ai,1,JavaScript,224,2014-07-24,AI for 2048 game
+fjfzcjj/2048,1,Python,39,2018-04-12,2048 Monte Carlo Python
+gingervergo/2048,1,C,3068,2014-07-10,2048 AI WIP
+giuseppe-santoro/2048-chrome-bot,1,JavaScript,65,2016-12-17,Chrome Bot che gioca a 2048
+gugugagageegee/Two-O-For-Ate---An-Approach,1,Jupyter Notebook,270,2026-11-14,Enhancing 2048 rewards with Deep Reinforcement Learning
+guiyang882/player-infinity,1,Python,3001,2025-06-20,Player Infinity 是一个现代化 Web 游戏中心，集合了 2048、贪吃蛇和弹珠台等经典小游戏，支持 Expectimax、MCTS 等多种 AI 智能玩法和参数调节。前后端分离架构，跨平台兼容，界面简洁美观。适合休闲娱乐、AI 实验和编程学习，开箱即用，欢迎体验与贡献！
+H-Elden/GAME2048-Solver,1,Python,51,2026-07-15,这是一个基于强化学习DQN实现的2048游戏解决器
+hakloev/it3105-aiprog-project2,1,Java,2299,2015-11-22,Repository for hosting the second project in IT3105. This project task were to implement an AI using expectimax to solve the 2048 game
+hardoc15/2048Bot,1,Jupyter Notebook,122202,2026-11-30,
+HBBEEP/Comparative-DQN-Approaches-for-2048-Puzzle-Game,1,Jupyter Notebook,8465,2025-05-29,
+hbot07/2048-solver-AI,1,Python,17,2020-04-20,The 2048 solving Artificial Intelligence I made in ColumbiaX: CSMM.101x Artificial Intelligence (AI)
+hehaowen00/2048,1,Rust,23,2022-02-20,Rust implementation of the game 2048 with an Expectimax AI solver
+hg2412/2048-AI,1,Python,23,2016-06-20,A Python AI program to play 2048 Game using minimax searching and alpha-beta pruning
+Hjhawley/2048-ai-agent,1,Python,637,2026-04-30,AI agent for 2048 using expectimax search and heuristic evaluation to handle stochastic gameplay.
+HMAC10/2048augur,1,Python,1228,2026-07-30,"Expectimax 2048 bot in pure Python. Bitboard engine, iterative deepening, comfortably past 8192."
+HollyFang/2048-ai,1,JavaScript,2766,2018-12-07,try to make a autoPlay 2048. 
+holydrinker/2048-chrome-bot,1,Java,20,2016-12-26,A collection of algorithms collapsed in a package that solve 2048's gaming problem
+hongkim91/2048-solver,1,Haskell,238,2014-05-02,2048 solver in Haskell
+huntermills707/2048MDPsolver,1,Jupyter Notebook,152,2017-12-04,Solver for 2048 using online approximations of Markov decision process
+Ishan-Kumar2/Reinforcement-Learning-on-2048,1,Jupyter Notebook,2555,2020-02-20,Used various Reinforcement learning Techniques on the strategy board game 2048.
+Itamar-Melnik/Reinforcement-learning-2048_agent,1,Jupyter Notebook,3215,2026-02-04,
+ivanaxe/2048_solver,1,JavaScript,100,2014-03-14,
+iximiuz/AI-2048,1,Python,124,2015-05-01,AI bot for 2048 game
+jaden-wei/2048-bot,1,Python,42,2022-06-05,
+jarvan-jiang/2048,1,JavaScript,112,2014-04-02,AI of 2048
+jbastard/2048-solver,1,Python,36,2025-07-24,
+JDNdeveloper/2048-Smart-Players,1,Python,120446,2019-01-19,"A 2048 game engine with a few different AI players (Q-Learning, Expectimax)"
+jennifer-bryson/reinforcement_learning_2048_solver,1,Jupyter Notebook,12,2018-04-05,Uses reinforcement learning to play the game 2048
+jimmy-evo/DQN_2048,1,Python,11,2022-04-24,
+jimmyltsinn/aimole-2048,1,-,14,2016-05-17,2048 for AI mole
+JoaoVictor-C/2048-game-AI,1,Python,51,2024-04-18,"Monte Carlo Tree Search agent that plays 2048 - two implementations, with Tkinter and Flet interfaces."
+jocoio/auto2048,1,CSS,371,2017-04-27,An automated 2048 solver
+JohnDLee/2048RL,1,Jupyter Notebook,106642,2023-05-06,Deep Reinforcement Learning Model to play 2048
+johnma2006/2048-AI,1,PHP,204,2014-09-18,2048 AI Solver. To run: https://johnma2006.github.io/2048-AI
+JoshCheek/2048-bot,1,Ruby,62,2016-09-02,A 2048 bot
+JP-DataScienceProjects/2048AI,1,Python,3430,2018-04-13,An AI game player I created for the 2048 game using Deep Reinforcement Learning in TensorFlow
+jyotipmahes/2048_RL_Project,1,Python,892,2019-06-27,Final project for Reinforcement learning class - Automate 2048 Game
+kaito4213/AI-2048-Game-Player,1,Python,1920,2017-12-13,This is AI course project Autonomous Player to Maximize the Performance in 2048 Tile Game Group. We set up game 2048 environment and use tree search algorithm a
+kang-sw-archive/2048-RL,1,Python,546,2020-12-15,AI plays 2048 Game 
+KapilRijhwani/2048AI,1,JavaScript,270,2019-12-25,2048 Game AI
+karanganju/2048RL,1,Python,1378,2018-02-20,2048 Bot
+kexmomo/2048Super,1,Scala,397,2017-12-08,A distributed streaming service for 2048-ai
+keyliin0/2048-Solver,1,Python,18,2019-09-19,A 2048 solver that runs in a reasonable amount of time.
+khanmdaatif/2048-expectimax,1,Python,4,2021-02-12,
+KhMontik/dqn-2048,1,Python,37,2016-06-15,
+klaraljy/AI-2048,1,JavaScript,4824,2026-12-28,2048 的 AI 实验室：C++ 引擎在固定种子集上跑批，用可复现的分数证明每次算法改动是不是真的更强
+klegoff/2048_DQN,1,Jupyter Notebook,7730,2022-08-25,"Programming an agent to play 2048 game, using deep q-learning"
+KyleKreuter/jev2048,1,TypeScript,3027,2026-09-17,Let Jev (TypeSafeAI) solve 2048
+lafmdp/MCTS-2048,1,Python,8,2020-06-17,A python version Monte-Carlo tree search (MCTS) on game <2048>.
+lihuangxiao/2048,1,C++,43,2017-04-18,A simple implementation of 2048 game and AI player
+liuyuezhang/2048-ai,1,Python,1148,2018-05-10,AI for the 2048 game.
+ljacquet/2048Bot,1,JavaScript,180929,2021-12-21,
+lostedleo/2048rl,1,Python,297,2021-05-24,reinforcement learning for game 2048
+lukashchu/2048-game,1,Java,26,2025-07-14,Playable 2048 Game with a self-solver based on a heuristic scoring algorithm which ranks the possible moves and choses the best one based on possible outcomes.
+lunaticapollo0/2048,1,C,11,2026-12-21,2048 solver 
+LuneZ99/2048,1,Python,881,2019-02-19,a 2048game's ai
+LuukHenk/2048-Solver,1,Rust,189055,2025-06-01,2048 game
+maeveves/2048_solver,1,Java,120,2018-05-21,Terminal 2048 game and various methods of automatically solving it
+makkaraayush/2048-Vision-Solver,1,Python,66653,2026-09-27,Autonomous Computer Vision agent & Expectimax engine with self-evolving genetic training to play and solve 2048 in real time.
+manikBS/RL_Based_2048,1,JavaScript,3448,2026-02-13,This is a Reinforcement Learning based agent which plays 2048 Game. Still is under developmental stage
+ManuelWiese/neuroevolution2048,1,C++,104,2025-05-30,Solving the game 2048 using neuroevolution
+Maximophone/2048Solver,1,JavaScript,204,2015-05-31,A javascript solver for the game 2048
+maxwell-zweig/2048-AI,1,C++,5717,2020-10-08,monte carlo algorithm and DNN for solving 2048
+meis/Games-2048-AI-AlphaBeta,1,Perl,126,2014-06-26,2048 Solver using minimax with alpha-beta pruning written in Perl.
+META-DREAMER/2048-AI-Solver,1,Python,512,2015-10-19,An implementation of the game 2048 in python and an AI algorithm to solve it.
+mhollweck/AI_Fall2014_2048,1,Python,140,2014-11-13,My solution for an intelligent 2048 game solution. Using alpha beta pruning and minimax.
+michaelbaluja/rl-2048,1,Python,19,2021-03-16,This project utilizes reinforcement learning with non-linear function approximation to play the game 2048.
+michaelriedl/2048-ppo-agent,1,Python,2961,2025-11-02,A proximal policy optimization (PPO) reinforcement learning (RL) agent for the game 2048.
+mikyoch/2048-extension-bot,1,JavaScript,2961,2024-01-12,
+mmt2048/2048-telegram-bot,1,Python,31,2025-09-10,Telegram Bot
+Moncef-Belmadoui/2048-solver,1,Python,336,2026-05-22,"A clean, modular, research-grade Python project implementing multiple RL agents that learn to play the game 2048, with full training infrastructure, logging, an"
+moomoo02/2048-BOT,1,Python,846,2022-10-18,Python bot that plays 2048 using a greedy algorithm with pyautogui.
+Moulya002/Game-of-Tiles-AI-Agent-for-2048-Game,1,-,1340,2025-11-15,"An AI agent that plays the 2048 game using deep reinforcement learning. Built with TensorFlow and Keras, it learns optimal moves through rewards, improves perfo"
+mpfeifer1/2048,1,Java,260,2014-11-07,"This is a 2048 clone written in java. It has support for user input and ""AI"" support."
+MrDaDaDo/Auto-2048,1,JavaScript,3221,2026-11-19,2048 in the browser with a tunable Expectimax AI that plays for you — zero dependencies
+mremad/2048SolverMinimax,1,Python,9,2017-07-02,A solver for 2048 game using Minimax
+Nareshvrao/2048,1,JavaScript,364,2021-04-22,Implementation of AI to play the 2048 game with Reinforcement Learning in training mode and visual game.
+natestutte/2B0T48,1,Python,22,2020-02-03,2048 Learning & Playing Bot
+neeharikarayidi/2048-AI-Game,1,Python,54,2025-07-21,Designed 2048 AI game Solver using python
+newmancu/DQN_2048,1,Jupyter Notebook,171,2022-05-20,
+nicksardo/2048,1,F#,216,2014-05-23,F# implementation of 2048 for bot testing
+NicolaiNisbeth/AI_2048,1,Java,1030,2020-04-13,
+NikkyWay/bot2048,1,C,118,2026-07-12,High-score 2048 bot for iPhone and Android with trained n-tuple endgame models
+nladuo/RL2048,1,Python,14,2019-08-15,play 2048 game by reinforcement learning.
+noahnisbet/2048_solver,1,Python,24,2023-05-01,Solving my 2048 clone using PyGame using artificial intelligence algorithms. Expectimax & Alpha-Beta Pruning
+notice-ring/RLAgentfor2048,1,Python,10,2025-03-01,Deep Reinforcement Learning Agent for game 2048
+nripstein/2048-AI,1,Python,3847,2023-10-06,2048 game clone and solver (97% win rate)
+OmaMansou/RL_2048,1,Jupyter Notebook,37915,2023-04-16,Reinforcement Learning for 2048
+OndrejNepozitek/2048,1,C#,63,2018-07-28,"Simulator, AI and GUI for the game 2048"
+onphirke/2048withBOT,1,Java,54,2022-02-04,"An adaptation of 2048 using Java with resizable-board, normal WASD controls, and an AI Bot using tree structured vision. Created in May 2019. Polished in Jan 20"
+orangebird806/2048studio,1,C++,27,2017-05-23,A 2048 Game Library with AI
+osipovgit/2048_telegram_bot,1,Python,33,2020-10-06,Telegram: @lets_2048_bot
+patil-aniket/2048Solver,1,Python,18,2023-11-26,2048 Game solver using Monotonicity and Smoothness heuristics.
+pedroodb/2048_max_min,1,Java,12,2018-11-15,This project uses a max/min algorithm to try solving 2048 game
+PriyankaMadhireddy/Python_Games,1,Jupyter Notebook,12,2020-03-12,"sudoku solver, 2048, tic toc toe"
+ProgrammingIncluded/RLNeuralNetwork-2048,1,Python,1293,2018-03-23,Reinforcement learning AI using neural networks for 2048.
+Qiuxu00/2048,1,C#,7341,2026-12-26,"2048 for Windows. Classic, Infinity, INSANE LAB, offline Expectimax AI and game reviews."
+quang-truong/2048-Solver,1,Python,287,2018-07-27,A 2048 Solver using Recursion
+ra2929/2048_Ai_solver,1,Python,17,2020-07-21,Adversarial search Ai that solves 2048
+Rabyy3-Baccari/2048-using-JAX,1,Jupyter Notebook,37,2024-11-02,Building a reinforcement learning enviornement for the 2048 Game using JAX. 
+RayL0707/2048GameSolver,1,Python,22,2017-04-21,2048 Game AI; Alpha-Beta Pruning Algorithm
+rbertram90/2048,1,JavaScript,16,2018-08-16,Web based implementation of the 2048 tile game with simple AI
+RetormLi/MCTS_2048,1,Python,11,2020-05-31,An Monte Carlo Tree Search implementation of game 2048
+ReviewEdge/ai-2048,1,Python,20617,2023-04-05,An AI to solve 2048. Implements Expectimax.
+rewajkale/2048-JS-Solver,1,JavaScript,282,2017-01-08,AI Strategies for 2048
+riley-ball/2048ai,1,Python,55,2022-12-21,A game of 2048 made using ChatGPT. An agent is also programmed to solve it using TBD algorithms.
+rishabh-live/2048-Game-AI,1,Jupyter Notebook,371,2023-06-29,Game Base of 2048 Game AI
+rjj26/2048,1,Python,102515,2023-12-18,solving 2048 using MCTS enhanced with supervised learning using a Neural Network
+rlorenzo/2048-Solver,1,JavaScript,413,2026-12-01,"AI-powered 2048 with move coaching, strategy guide, and smooth tile animations. Play, learn, or watch the AI solve it."
+rofr/2048js,1,JavaScript,164,2015-01-14,2048 Clone in javascript with minimax AI play
+rohinmshah/2048bot,1,JavaScript,176,2014-10-16,An example Chrome extension that plays 2048 by continuously pressing left and down.  Its purpose is not to be a good AI for 2048 - that would require minimax or
+RohithRogers/2048_Bot,1,Python,1594,2026-05-07,
+RudyDupuis/2048_bot,1,JavaScript,40,2023-07-20,
+RyanJones19/2048AI,1,Python,150,2023-07-06,Python solver for the game 2048 using NEAT
+ryanohs/2048-ai,1,JavaScript,116,2014-03-13,(partial) Monte Carlo strategy to play the game 2048.
+SamGu-NRX/playkit.ai,1,JavaScript,95854,2026-11-25,AI solvers for puzzle/grid/simple games. Web overlay injection currently only available for 2048-like.
+samoei-ftw/2048DQN,1,Python,3,2024-10-18,
+samsonjaw/DQN_2048,1,Python,39,2024-04-30,Implementation of DQN to play the game 2048.(2048 environment created by myself)
+SamuelZ12/2048-ai,1,JavaScript,481,2025-04-28,AI agent that plays the 2048 game using expectimax search
+Sarang-Han/2048-rl-project,1,Python,38378,2025-09-04,2048 AI Agent
+schneems/2048,1,CSS,260,2018-01-04,2048 AI Game
+sght500/2048-ai-gui,1,Python,1087,2026-02-13,A responsive Tkinter-based GUI designed to bridge the gap between high-performance AI solvers and real-world 2048 gameplay.
+sght500/smartwatch-2048-ai-assistant,1,Python,1243,2025-02-01,Smartwatch 2048 AI Assistant
+Shamitr-Mardikar/2048-AutoSolver,1,Python,0,2024-03-09,An optimized AI algorithm that puts search trees to use to solve the famous 2048 mobile game.
+shmundada93/2048-AI,1,JavaScript,516,2015-04-25,2048 AI
+shuymst/solving_2048_on_3x3_board,1,C++,3195,2023-11-20,strongly solving 2048 on 3 x 3 board
+simnalamburt/2048-ai,1,LiveScript,168,2014-06-29,2048 AI (unmaintained)
+sinemckontas/CSE4082-AI-Project2,1,Java,29,2022-01-28,AI player implemented for the 2048 single-player game using expectimax algorithm with heuristics
+sizumita/2048-bot,1,Python,2047,2020-06-05,
+sklf81/play2048-pybot,1,Python,4675,2020-12-05,A bot to automatically play the Game of 2048 (https://play2048.co/) with Selenium
+skrulcik/AI2048Solver,1,C,652,2015-12-17,Trying not to fail
+SohamJog/2048-AI,1,Python,13,2022-04-16,An AI that plays the game 2048 using the expectimax and minimax algorithms
+SorbetUP/2048-AI-Solver,1,Python,1126,2025-06-18,machine learning 2048 solver - student project
+speix/2048-puzzle-solver,1,Python,13,2019-12-11,Implemented Minimax algorithm with AB-Pruning using Iterative Deepening approach to solve 2048 puzzle
+StarryCode-Lang/2048,1,TypeScript,3133,2026-09-21,"A polished, multilingual 2048 game featuring fair gameplay, deterministic AI challenges, replay support, responsive design, and accessible controls."
+StrawsonDesign/Matlab_2048_Solver,1,Matlab,7,2016-03-10,Matlab implementation of 2048 and a recursive algorithm that plays until game over.
+Superromaxa/2048-cpp-ai,1,Jupyter Notebook,295,2026-05-20,2048 game engine in C++ with Expectimax-based AI and a machine learning pipeline that learns board evaluation from large-scale gameplay data.
+suzukiiichiro/CUI_Bash_2048,1,Shell,2,2020-04-15,【ゲーム】BashによるAIプログラミング学習用CUI 2048アプリケーション シェルスクリプトで学ぶゲームプログラミング　 miniMax法、αβ法、negaScout法、ビット処理など
+svaniksharma/2048-solver,1,C++,122,2026-04-04,A solver for the game 2048
+swcp333/2048Gmae-With-AI-,1,C,21,2016-11-12,一个用C语言开发的命令行版2048（带AI）
+syedmujahedalih/2048-post-training,1,Python,6679,2026-10-26,"Learn post-training end to end: 2048 simulation, solver demonstrations, SFT and online RL experiments"
+T-Stewart25/2048-AI-Agent,1,Python,1267,2024-12-10,Local Expectimax and Deep Q-Network based 2048 agent
+tanchongmin/2048,1,Jupyter Notebook,129,2022-03-05,AI to solve the 2048 game
+TechDudie/FortyAIght,1,Python,19,2023-02-19,My attempt to learn more about Machine Learning by creating a 2048 AI bot.
+temmo1004/-CuPy-2048-AIExpectimax-,1,Python,17,2025-01-31,這是一個基於 Python 的 2048 遊戲，使用 CuPy（CUDA GPU 運算） 來加速矩陣運算，並透過 Expectimax 搜尋演算法 來實現 AI 自動遊玩。該程式包含：  核心遊戲邏輯（以 GPU 運算的方式實作） AI 智能代理（基於 Expectimax 搜尋，並使用記憶化快取提升速度） Gym-l
+ThaiDat/Temporal-Difference-Learning-to-Play-2048-Pascal-Version,1,Pascal,20,2021-11-15,A simple reinforcement learning AI to play 2048 games
+ThunderingWest4/2048-AI,1,Python,58,2022-02-06,reinforcement learning to ace 2048 lets gooooooooooooo
+timovelten/2048,1,Python,958,2025-02-24,Playing 2048 with on-policy reinforcement learning. Featuring a custom PPO implementation with action masking.
+tonghua-lin/Alpha2048,1,Python,11921,2026-09-22,Monte Carlo tree search + transformer value prediction based 2048 game solver.
+towrofterra/2048,1,Python,5,2018-11-08,A 2048 spinoff with slight rule changes & an AI wrapper
+triestpa/2048bots,1,-,160,2014-04-10,A collection of scripts to test different heuristics in the web game 2048.
+TrueHOOHA/2048-AI,1,JavaScript,147,2026-12-14,"A 2048 game with bitboard-powered Expectimax AI. Adaptive algorithm selection, smooth animations, warm-texture responsive UI. Vanilla JS, no dependencies."
+TUAHASHAIKH/2048-Ai-Game-Bot,1,Python,93,2026-02-04,
+TwinbeeNg0929/my2048ai,1,HTML,4,2026-07-27,Infinity 2048 game but AI
+UsamaAslam711/2048-game-using-Expectimax-on-console-CLI-,1,Python,72,2023-05-30,2048 game created with expectimax algorithm. It does not have GUI (Graphical User interface). Rather it displayes the result on console/ CLI (command line inter
+UsamaAslam711/2048-game-using-Expectimax-played-by-AI-python-,1,Python,113,2023-06-22,This is a 2048 game with Tkinter using expecti-max algorithm. Language used for coding is python. 
+usstwxy/2048AI,1,C,3,2016-06-27,An AI for 2048 game written in C.
+vasilgeorge/2048_Reinforcement_Learning,1,Python,3,2019-09-25,
+vctrmattos/2048-MCTS,1,Python,341,2023-12-10,(EN) Implementation of a Monte Carlo algorithm for solving the 2048 game. (PT-BR) Implementação de um algoritmo de Monte Carlo para a resolução do jogo 2048
+vector15-05/Manteis,1,Jupyter Notebook,9,2026-12-01,"A Percy Jackson narrative-continuation bot using QLoRA CPT on unsloth/Qwen2.5-7B, with PDF extraction, 2048-token packing, and local Ollama deployment."
+VeryG00dName/2048-ai,1,Python,7699,2024-12-16,an ai to play 2048
+vicliv/2048-AutoSolver,1,Java,348,2021-11-27,Trying to get the best score with an automatic algorithm on the game 2048
+Vladisimoman/2048-assistant,1,Python,993,2026-11-08,"Real-time 2048 move advisor and autoplayer: screen capture, OpenCV + Tesseract board recognition, expectimax solver."
+voandrew98/2048_Game,1,C++,1,2022-09-22,"Created a program in C++ to solve a 4x4 matrix by shifting numbered tiles in multiple directions using functions and vectors. Also, implemented a Hash Map to tr"
+voldikss/EE369-2048-AI,1,Jupyter Notebook,38283,2019-03-19,Use supervised learning (imitation learning) and tree searching approaches to solve the game of 2048.
+voynow/DQN-analysis-with-2048,1,Jupyter Notebook,4335,2020-07-12,"(From 2020) ML Course Final Project - Deep Reinforcement Learning has proved useful in solving tasks bounded by an environment/rules. Q-learning, a popular meth"
+Vritoux/2048-Deep-RL-CPP,1,C++,18,2026-03-24,"My very first public project! A high-performance 2048 artificial intelligence trained from scratch using Deep Reinforcement Learning in C++ (Expectimax, N-Tuple"
+vSparkyy/2048-Expectimax,1,Python,65,2025-02-14,The classic 2048 game developed by Gabriele Cirulli recreated in pure Python with an Expectimax autosolver.
+Vxwilson/2048,1,Java,12,2017-09-11,"a 2048 clone, with a bot."
+vy007vikas/2048-AI,1,C++,156,2014-09-02,An algorithm to auto-solve 2048 game using minimax algorithm along with alpha-beta pruning.
+wanily/2048-AI-master,1,JavaScript,380,2015-06-20,2048 game solver using MinMax Tree and Alpha Beta Pruning
+wdmatthews/squared,1,C#,94869,2021-07-22,A 2048-style game about squaring numbers and solving puzzles for both desktop and mobile on Unity WebGL.
+WeiHanTu/expectimax-2048,1,Python,6359,2025-07-18,This project implements an AI agent for the 2048 game using the Expectimax algorithm. The AI agent is designed to make optimal moves by evaluating possible futu
+WildSphee/2048-Reinforcement-Learning,1,Jupyter Notebook,34,2022-08-27,using tensorflow + jupyter notebook to create a model that plays 2048
+WillSkywalker/2048_monte_carlo,1,Python,992,2015-05-05,A 2048 game based on Tkinter. Use Monte Carlo method to solve.
+wuchen95/2048_RL,1,Python,12,2018-11-14,a DQN trying on 2048
+wwwutz/map2k,1,C,346,2014-06-19,2048 solver
+xiaohuang-ai-lab/2048-decision-lab,1,JavaScript,104,2026-10-21,2048 决策实验室：对比 Jev、大模型与本地 Expectimax 算法
+xiaomuahua666/2048-game,1,JavaScript,2732,2026-08-28,2048 game with WASM expectimax auto-play AI
+YahyaAlaaMassoud/2048-Game-Bot,1,Python,5467,2024-03-12,"Deep Learning based game bot that plays 2048 game, evolved Artificial Neural Network using Genetic Algorithm."
+YaldaNN/2048_Game_AI_Solver,1,Java,473,2025-05-06,
+yanglizi/2048-ai,1,Python,6,2019-01-08,It is a game of 2048. I use reinforcement learning to make it play automatically. The core algorithm is the minimax algorithm( including alpha-beta pruning).
+yanmuuuu/2048Solver,1,C++,567,2026-07-29,自动玩2048
+yauandyau/2048-solver,1,Python,5,2026-08-06,A 2048-solver using pygame
+ymmn/2048-bot,1,Python,5,2015-11-28,
+yoch/2048-AI,1,C++,22,2021-04-27,AI for 2048 game
+yogeshjadhav7/2048-RL-PolicyGradient,1,Python,180,2019-02-06,Attempt to create 2048 simulator using policy gradient via reinforcement learning
+yohaann196/2048-solver,1,Java,6,2026-05-23,java 2048 solver.
+YosukeHiguchi/chainerrl-DQN-2048,1,Python,17,2018-11-29,
+z88a/DQN-2048,1,Python,87,2022-12-03,Use DQN to learn how to play 2048 game
+zclsx/succinct-2048-bot,1,JavaScript,7,2025-03-31,cnm succinct
+zdavid112z/2048,1,C,29005,2020-10-17,An AI that plays 2048 implemented using C++ and SDL
+zhu-yaqi/2048-search-and-rl,1,Python,671,2026-09-11,"A comparative study of search, evolutionary algorithms, supervised learning and deep reinforcement learning on 2048."
+zhuchangzhan/2048_AI,1,Python,32,2020-05-06,Recreating 2048 and build an AI to solve it
+ZoliQua/2048-Game,1,TypeScript,703,2026-12-26,"🔢 Type-safe 2048 in React + Vite + TypeScript — keyboard & swipe, undo, animations, autosave & resume, expectimax attract mode. Standalone and part of Zoltan's "
+1497105876/gw-zqwn2048,0,Kotlin,16347,2026-12-13,用无障碍服务自动玩「最强蜗牛」里的 2048：截屏识别棋盘 + Expectimax 决策 + 模拟滑动手势，全程本地不联网
+15812642/2048-ai,0,Python,349,2026-09-13,2048 AI 训练系统 - 从 DQN 到 N-Tuple 到 C++ SOTA 的完整历程 + Android 移植
+18dubu/2048AI,0,Python,548,2014-10-26,AI solver for 2048 game using minmax and α − β-pruning
+1akin1/2048-ai-expectimax,0,Python,22,2026-06-20,2048 Game with AI Mode
+1DWalker/2048AI,0,Java,73,2018-07-17,2048 GUI and attempt at a neural network and reinforcement learning
+2048-bits-sa-encrytion/bot,0,-,0,2026-02-24,
+3294798852/crouter-autoplay,0,Python,32,2026-11-07,"Configurable Crouter Minesweeper, 2048 and Gomoku autoplay with a Windows portable release."
+5exclamations/2048_game,0,Java,21,2026-10-09,"2048 in Java with a Swing GUI, game simulator, JUnit tests and an expectimax computer player. University project."
+a13x4nder05/minimax_2048,0,Python,16,2021-11-16,just some random 2048 minimax with very shitty code
+a3ro-dev/reflex-2048,0,HTML,2200,2026-12-13,"A 14.5M-param transformer that plays 2048 in one forward pass per move, no search. Distilled from an expectimax teacher for $8.72; 164k mean over 10k games."
+aabs/edx-ai-week4-project,0,Python,80,2017-03-14,minimax and alpha-beta pruning applied to 2048 game
+aaditya09750/2048GUI,0,HTML,33416,2025-07-27,2048 game with Expectimax AI in Python and Pygame.
+aali-22/2048-RL-AI-Solver,0,-,9,2024-10-31,This project aims to implement a 2048 game solver utilizing Reinforcement Learning (RL) and search-based techniques. Our objective is to develop an agent that c
+aar015/2048-deep-rl,0,Python,19884,2022-01-26,Deep reinforcement learning to play 2048
+aar015/rl-2048-player,0,Python,174127,2020-05-06,Reinforcement Learning Agent capable of playing 2048
+Aaronc123814/2048,0,Jupyter Notebook,5378,2026-05-11,"N-tuple TD-afterstate reinforcement learning agent for the game 2048 (~98% 2048, ~94% 4096, ~71% 8192 after 700k self-play episodes, CPU-only)"
+AashuSaudegithub/2048-minimax-AI-Game,0,Python,14997,2026-01-09,"AI-powered implementation of the 2048 game using the Minimax algorithm and heuristic evaluation. The project demonstrates game tree search, decision-making unde"
+AbbyPolaris/2048Bot,0,Python,4,2024-09-26,
+Abhigyanv23/Game-Development,0,Python,12985,2026-07-09,"AI/ML game-playing projects (Sem 3) — BlackJack, Isolation Game, and a 2048-style Mines game, exploring Minimax, Monte Carlo, and DFS search strategies."
+AbhiMokkapati/2048-solver,0,Python,13,2026-10-05,Always-on-top 2048 solver sidekick using expectimax search
+abhishekcoder15/2048-bot,0,Python,2,2021-08-18,This is a 2048 bot that uses 2 playbots to maximize the score.
+abhiswrld/2048-AI,0,Python,398,2026-07-30,A headless 2048 game engine and reinforcement learning agent.
+abpaudel/2048-AI,0,Python,23,2019-02-01,AI that plays 2048 puzzle using minimax
+abz890HAW/WP-Lernfaehige-Systeme,0,Python,4,2018-11-14,Implementation of reinforcement learning for the game 2048
+abzik90/minimax_2048,0,-,0,2023-04-30,A minimax bot implementation for a popular 2048 game
+Acacia-Ma/2048-ai-strategy-visualizer,0,JavaScript,491,2026-10-28,"A browser-based 2048 game with JEV and OpenAI-compatible chat play, local expectimax search, and decision visualization."
+Achilles1012/2048-Q-Learning,0,Python,13389,2024-11-27,Deep Reinforcement Learning Project on 2048 Game
+aconesac/2048,0,Python,854,2026-10-05,A Deep Reinforcement Learning agent that learns to play the 2048 game using Deep Q-Networks (DQN) with TensorFlow/Keras.
+adajed/rl2048,0,C++,31,2017-08-08,Reinforcement Learning agent for 2048 game
+adamnovak0402/AP6UI_2048Solver,0,Python,9,2025-02-27,
+adarshguptacse18/2048-bot,0,Python,6,2022-01-30,
+adithyaabhilash23/2048-DQN,0,JavaScript,34,2026-06-11,
+adithyaabhilash23/2048-Expectimax,0,JavaScript,10,2026-06-10,
+adithyaabhilash23/2048-Expectimax-2.0,0,JavaScript,14,2026-06-11,
+Aegonix/2048-AI,0,Python,92,2026-07-11,"A 2048 player using the Expectimax algorithm, made with Python and Pygame"
+aemann2/2048bot,0,Python,20,2022-06-18,A 2048 bot
+Aequor29/Crack-2048,0,Jupyter Notebook,426,2023-12-15,Final project for Machine Reasoning @ Davidson College. Evalutating Q learnning and Minimax.
+Aert1404/2048-live-advisor,0,Dart,15,2026-07-13,Research prototype of an AI-assisted 2048 advisor using Expectimax and OCR.
+aesha10/Reinforcement-Learning-2048,0,Jupyter Notebook,83623,2022-04-17,
+afloresescarcega/Hydros-2048-Bot,0,Python,132,2015-06-01,Hydrophilicsun's approach at automating a 2048 game. Attempting to reach a 2048 block.
+afskylia/2048,0,Python,81,2020-04-13,Pygame implementation of 2048 w. Expectimax-based AI
+agunturu/minimax_2048,0,Python,6,2018-03-19,
+ahjuyk/2048-reinforcement-learning,0,Python,26200,2021-11-08,
+Ahmed6621/2048-game-with-AI,0,Python,3,2024-07-18,"The 2048 Game with AI brings a fresh twist to the classic puzzle game. In this version, players slide tiles to combine them and reach the 2048 tile. What sets i"
+AhmedFarhan252/2048-Bot,0,Python,59,2020-05-28,A Python bot that plays the 2048 game itself
+ahmedmayad/2048,0,-,144,2014-05-10,A 2048 solver.
+Ahmedmohamedghanem/Game-2048,0,Python,3,2024-07-24,Reinforcement Learning
+AhmedRaisi/2048AIOptimization,0,Jupyter Notebook,7475,2023-12-14,Enhanced AI for 2048 using the minimax algorithm with new heuristics for optimal play. Tests various strategies to maximize scores and efficiency.
+Ahmedwyne/2048-Game-Reinforcement-Learning,0,Python,50520,2025-06-18,
+AiCode4HK/2048-autoplay-game,0,HTML,147,2025-10-02,AI-powered 2048 game with autoplay and history tracking
+aidanvyas/2048-ai-solver,0,Python,40,2025-11-15,"High-performance 2048 AI achieving 61,034 average score with expectimax + bitboards in Rust. Champion/challenger methodology with statistical validation."
+ajaved/2048Solver,0,C,172,2014-12-11,Python program to solve the popular 2048 game. 
+ajhinsvark/2048,0,Python,9,2025-08-22,Different bots for a 2048 AI
+akdeaso/crack128-factorer,0,Python,14,2026-12-16,"Packed-6 Pollard-Brent + p-1 B=2048 factorer for 128 integers <2^62, 2485-byte main.py. Built by an AI agent for make.fun's Crack 128 Big Numbers bounty, $2 in "
+Akira717/2048bot,0,-,0,2022-08-10,
+al-este/2048-DQN,0,Python,5859,2020-03-10,
+al-samin/2048_DQN,0,Jupyter Notebook,832,2026-05-21,
+alanthssss/2048bot,0,JavaScript,4,2026-03-30,A Playwright-powered bot that automatically plays the 2048 game using a greedy heuristic strategy.
+alanthssss/ai-arcade-2048,0,Python,471,2026-03-30,"A minimal project for experimenting with ""AI playing 2048""."
+alanthssss/pw2048,0,Python,327,2026-07-22,"An automation-first 2048 benchmark and experimentation platform for comparing search and reinforcement learning algorithms with reproducible evaluation, reporti"
+aleksibovellan/ai-2048-game,0,Python,27,2024-10-29,AI Heuristics in Python for solving the notorious '2048' Game
+Alessandro-Mac7/2048-DLV-solver,0,Java,2597,2026-08-04,2048 Game with DLV Solver
+alessandrobessi/2048,0,Python,11,2020-10-01,A 2048 backend Python implementation to play around with reinforcement learning algorithms.
+alexander-jiang/RL2048,0,Jupyter Notebook,883,2024-08-02,Reinforcement learning solver for the 2048 game
+AlexanderBiryuckoff/2048bot,0,Python,164,2019-05-01,This is bot that can play 2048 game
+AlexandraUc/Reinforcement_Learning_2048,0,Python,3249,2025-03-01,
+AlexGeControl/Artificial-Intelligence-03-Adversarial-Search-01-2048,0,Python,436,2017-12-16,2048 solver using adversarial search.
+alexyzha/2048-Neural-Network-ASM,0,Assembly,3079,2024-11-25,N-tuple neural network written in x86 assembly
+AllenXT/2048,0,Python,13,2024-06-19,an AI for the 2048 game using the expectimax search algorithm
+almawang/2048SolverProject,0,Java,378,2016-10-13,Final project for my artificial intelligence class
+almutwakel/2048-RL-env,0,Jupyter Notebook,102,2022-01-11,Using Reinforcement Learning to learn to solve 2048
+amityadav03/2048-Bot,0,Python,82,2019-05-15,
+amonraknight/2048-DQN,0,Python,4500,2024-01-06,A DQN solution to game 2048 for learning purpose.
+anasstaha/2048GameAI,0,Python,75,2018-07-12,Bot to solve the 2048 game
+anderson-/2048Bot,0,CSS,632,2014-11-10,"Approach using a greedy algorithm, it never reached a 2048 tile :("
+andlon93/2048_expectimax,0,Python,138,2016-01-03,Solving 2048 game using expectimax. AlfaBeta was tried but was not as good. Includes a GUi as well.
+andnp/2048ReinforcementLearning,0,C++,12,2016-01-07,
+AndreasLF/2048-game-bot,0,Python,12,2020-09-28,🕹️ DTU Project - 2048 bot using the Monte Carlo search method
+andreasmz/2048,0,Rust,7,2025-08-01,"A toy project to learn Rust by implementing 2048 as a fast library with a wrapper for Python. Also, some reinforcement learning will be tried"
+AndreKoraleski/2048,0,-,2,2026-12-01,Learning to play 2048 with reinforcement learning on grids of variable size
+Andrew1OOO/2048-Monte-Carlo-Ai,0,Python,69,2021-07-14,game
+AndrewBystrov/2048bot,0,JavaScript,3,2016-09-01,Bot for game 2048
+andrewhowardqueens/rl-project,0,Python,1415,2024-04-16,"Reinforcement learning project, modelling the game 2048 for CISC 474."
+andro98/2048,0,Python,4937,2019-05-01,AI Project implement Game Bot for 2048
+andyqueyl/expectimax-2048,0,HTML,16,2026-10-12,"An expectimax search that plays 2048 in the browser, with tunable heuristic weights"
+AniketT0008/2048-rl-agent,0,Python,50231,2026-11-21,Locally trained N-tuple reinforcement learning agent for 2048
+anitasv/twentyfortyeight,0,JavaScript,14,2019-05-02,2048 Solver
+anitasv/twentyfprtyeight,0,-,0,2019-05-02,Solver for 2048 game.
+ankitgangal/AI2048,0,Java,144,2014-04-02,Bot to solve 2048
+Anson2251/solve2048,0,TypeScript,408,2024-06-24,solve 2048 games
+AntoineToubhans/2048-reinforcement-learning,0,Jupyter Notebook,46,2018-01-27,
+antojoseph/2048-rl,0,Python,89,2026-03-25,GRPO reinforcement learning for training Qwen 2.5 VL to play 2048 via MCP
+anukin/2048ai,0,-,0,2014-08-24,just trying solver for 2048 through ML
+Anyalouise/2048-Reinforcement-Learning,0,Jupyter Notebook,9,2021-03-16,
+apeksha235/2048-Game-Reinforcement-Learning,0,Python,10,2024-04-09,
+apollowangjunbo/autoplay2048_python,0,Python,690,2018-03-29,
+Aprendizaje-por-Refuerzo/tp-2048,0,Python,23,2026-10-09,"TP 2048, con ejercicios con entrega que comparan minimax con Q-learning"
+Ar-196/2048solver,0,-,0,2023-11-22,
+AravindVasudev/2048,0,TypeScript,2470,2021-09-13,A clone of the game 2048 using Angular 6. This implementation comes along with an AI solver built using expectimax algorithm with a depth limit of 5 and a simpl
+arg-min-x/2048mcdt,0,C,107,2020-02-29,2048 AI that use a monte carlo decision tree
+AriyeTheCruel/2048,0,C#,4,2019-10-14,a c# 2048 solver
+Arjunbhardwaj1509/SOC-2048-with-reinforcement-learning,0,Jupyter Notebook,21,2025-07-07,SOC/2048 with reinforcement learning
+arjunnsinghh196/Reinforcement-Learning-for-2048,0,Python,27,2026-08-17,"A self-study path through reinforcement learning, from tabular Q-learning and SARSA on toy grid worlds, through Monte Carlo evaluation and REINFORCE policy grad"
+Arnav-Deoghare/2048-RL,0,Python,141,2026-10-18,A 2048 game environment built from scratch in Python to experiment with reinforcement learning algorithms and compare their performance.
+arnavakhetan/ThePolicyMakers,0,Jupyter Notebook,4794,2026-12-13,Reinforcement learning model policy analysis using DQN and 2048.
+arpit-my-alt/2048,0,Jupyter Notebook,58,2026-07-01,2048 puzzle solver
+arstrasser/2048-solver,0,Python,26869,2019-12-06,
+arthur-fontaine/2048-bot,0,TypeScript,21,2025-11-03,
+AryaShah05/2048-Solver,0,C++,11,2026-07-13,An autonomous 2048 game solver using the Expectimax search algorithm with a parameterized heuristic evaluation function.
+AsemAbdelfattah/2048-RL-Agent,0,Python,53325,2026-12-24,"2048 agent: a relay of seven neural networks trained with TD afterstate learning, with a web app to watch it and play against it"
+Ashenn1/2048-GameSolver,0,Prolog,3,2018-09-01,Program made to attempt to solve 2048 game by achieving 2048 tile while maximizing the efficiency and success rate using minimax algorithm & alpha beta pruning.
+Ashes-Mondal/AI_Plays_2048,0,Python,5,2021-03-29,Used ExpectiMax Algorithm (Variation of MiniMax) to solve the problem.
+ashishmanthena/2048-td-learning-agent,0,Python,60,2026-11-30,"Agent that teaches itself to play 2048 through self-play, using TD(0) afterstate learning and an n-tuple network. Numba-accelerated game engine, unit tests, lea"
+ashrith01/2048-Game-Using-Deep-Reinforcement-Learning,0,Jupyter Notebook,8313,2026-09-08,"Deep RL agent that learns 2048 from scratch and reaches the 1024 tile. DQN vs Dueling DQN in PyTorch, tuned with Optuna; both beat the published deep Q-learning"
+asirota12/2048bot,0,Python,1,2017-02-09,
+AthiestAtom/2048-neonAutoplay,0,HTML,10,2026-08-16,
+AthiestAtom/2048-neonAutoplayPWA,0,HTML,10,2026-08-19,"Just my previous game now as a progress web app, can be played offline, and fixed some animation bugs too."
+austinmiller/2048_solver,0,JavaScript,172,2014-03-23,A solver that autoplays the newly popular 2048 game.
+avikj/2048-AI,0,Python,8,2018-02-18,"AI experiments with 2048. Will attempt fixed topology neuroevolution, neuroevolution of augmenting topologies, and reinforcement learning."
+avivis/2048-solver,0,Python,7,2023-11-06,Intelligent 2-player 2048 solver implemented with minimax algorithm with alpha-beta pruning and various heuristics.
+ayushgarg95/ai-solver-2048,0,C++,25,2017-02-25,"This program uses expectimax optimization as the basic AI algorithm, along with a highly-efficient 64-bit representation of the playing board. This allows it to"
+b-castleman/2048Solver,0,Python,13,2022-11-05,Solving 2048 in under .2 seconds per user turn with expectimax
+bar-azizi/2048-AI-agent,0,Python,99,2025-04-05,"A smart agent for high scores in 2048 game that uses minmax and expectimax algorithms, alpha-beta pruning and heuristics."
+barisbas1/Auto2048Bot,0,-,0,2025-07-28,2048 bot apk
+barisbas1/Auto2048Bot1,0,-,2,2025-07-30,2048 oyununda oynayan Android bot
+Bartelix/2048bot,0,Python,2,2019-04-04,
+bASEstr/2048solver,0,Python,9,2026-08-24,based on https://github.com/TheoKanning/2048-Python-Bot
+bathtubed/2048_Bot,0,JavaScript,200,2014-03-27,My Bot which plays 2048 (like autorun0
+bdroen-dane-dewt/2048-bot,0,Rust,45,2026-07-27,update bundle.js
+Be-Tap-Code/Solve-2048-by-DQN-Double-DQN-and-Dueling-DQN,0,Python,514,2024-06-16,This is my project in CS106
+Be0JY/2048Bot-PyAutoGui,0,Python,23,2017-07-07,
+Bedeux/2048_IA,0,Python,30233,2026-08-29,Reinforcement Learning Project
+beitangchiyan12138-tech/2048-ai,0,JavaScript,727,2026-12-13,2048 + Expectimax AI：教练点评、和 AI 对决（同样的运气，先到 2048 的赢）
+ben-251/2048-bot,0,Python,89,2023-12-14,Minimax bot that attempts to play 2048.
+benchungiscool/2048-dqn,0,-,17,2026-01-22,DQN-based suggestion engine for 2048 and game simulator.
+benpbo/2048-Discord-Bot,0,-,0,2020-08-19,2048 game bot
+bentonkt/2048AI,0,-,0,2023-06-16,Using reinforcement learning to create an agent that plays 2048
+berkay-dincer/2048-ai-mcts,0,Python,34,2017-03-17,AI playing 2048 with a modification of Monte Carlo Tree Search
+berkfatihturan/2048-bot,0,Jupyter Notebook,204,2023-03-31,
+BGrier00/2048-ai,0,Python,10,2022-04-06,A bot designed for the popular game '2048' which implements Monte Carlo tree searches to make intelligent decisions.
+bhavin1801/2048-Reinforcement-Learning,0,Jupyter Notebook,90,2025-08-02,SOC PROJECT REPO
+bhavyakaria/Puzzle-Solver,0,JavaScript,259,2020-02-14,Final year project in which implemented Minimax and Monte Carlo Search Tree algorithm on the game 2048
+bhishan/2048autoplay,0,Python,1,2016-04-30,Genre - Time Kill
+big-pin/2048Bot,0,Java,131,2014-04-01,
+bil21071/AI-2048-GAME-USING-PYTHON,0,Python,7,2024-01-31,AI 2048 game using Python that uses Monte carlo Algorithm.
+bingingingin/2048-ai,0,Python,92,2026-09-11,2048 自动挑战 65536：C++ Expectimax、WebAssembly 在线版与 Python 本地版。Apache-2.0。
+bitfexl/2048,0,Java,30,2023-05-19,2048 game/solver written in java.
+bitosaez/2048,0,Python,634,2019-03-17,"Implementation of Artifitial Intelligence algorithm Minimax, employed to built an agent that plays against other agents on a modified version of the game 2048 a"
+BiwefC/DQN2048,0,Python,13,2021-07-07,
+blaufish/R2048,0,Java,3,2018-09-25,Recursive 2048 solver
+blithersoup/2048-solver,0,C++,17415,2024-11-21,2048 game with solving algorithms
+Bloodaxe90/2048_Expectimax,0,Java,70,2026-12-18,Expextimax AI for 2048 with JavaFX UI
+BMerron04/2048-Game-AI,0,Python,15,2026-05-30,2048 game with an Expectimax AI solver built in Python. Watch the AI play in real time or let it run at full speed. The solver uses a 4-signal heuristic (empty 
+BobbyZbp/rl2048,0,Python,209,2026-01-22,2025 Fall Semester: Reinforcement Learning Project about Game 2048. Used Deep Q-network agent learn policy.
+boki-bot/2048,0,JavaScript,80903,2025-01-10,
+bolgapdf/2048AI,0,Python,10,2024-10-18,The classic 2048 game solved in real time with AI using an Expectimax algorithm.
+bozhidar-stoykov/dqn-2048,0,Jupyter Notebook,271,2022-10-27,
+brendanmcgarry/2048solver,0,Jupyter Notebook,2174,2018-11-17,This is a 2048 C++ game and solver
+brian-16/2048-expectimax,0,Python,48,2026-12-10,Expectimax agent for 2048
+Britwad/2048Solver,0,Java,16,2024-10-10,
+browse780/2048_bot,0,Python,6,2023-07-24,This is my first script so I have to training all
+brunocmorais/mcts-2048,0,TypeScript,92,2024-08-23,Simple 2048 implementation written in TypeScript and a page to solve it using MCTS (Monte Carlo Tree Search)
+bryan-l-serrano/2048solver,0,Python,0,2016-10-06,
+buduboti/2048-monte-carlo-AI,0,Python,11,2023-02-10,
+Buffett111/2048game,0,Python,43,2026-07-19,A reproducible terminal 2048 engine with selective Expectimax AI
+bychou/2048-Solver,0,Python,284,2015-02-05,
+BYTE-Club-CCNY/2048-AI,0,Python,771,2024-10-07,"A 2048 AI agent trained with Q-learning and reinforcement learning algorithms to explore possible random moves in the game that can in turn yield high reward, t"
+C-Elegans/2048NN,0,Objective-C,40,2016-04-20,2048 solver using a neural network
+C0deSamurai/deep-2048-shredder,0,Python,181,2017-02-24,A 2048 game with an AI powered by reinforcement learning
+Cabezueloo/Bot2048_Solver,0,Python,22,2025-02-07,
+CaioUeno/2048-player,0,Jupyter Notebook,53,2020-08-15,"A player of a emulated 2048 game, trained using reinforcement learning"
+camerona93/2048Solver,0,Java,160,2014-03-21,
+cameronmathis/2048Solver,0,TypeScript,48,2025-09-11,"This project applies a genetic algorithm to the 2048 game, evolving strategies that maximize score and improve tile placement over time. Instead of hard-coding "
+CamilaR20/RL-for-2048,0,Python,11021,2024-05-21,Convolutional DQN Agent vs 2048.
+candale/2048_bot,0,JavaScript,212,2014-11-03,Bot written in javascript that plays 2048 game
+CankatSarac/jev-arcade,0,Python,118,2026-10-31,"Can a System One model play arcade games? TypeSafe's Jev plays Tetris, Snake and 2048 — benchmarked against random and heuristic baselines."
+caroline430/2048-rl-arena,0,Python,87,2026-01-06,2048 RL Arena is an end-to-end deep reinforcement learning project that trains AI agents to master the game 2048. The project implements and compares Deep Q-Net
+catalinsh/2048-minimax,0,Jupyter Notebook,12,2022-11-15,Python implementation of the 2048 minigame together with min-max AI solving.
+Caykroyd/2048-AI,0,Python,6,2019-03-26,Reinforcement Learning for the 2048
+cb-cburdine/Juno2048,0,Python,3386,2026-05-29,"A reinforcement learning AI model that plays 2048. It was created and runs entirely in Juno, in order to familiarize myself with python on IOS."
+cedricongjh/2048-AI,0,Python,6701,2020-07-10,2048 game AI using pygame and expectimax algorithm
+Chadyshack/2048-reinforcement-learning,0,Jupyter Notebook,155,2023-12-13,"Project for CS545 at Colorado State University Fall 2023, Chad Schwenke and Logan Cadman."
+chandradipta/2048-Game,0,HTML,9,2025-08-23,"A modern 2048 game built with HTML, CSS, and JavaScript. Features multiple undo, AI autoplay, touch/swipe support, dark mode, smooth animations, and game overla"
+CharlieHubbard7/2048-rl-sandbox,0,JavaScript,3762,2026-12-04,"Play 2048 against five trained models (N-tuple TD learning + expectimax, DQN, PPO), all running in the browser"
+charliew123-code/2048-bot,0,CSS,114,2025-05-20,A bot for 2048.
+charpi/fsharp_2048_bot,0,F#,112,2014-07-01,FSharp Bot to play 2048
+chekfung/2048rl,0,Jupyter Notebook,588,2022-11-29,2019 Hack @ Brown Project that uses reinforcement learning to play 2048 
+chengscott/TDL-2048,0,C++,39,2019-05-26,Temporal Difference Learning for Game 2048
+chihongtao91/PuzzleSolver,0,Python,48,2017-04-21,"Simple 2048 solver, Sudoku solver"
+chihuahua4307/2048,0,Python,104,2026-05-23,Reinforcement Learning model that plays 2048
+ChiuMungZitAlexander/2048-autopilot,0,TypeScript,3506,2026-12-17,One-click 2048 autoplayer for play2048.co: a bookmarklet or userscript with an expectimax AI
+chris-moreton/2048Solver,0,Java,2612,2015-07-13,Java code that plays the infuriating and addictive game 2048 at a high level
+chrisliu529/s2048,0,Ruby,33,2015-12-21,a 2048 solver
+chrisstasiowski01/2048_ai,0,Python,2,2022-06-29,An AI agent that solves the popular mobile game 2048 using an expectimax algorithm.
+ChristianFieldhouse/2048_bot,0,Python,1,2022-04-05,bot to play 2048 on android
+Chtchou/2048_agent_solver,0,Python,10,2018-06-26,This project provides an agent which intelligently play 2048-puzzle Game by following a minimax algorithm with alphabeta pruning and specifics heuristics.
+chukfinley/2048,0,Python,42264,2026-09-16,"2048 with a graphical interface and an auto player: expectimax search in C plus an n-tuple network trained by self play. Average 306795 points, 85 percent of ga"
+Chupakabra0/Monte-Carlo-2048-AI,0,C++,197,2021-12-13,
+ciallosup/RL-2048,0,Python,41465,2026-08-18,Using reinforcement learning methods to play game 2048
+cjahnel/comp-560-final-project,0,Jupyter Notebook,25746,2026-04-21,Final project for COMP 560 at UNC Chapel Hill. An attempt to beat 2048 with AI by using expectimax on the state tree.
+cjyclaire/AISolver2048,0,CSS,222,2015-12-13,An AI solver for 2048.
+classroomplus/2048bot,0,Python,20,2022-07-06,
+cluocal/2048_expectimax,0,Python,744,2022-11-03,
+CoanhHeo/2048Autoplay,0,Python,259,2025-12-03,2048 Autoplay
+code1word/2048-AI,0,Python,11,2022-01-11,An AI that plays the popular number game 2048 by implementing a minimax algorithm.
+codingnooob/2048bot,0,JavaScript,1416,2026-11-30,
+ColorfulOrangeCN/2048-dqn,0,-,3,2024-12-10,
+commChe-ndrw/2048_bot,0,Python,6,2025-07-05,telegram bot 2048
+Comrade100/2048-Game,0,JavaScript,23,2026-08-27,"A modern, glassmorphic 2048 puzzle game featuring an AI Expectimax solver, Web Audio API sound synthesis, 3x3 to 6x6 grid sizes, customizable themes, undo suppo"
+conner-replogle/2048-bot,0,Python,134,2025-12-23,
+Corentinjst/2048-RL,0,Python,8749,2026-03-19,A deep reinforcement learning agent that learns to play 2048
+covaithe/2048bot,0,JavaScript,168,2014-04-09,A bot to play the game 2048
+coyote240/2048Solver,0,Jupyter Notebook,33,2016-07-01,"So I can maybe stop playing this blasted game, why not write a program to play it for me?"
+cristovao-trevisan/2048Solver,0,JavaScript,24,2016-02-17,
+cros107/2048AI,0,C++,10,2024-04-11,simple expectimax AI for 2048
+CubeyTheCube/2048-tables,0,C++,357,2024-05-13,Brute force 2048 solver
+d-marcos-m/2048Bot,0,Python,6907,2022-12-08,Bot for playing famous 2048 game using polls in Twitter
+danielbarco/2048,0,Jupyter Notebook,147298,2022-07-11,reinforcement learning tests
+danieljarrett/Solver-2048-Game,0,Python,8,2021-11-05,An AI for the 2048-Game through Minimax with α-β Pruning and Gradient Descent for Heuristic Weights.
+DanilReznickyi/2048GameBot,0,Python,3,2024-12-10,
+danivngopro/2048bot,0,JavaScript,93,2026-09-23,"Bot that plays play2048.co and reaches 2048: expectimax solver + screenshot board reading, no AI model"
+danoobbos/2048solver,0,Python,29,2024-07-21,
+danrcarneiro/2048-Monte-Carlo-Search,0,Jupyter Notebook,109,2023-06-23,
+dansenglund/2048-AI,0,Python,5,2020-04-16,Expectimax based 2048 solver written in python
+darwindev2002/cse150b-sp22-pa2-2048-expectimax,0,Python,6207,2024-02-12,
+DavGoodman/AutoPlay2048,0,Python,0,2023-02-07,Automatically opens and plays the 2048 game in browser
+davidluescher/2048-ai,0,Python,32,2019-10-25,
+davidschraedel/2048-bot,0,TypeScript,199,2026-11-12,
+dbalabka/2048bot,0,JavaScript,140,2014-04-06,
+dbking77/rl2048,0,Jupyter Notebook,415,2023-12-20,Reinforcement Learning on 2048 Game 
+dedelstein/ai2048,0,Python,16,2025-06-02,2048 ai solver
+DeniKram/rl-2048,0,Python,1128,2026-06-06,A Reinforcement Learning project for solving the 2048 puzzle game using Deep Q-Networks (DQN) implemented in PyTorch.
+DenysPiven/Bot-2048,0,HTML,7473,2026-11-06,Bot for the mobile 2048 game on Mac via iPhone Mirror. 
+DerrickPikachu/TDL2048,0,C++,12,2021-07-01,The Temporal Difference Learning practice with game 2048
+devavava/2048-Reinforcement-Learning,0,Jupyter Notebook,30,2023-01-28,Playing 2048 using Reinforcement learning
+DevayaniShivankar/2048-ai-solver,0,JavaScript,260,2021-10-31,Minimax with alpha-beta pruning to solve the famous 2048 game
+devontehillman/2048_solver,0,Python,678,2023-10-06,
+dexter134/2048Solver,0,C#,33,2017-04-04,
+DhruvLohani1/2048-Solver,0,Python,10,2025-06-25,2048 Solver
+differentialmanifold/2048-rl-lab,0,Python,28783,2026-10-11,"Research on search and reinforcement learning for 2048: MCTS, A2C, PPO, reproducible experiments, and learning curves."
+Digya053/2048,0,Python,7,2019-02-01,Plays 2048 using minimax algorithm with alpha beta pruning.
+Dillon-Crookshank/Expectimax-2048,0,JavaScript,307,2024-05-26,
+DineshKrithi/RLfor2048,0,HTML,10767,2026-09-20,Train a CNN to play 2048 using reinforcement learning
+DinohRatiarisandy/2048-game-with-expectimax,0,GDScript,78,2024-06-04,2048 with expectimax for the autoplay (botSolver/AI)
+djcunningham0/2048_reinforcement_learning,0,Python,194,2026-04-09,
+djontology/2048solver,0,CSS,224,2014-08-04,2048solver
+dmr121/2048,0,JavaScript,585,2019-12-10,2048 AI Solver
+dolgovnik/2048riddle,0,Python,11,2022-09-09,2048 Telegram bot
+dpadlipsky/2048Bot,0,Python,43,2018-10-15,
+dparker2/2048-Expectimax-AI,0,TeX,6743,2017-04-22,Implementation of Expectimax for an AI agent to play 2048
+drazvan91/2048bot,0,C#,492,2014-11-06,
+dream109ever/2048_animation_and_auto_algorithm,0,C,965,2026-05-02,"Based on ralib for animation and minimax pruning algorithm, a 2048 game implemented in C."
+drewto/2048_bot,0,Python,6,2019-09-08,Plays iterations of the same 2048 game
+Drukob/2048DQN,0,Jupyter Notebook,70,2020-07-09,AI for learning the game 2048 on its own
+ducminhkhoi/2048AI_solver,0,Python,121,2017-09-28,
+duken72/2048,0,Python,37810,2022-09-11,Fast and Simple Reinforcement Learning for 2048 game based on Linear Value Function
+duncanmortimer/twoohfoureight,0,Jupyter Notebook,134,2019-08-16,Playing 2048 with reinforcement learning
+DyerSituation/2048-solver,0,Python,6,2018-03-17,
+ecxx/2048bot,0,Python,9,2019-10-16,2048 EMM Bot
+edi-rose/2048-bot,0,JavaScript,7,2018-03-31,
+Edoubek1024/2048-Solver,0,Python,14,2025-01-23,An AI program that plays 2048
+edu230991/drl-2048,0,Python,6,2018-12-16,Attempt to use reinforcement learning to teach an AI to play 2048
+EdvardSire/2048,0,Python,307,2022-10-01,Heuristic 2048 solver
+eemmuh/twenty-forty-eight,0,Rust,126,2026-04-13,Implementation of Expectimax algorithm to beat 2048
+EGGFang/DRL2048-AI,0,Python,31,2025-02-06,A Deep Reinforcement Learning Agent for Playing 2048
+electr0sheep/2048-solver,0,Python,8,2016-03-29,2048 game
+elill2004/2048-AI,0,Python,5,2023-10-17,I created an AI to try and beat 2048 using a monte-carlo algorithm approach. Credits to Yangshun Tay for creating 2048 in Python which I used to run 2048.
+ellindsey/2048-Solver,0,Python,136,2014-09-05,"This is a simple Python program for automatically playing (and usually winning) the web game 2048.  This demonstrates an easy method to find another window, ext"
+elm200/2048-with-ai-teacher,0,HTML,47,2026-08-05,AIヒント機能付き2048パズルゲーム
+ELToulemonde/ml_2048,0,Python,39,2018-05-23,A bot playing 2048
+elyne-bot/studi-kasus,0,C++,134,2025-11-26,berisi game 2048
+emiryucedag/Heuristic-Driven_2048_AI_Agent,0,Python,658,2026-04-10,"An autonomous AI agent for 2048 utilizing Expectimax search, state caching (Transposition Tables), and a monotonic 'Snake' heuristic matrix to achieve the 8192 "
+EmmanuelMess/2048AI,0,Java,79,2020-07-13,Use reinforcement learning to win 2048
+EmmanuelMess/2048AIC,0,C,8,2021-05-23,"A 2048 ai in C, done with Temporal Difference Learning of N-Tuple Networks for the Game 2048"
+energ0x/Solver2048_mono,0,C,108,2026-09-13,"Бот для гри в 2048, модифікований відтягувати складання останньої плитки, щоб набрати більше балів"
+EquaTechnologies/2048SMIGHT,0,PowerShell,0,2023-05-26,2048 bot in PowerShell
+eren-o23/2048-bot,0,Python,43139,2026-12-11,
+eric-zzhou/ReinforcementLearning,0,Python,49593,2024-07-26,2048 Bot created using Evolutionary Reinforcement Learning and Genetic Algorithms. Will add more in the future.
+ericdum/rl-2048,0,-,0,2024-12-09,reinforcement learning 2048
+EricLaMere1970/CS4100FinalProject,0,Python,1782,2025-12-09,Solving 2048 with Reinforcement Learning
+EricThoma/et-2048,0,C,168,2014-12-28,2048 bot written in C
+ertugrulyilmaz99/Analysis-of-2048-Minimax-Agent,0,-,4455,2021-01-28,Project includes the analysis of an existing artificial intelligence project. Project is about solving the puzzle with minimax agent.
+EthanCornell/2048,0,HTML,401,2025-05-05,"A browser-based 2048/8192 puzzle with an Auto-Run AI that uses iterative-deepening Minimax and α–β pruning to quickly evaluate moves under a time budget, then e"
+eto1302/2048-Bot,0,-,1,2022-02-23,
+EugeneDar/Minimax-2048,0,Java,14,2022-02-20,Minimax for a game 2048. Now without alpha beta cutoff
+euluann/2048-montecarlo-py,0,Python,134,2026-04-28,"Recreation of 2048 in Python, including Monte Carlo algorithm autoplay."
+exit-the-moat/moatgate-plugin-minimax-h3-image,0,Python,103,2026-12-27,"50B DiT + 32B Qwen3-VL native 16.8 MP / 2048² image generation & multi-ref editing on 1, 2 or 4 p150a; user-sourced HF download + local quantization tooling onl"
+fabiancannaheim/2048,0,Python,42,2024-03-22,Expectimax algorithm to beat the game 2048
+FabioWanner/2048-RL,0,Python,46700,2025-09-19,An approach to solve the 2048 game using reinforcement learning in the context of a coding challenge
+fabricerenard12/2048_Solver,0,C++,26378,2023-07-31,A Monte Carlo based solver for the popular 2048 game
+Falci/2048Solver,0,JavaScript,116,2014-03-18,
+FalseDev/Twitter2048Bot,0,Python,77,2021-01-15,Twitter meets the 2048 game!
+Fangyuan025/2048-rl,0,HTML,17424,2026-06-22,"2048 AI trained with reinforcement learning (N-tuple network + TD afterstate): plays by itself in the browser, with a versus mode. Pure CPU; after 160k games re"
+farelbayone/2048,0,TypeScript,13,2026-12-04,"A modern 2048 game built with React, TypeScript & Tailwind CSS — featuring smooth animations, swipe controls, undo, dark/light themes, and an expectimax-powered"
+fatorius/2048-mcts,0,Python,3302,2026-10-08,A 2048 algorithm using Monte-Carlo Tree Search
+feipiao594/2048,0,Python,13,2024-08-05,2048 reinforcement learning
+fidaacherni/Policy-Gradient-Methods-for-the-2048-Game,0,Python,1665,2025-01-23,"The aim is to implement and analyze different policy-based reinforcement learning algorithms, for solving the 2048 game using Policy Gradient methodsincluding R"
+FraDePace/EdxCourse_2_2048,0,Python,26,2017-06-06,"An agent to intelligently play the 2048-puzzle game, using minimax algorithm, alpha - beta prouning and heuristic"
+Frky/2048,0,C,212,2015-03-12,Heuristic-based 2048 solver
+ftwwwmbkhsh-bot/2048,0,-,0,2025-10-28,لعبه متاحه للجميع
+FurtherAI/2048,0,Python,3606,2022-01-13,Playing the 2048 game with the minimax algorithm. Algorithm usually succeeds and has reached 4096.
+g8787856/2048-rl,0,Python,52,2019-01-08,a reinforcement learning practice using 2048 game
+gabcodingapp-dev/tetra,0,Kotlin,142,2026-09-17,Tetra - a floating 2048 auto-player. Accessibility screen parser + expectimax AI that swipes the real 2048 game for you.
+GabrieleG99/2048-rl,0,Jupyter Notebook,13,2025-10-19,A Reinforcement learning project to train an agent to play the game 2048
+Gadzila0034/tg2048-bot,0,Rust,6,2025-10-04,Game_2048
+gameAutomationMNNIT/2048Automated,0,Python,4,2018-04-26,Soft-bot to play 2048 game on website
+garychen319/2048-Guru,0,Python,27,2017-12-08,AI to optimally solve the 2048 game
+Gauravsharma-20/2048-Game-With-AI-Solver,0,Python,176,2020-10-14,[Desktop Application] Recreated 2048 Game by Gabriele Cirulli with  an AI Solver.
+gavin-stork/2048-ai,0,TypeScript,45,2026-09-10,A web-based 2048 game with human play and an AI-powered solver using the Expectimax algorithm.
+GDKennell/2048,0,C++,430,2017-09-17,2048 solver
+GenghisKhal/2048-trainer,0,HTML,16,2026-11-24,"Teaches a computer to play 2048 with n-tuple TD learning, plus a live training dashboard"
+GesCoode/2048,0,Python,3,2026-04-06,The game of 2048 with GUI and bot
+ghandour13/2048_Game_Reinforcement_Learning,0,Jupyter Notebook,11548,2024-07-10,"Developed a Deep Q-Network model to optimize gameplay in the 2048 game, focusing on reward maximization and strategic navigation."
+GiaBaoPham/DQN-Double_DQN-Dueling_DQN_for_2048_game,0,Python,5263,2024-09-11,
+giangduong36/2048-Bot,0,Python,31,2017-05-05,2048 AI Bot
+gianghp123/2048-expectimax,0,Python,102,2025-05-11,
+gil9red/web_2048_bot,0,Python,108,2019-03-26,Game 2048 bot (#python3 #qt #2048 #bot #gui)
+Ginotuch/2048_solver,0,Python,17,2018-03-10,2048 Solver will try to find the highest score in 2048 it can
+giodamelio/2048Bot,0,CoffeeScript,140,2014-04-15,
+gmroue01/2048_Agent_MonteCarlo_Tree_Search,0,-,228,2026-12-06,
+Gonzalo-Soba/cartpole-2048-ai-agents,0,Jupyter Notebook,1955,2026-10-25,"AI agents for CartPole (Q-learning, Stochastic Q-learning) and 2048 (Minimax with alpha-beta pruning, Expectimax). Artificial Intelligence course project, ORT U"
+Grammercy/2048bot,0,Python,59,2026-10-07,
+gravlaks/2048_python,0,Python,39,2021-12-16,2048 Implementation and alphazero solver
+greyfertich/2048-bot,0,Python,606,2020-05-12,2048 AI bot written in python
+groetjens/2_3_2048_Game,0,Python,8,2022-10-05,working expectimax
+grs45/Monte-Carlo-2048,0,Python,230,2026-04-14,
+gstvolvr/twenty-forty-eight,0,Scala,16,2025-05-18,solver for 2048 tile game
+GuillermoUrcera/dqn_2048,0,Python,16,2018-09-23,Learning to play 2048 via DQN
+GuilongAaron/2048Solver_AdCollection,0,JavaScript,688,2024-02-24,
+gumerart/gumer2048bot,0,TypeScript,17,2025-12-16,2048 from gumer
+gusye1234/2048-RL,0,Python,34187,2022-01-23,Playing 2048 by reinforcement learning
+Gymnopediese/2048-Bad-Solver,0,C,3791,2024-01-04,2048
+gz00001/2048-trainer,0,TypeScript,434,2026-12-28,"Self-training 2048 bot. TD learning on a Cloudflare Durable Object, a new champion each generation, capped at 80% of the free daily budget. Watch it play live w"
+HadiAsiaie/2048-Solver,0,JavaScript,9176,2014-07-28,An AI solver for 2048 game.
+hajoch/2048solver,0,Java,200,2014-11-26,Artificial Intelligence solver for the 2048 game using the Expectimax algorithm.
+Harievashini/2048_using_Reinforcement_Learning,0,Jupyter Notebook,475,2021-02-05,
+HCMUSMaster/dqn-2048,0,Jupyter Notebook,479940,2026-05-15,Deep Q-Network for 2048 game
+Hdidogs/2048Solver,0,Java,5,2024-04-14,
+healthy02/2048-Solver,0,Jupyter Notebook,21,2026-06-26,This algorithm solves the game 2048 using the Minimax approach. 
+HelloBryte/2048-AI-Expectimax,0,Python,36,2026-08-28,🎮 Intelligent 2048 AI using Expectimax algorithm with genetic weight optimization | 基于期望最大化算法的智能2048 AI，支持遗传算法权重优化
+henrlly/2048-solver,0,Python,634,2026-09-22,2048 solver
+HenryMBaldwin/RL2048,0,Rust,34,2024-06-09,Quick foray in Reinforcement Learning because I don't have the patience to get 8192 myself. 
+henrynine/2048,0,Python,1470,2021-09-02,Expectimax AI to play 2048
+HePlayer/2048AI-MiniMax,0,Python,53,2025-11-05,Implemented 2048AI by MiniMax algorithm and its optimization methods
+heydabop/go2048,0,Go,192,2014-05-12,2048 bot and Go exercise
+himaniyadaviitp/2048,0,-,0,2024-07-25,2048 game using Minimax Algorithm and py game
+hoanghonghuy/CSharp-2048-Game-Solver,0,C#,326,2025-07-24,"An AI solver for the 2048 game, built with C# and the Expectimax algorithm."
+hoganj15/Reinforcement_Learning_2048,0,Jupyter Notebook,8,2021-06-21,2048 using Monte Carlo Tree Search
+holdenlippert/2048-AI,0,Python,4,2019-10-01,An expectimax-based AI for the 2048 game.
+HomerusJa/2048,0,Rust,36,2026-07-04,A 2048 bot written in Rust
+huahangli/phd-2048,0,JavaScript,578,2026-11-21,PhD 2048 with browser-based Expectimax and local game replays
+Huang20130019/2048-DQN-AI,0,Python,17,2025-04-20,"A Deep Q-Network (DQN) agent for playing 2048, with Pygame visualization."
+HuSao/2048cupcakes-userscripts,0,JavaScript,18,2026-09-01,"An AI-enhanced Tampermonkey userscript for 2048 Cupcakes with smart hints, adjustable autoplay, auto restart, and neon effects."
+HusineRzaKhan/2048Game_AI_Solvers,0,Python,65,2026-03-24,This is an implementation of the popular 2048 game with two different AI solving strategies: Alpha-Beta Pruning and Min-Max algorithms. The game features both m
+husni-huani/2048-bot,0,Python,4872,2021-04-25,
+Huynguyen2809/AI-2048-AutoPlayer-main,0,Python,40,2026-08-17,
+hyiltiz/solve2048,0,Matlab,69,2014-03-17,2048 auto solver on matlab
+Hyl209/TITAN-2048,0,HTML,121,2026-12-12,"Zero-dependency 2048 in Rust: bitboard engine + expectimax + a self-trained 6-tuple TD agent. 100% reaches 4096, 48.4% reaches 8192 (128 games / 4 seeds)."
+IamRichPeng/play-with-Cplusplus,0,C++,68,2019-07-15,"console ""snake"" ""2048"" ""tic-tac-toe""(with minimax algorithm)"
+ibarbed/AI_2048,0,Python,140,2014-11-18,My take on an AI using minimax with alpha-beta pruning to beat the 2048 game
+ider-zh/2048-game-lab,0,TypeScript,4507,2026-10-15,"Interactive 2048 lab with six AI strategies, side-by-side play, step-by-step lessons, deterministic replays, and reproducible benchmarks. Demo: https://2048-gam"
+ifakevivos/2048_bot,0,Python,17863,2026-11-21,This is a bot that plays 2048 in the mozilla firefox web browser all by itself until and unless the game is over
+igor-sobolev/2048bot,0,JavaScript,356,2017-09-13,
+iliyasarete/ArcadeZone,0,JavaScript,305,2026-12-28,"6 polished mini-games in one page: Snake, Flappy, 2048, Memory Match, Tic-Tac-Toe vs minimax AI & Breakout"
+Illusive7Man/2048-BOT,0,Python,18,2017-12-01,Bot that plays 2048
+ilyesmankour/2048-AI-puzzle-solver,0,Python,266,2026-11-14,An AI-powered 2048 agent built using a customized Expectimax algorithm with dynamic depth adjustment and heuristic optimization. By combining strategic search w
+infinitybaseshin001/2048_DQN,0,Python,8617,2018-12-03,2048+tensorflow+kerasのAIでパズル攻略
+IniJyou/2048bot,0,Python,375,2026-11-12,
+ionutcalofir/Reinforcement-Learning-2048,0,Python,3273,2020-11-25,
+iren86/2048-game-solver,0,Python,2540,2016-02-23,Application that bruteforce 2048 game.
+IRipollGonzalez/2048-AI-Agent-02180-Introduction-to-Artificial-Intelligence,0,Python,967,2025-11-15,Implementation of AI agents for the 2048 board game as part of DTU course 02180 – Introduction to Artificial Intelligence. The project includes a custom 2048 en
+IshanBanerjee2003/AI_powered_2048,0,Python,6207,2024-07-07,Implement an AI for the 2048 game using expectimax search. Model the AI player as a max player and the computer as a chance player. Create a depth-3 game tree t
+ishuah/2048pybot,0,Python,128,2014-05-11,2048 solver written in python.
+IssamAbdoh/2048-MiniMax-Python,0,Python,3865,2022-03-05,Week 4 Project: Adversarial Search and Games | Week 4 Project: Adversarial Search and Games | CSMM.101x Courseware | edX
+Istr8/2048-Bot,0,Python,1,2019-09-05,
+Itja/2048bot,0,HTML,69,2017-05-12,My bot implementation for 2048 from when it was cool
+itsmaxhuynh/sixteen,0,C++,360,2026-11-16,2048 n-tuple TD agent for TAAI
+ItsReZNuM/2048TelBot,0,Python,16,2025-08-15,Source Code of 2048 Game in Telegram 
+IvanSnezhok/2048-bot-for-monobank,0,Kotlin,63,2026-07-13,"2048 bot for monobank — Android-бот, що фармить рекорди в 2048 (n-tuple TD-мережа + expectimax)"
+iznauy/Deep-Reinforcement-Learning-2048,0,Python,22,2017-12-11,2048 hack using Deep Reinforcement Learning (Deep Q-learning).
+j-tuckett/2048_dqn,0,Python,2639,2026-05-07,A homemade DQN to play the game 2048
+J4NN0/2048-ai,0,JavaScript,310,2025-11-06,2048 solver using expectimax algorithm with rank-weighted heuristics. It consistently reaches 2048
+JackHanke/2048rl,0,Jupyter Notebook,8705,2026-11-07,Reinforcement Learning from scratch for 2048
+JacobNickerson/project-2048,0,Python,234229,2025-12-17,DQN Powered 2048 Bot
+jadsaadani/Reinforcement_learning-2048_game,0,Jupyter Notebook,23243,2022-06-28,
+JafeChang/2048-py-dqn,0,Python,13,2025-12-07,这是一个示例项目，实现了前后端分离的 2048 游戏（React 前端 + FastAPI 后端），并提供了一个基于 PyTorch 的简单 DQN 训练脚本与自动下棋脚本。
+JakeMann12/2048DQN,0,Python,7,2024-01-15,Deep Q Reinforcement Learning to Teach an Agent to Play 2048
+jakepi-bot/flambeee,0,Python,13523,2026-12-28,"Tiny web games with zero friction: Minesweeper, Simon, 2048, Wordfire, Cinder. No accounts, no downloads, play in seconds."
+jakubro/solve2048,0,Python,23,2019-04-10,2048 Game Solver
+James-Boxall/Reinforcement-Learning-for-2048,0,Jupyter Notebook,101,2026-02-12,Practicing using Pytorch for reinforcement learning 
+jamievlin/2048ai,0,Python,8,2018-12-31,Reinforcement Learning for 2048
+jamivih/2048-AI-Expectimax-Heuristics,0,Python,12,2025-01-05,
+JanaNikolic/2048-bot,0,Python,315,2023-07-04,
+jasminen/SolverServer,0,Java,2852,2014-05-26,Solver server to 2048 game. Jasmine and Tzelon JAVA project.
+Jason-XII/solving-2048,0,Jupyter Notebook,9876,2025-09-28,An agent that solves the 2048 game using deep reinforcement learning.
+jasonlee44/2048-rl-agent,0,Python,3097,2026-12-12,"Comparing DQN, Double DQN, and Prioritized Experience Replay for the game 2048."
+jaswanthsrm/Artificial-Intelligence-game-2048-game-PORSCHE-edition-,0,Python,15533,2026-04-27,2048 game simple and clean without any complex code and used greedy heuristic search and Expectimax Algorithums 
+Jasz-rgb/2048,0,Python,15,2025-10-02,Developed the classic 2048 puzzle game and integrated AI algorithms for optimal gameplay. Created playable versions in both the command line and Pygame. Impleme
+javierlimt6/2048solver,0,Python,31344,2025-04-07,
+jchgthb/2048-Solver-using-Minimax-Alg,0,Python,28,2024-03-12,
+JdFagnoni/ai-agents-cartpole-2048,0,Jupyter Notebook,4489,2026-09-15,Obligatorio de IA - CartPole con Q-Learning y 2048 con Minimax/Expectimax
+jdiwnab/RL2048,0,JavaScript,26,2017-10-25,Test bed for Reinforcement learning with 2048
+jedbillyb/2048-solver,0,Rust,260,2026-10-10,"AI for 2048 on play2048.co: Rust bitboard engine, expectimax search and a TD-trained n-tuple network"
+jef/2048-Agent-Based-Solver,0,JavaScript,300,2020-03-05,Monte Carlo Sim for 2048
+jeffTheLandShark/2048-agents,0,Jupyter Notebook,7900,2025-12-15,Comparing Expectimax (using both a known best heuristic and a genetically found heuristic) and Monte-Carlo Tree Search (MCTS) AI agents for solving and achievin
+jenterra/2048Game-bot,0,JavaScript,3093,2026-07-07,
+JerJer2465/2048-optimal-player,0,Python,98,2026-03-06,AI player for 2048 game with optimal strategy
+jesszhu71/2048-solver,0,Python,6212,2026-06-04,2048 AI Solver
+jfelzone/2048Solver,0,Go,1,2017-11-18,hackathon project for solving 2048 intelligenctly
+jiataoxiang/2048reinforcement_learning,0,Jupyter Notebook,4,2021-05-14,
+jimi79/bot,0,C,42,2019-11-05,Bot to solve 2048
+Jingsong-Chen/2048-Solver,0,Python,13327,2019-11-25,A simple game AI for 2048 based on expectimax search.
+JintolChan/Bot-2048,0,TypeScript,6220,2026-10-06,
+JinxuXiang/2048AI,0,Python,7,2021-03-27,Using Minimax to solve 2048 game
+jj1guj/2048_dqn,0,Python,244,2026-03-12,
+jjzhao05/2048-bot,0,Python,3077,2026-09-26,Creating a 2048 Bot using Reinforcement Learning
+jkavya07/2048-game-implementation,0,HTML,19787,2025-04-14,"This project is a modern implementation of the classic 2048 game, enhanced with an AI-powered gameplay mode. It allows users to either play manually or watch th"
+jlindermeir/2048-DQN,0,Jupyter Notebook,380,2019-05-25,
+jmiles9/2048bot,0,Java,98,2019-12-20,
+joako-m-g/2048IA,0,Jupyter Notebook,199,2025-08-15,2048 with Double DQN
+Joaolfelicio/nimble-2048,0,Shell,165,2026-12-17,A local tile-merging game with manual play and Nimble autoplay through Ollama.
+JoaoVictorVM/2048RL,0,Go,163,2026-08-25,"Agente de reinforcement learning que aprende 2048 sozinho por self-play, com rede n-tupla e TD-learning escritos do zero em Go. Inclui CLI de treino, visualizaç"
+jocelynzhao3/2048-RL,0,Jupyter Notebook,46785,2025-08-10,Play 2048 with reinforcement learning
+joetde/2048bot,0,C++,42,2017-03-18,GreaseMonkey script to play 2048 for you (http://gabrielecirulli.github.io/2048/)
+JohnSpirit/2048Ai_V4,0,C++,1507,2020-02-16,An 2048 Ai using Monte-Carlo method. Version 4.x
+johnzw/AI-for-game-2048,0,Python,128,2017-04-23,Using reinforcement learning to play game 2048 
+Jokauppi/tiralabra,0,Python,142,2022-12-31,"2048 Expectimax algorithm. Made for the University of Helsinki course ""Data Structures Project"" 2022"
+Joncallim/2048-Learner,0,Python,5824,2020-06-15,Trying my hand out at Reinforcement Learning with the game 2048
+jonggurii/2048-RL-Project,0,C++,1938,2026-12-15,"Reinforcement Learning for 2048 using N-Tuple Network, TD Learning and Expectimax"
+jonnylee777/Optimal-ish-2048,0,C++,7457,2026-08-31,Experimenting and teaching an agent to play 2048 as well as possible using heuristics and temporal-difference reinforcement learning
+Josh-Larson/2048Bot,0,Java,116,2014-03-21,
+JoshMarkey/2048-AI-using-n-Tuple-Networks-and-TD-Lambda,0,C++,12045,2026-12-19,
+joshniemela/Reinforcement2048,0,Julia,63,2022-11-18,An attempt to train a reinforcement learning agent to play hs2048
+joshru/2048-Monte_Carlo_Solver,0,JavaScript,387,2015-11-24,An AI agent that can usually win a game of 2048 by using the Monte Carlo algorithm.
+josuemeza/autoplay-2048,0,CSS,452,2015-04-04,Autoplay of 2048 game
+Joyfred/2048-RL,0,JavaScript,301,2020-04-29,Reinforcement Learning approach for solving 2048
+jpcf/2048gameBot,0,Python,108,2015-10-04,A bot to beat the 2048 game
+JSaggar/2048-AI-Solver,0,Python,30,2025-07-21,AI that autoplays 2048 on Android using Expectimax and OpenCV.
+jspencer12/2048-RL,0,Jupyter Notebook,5,2023-10-26,A collection of reinforcement learning methods applied to the popular game 2048
+Jules-Chprd/Reinforcement-Learning-2048-player,0,Python,343,2025-12-31,
+julesGoullee/2048_bot,0,CSS,516,2014-06-11,bot into 2048
+Julespop123/ReinforcementLearning2048,0,Python,5,2022-04-13,
+JustAHarmlessCat/2048bot,0,-,3,2024-04-25,
+JustParsa/2048Project,0,Java,128,2014-09-19,2048 bot
+jvan100/Optimal2048,0,C#,25688,2024-11-22,A C# implementation of the Expectimax algorithm for the game 2048
+Jyrycek/2048-Solver,0,Jupyter Notebook,12,2025-10-03,"Automated 2048 game solver in Python with Greedy, Minimax, and Expectimax strategies"
+K-Winkles/Multi-stage-TDL-2048,0,C++,6,2019-05-25,This repository contains my undergraduate thesis source code for Multi-stage Temporal Difference Learning with 2048 as an AI testbed. I reimagined my original C
+kacperchmm/2048bot,0,C++,5,2023-09-24,Bot that plays 2048 logic game using depth-limited search.
+kacperhes/2048,0,Python,1590,2025-02-19,CLI 2048 game written in python that utilizes reinforcement learning
+KaganAliKorkmaz/rl-2048-agent,0,Python,995,2026-01-22,Deep Reinforcement Learning agent for the 2048 game using PPO/DQN with optional LSTM-based memory.
+kallok0/2048-ai,0,C,139,2022-05-10,A clone of 2048 game with minimax algorithm
+Kalmend/2048-reinforcement-learning,0,Python,38948,2026-06-26,A study of AlphaZero style RL using the game 2048 as the sandbox. 
+kaloodinaz/2048ai,0,JavaScript,37,2026-10-02,2048 AI jp version - Play with AI solver
+kaloodinaz/2048dbz,0,JavaScript,212,2026-10-02,2048 DBZ - Play with AI solver
+kaloodinaz/taylor2048,0,JavaScript,113,2025-04-28,2048 taylor - Play with 2048 taylor solver
+Kappe01/2048_solver,0,Python,591,2024-02-24,
+karandethalia95/2048AutomatedSolver,0,HTML,4787,2020-10-13,
+karanjitsingh/dqn-2048-python,0,Python,92995,2020-02-07,Deep Q Learning for 2048
+karickkhoatran02/AI-2048-AutoPlayer,0,Python,123,2025-12-27,Hệ thống mô phỏng game 2048 tự động sử dụng thuật toán Expectimax AI
+kartikay-bagla/2048-rl,0,Python,4,2018-06-21,An agent which can play 2048 using reinforcement learning or genetic evolution and selection
+Kaust-bh/2048-ai,0,Python,224,2026-10-29,"An AI-powered 2048 game featuring Greedy Heuristics, Expectimax search, and Deep Q-Network (DQN) agents, with evaluation benchmarks and a real-time Pygame AI Ar"
+KawaiiBiscuit/monobank-2048-ai-solver,0,Python,519,2026-08-03,"Autonomous 2048 bot for macOS iPhone Mirroring: OpenCV + Apple Vision board recognition, a C expectimax solver with a self-play-trained n-tuple network, and rea"
+kelleno96/2048-Bot,0,Python,4,2018-12-26,
+KelvinLin1016/2048-ai-player,0,Python,139,2020-02-20,Reinforcement learning model paly 2048 Game
+kemalilketuna/cheat2048,0,Rust,26,2026-12-14,Expectimax 2048 bot (Rust/WASM) for play2048.co
+kevinyangnz/deep-rl-2048,0,Jupyter Notebook,970,2026-04-04,Deep Reinforcement Learning algorithm to play the 2048 game
+khoda81/bayes-2048,0,Rust,153,2026-09-15,"Bayesian value-of-computation vs UCT for compute allocation in Monte Carlo tree search, tested on 2048"
+khoda81/twenty-fourty-eight-solver,0,Rust,90,2026-08-10,"Rust-based 2048 game solver using MeanMax and MCTS algorithms, with an interactive board editor and Optuna for hyperparameter optimization."
+kiennguyen-saidigital/2048Solver,0,Java,55,2016-03-27,The program to solve 2048 game
+kinggreedy/solver2048d,0,Python,7818,2026-05-28,
+kittiphong2112k-bot/2048,0,-,0,2026-11-26,
+klabrooy/2048-Solver,0,C,104,2018-05-18,AI uses Dijkstra's algorithm and max heap data structure
+kloben/bot-2048,0,JavaScript,40,2019-09-23,Bot that plays 2048 game
+kmeusling/2048,0,Java,2082,2015-04-16,Java implementation of the 2048 game with a simple bot.
+knievk/2048-Bot,0,-,0,2018-07-18,ONLY WORKS WITH THE OFFICIAL GAME.
+kokukuma/reinforcement_learning_2048,0,Python,360,2014-06-22,
+Kol-Chmielarz/2048-NN,0,Python,3084,2025-05-11,This project implements a Deep Q-Network (DQN) agent to learn and play the game 2048 autonomously. The AI uses reinforcement learning to develop optimal strateg
+kristian-267/AI-Design-for-Board-Game,0,Python,7,2024-01-07,"This repository houses an AI-based board game: 2048. It includes the development of Expectimax algorithm with Cutting-off Search, a game board interface, and a "
+Krotonus/2048-bot,0,-,0,2021-11-01,
+ksublo/solver2048,0,Python,10616,2025-05-09,"A Python-based solver for the 2048 game, implementing multiple algorithms (e.g., Minimax, Expectimax) to efficiently achieve high scores and analyze game progre"
+Kudbettin/2048bot,0,Python,2119,2019-11-10,
+kuntang118/2048-5x5-ai,0,HTML,647,2026-12-26,"5×5 无上限 2048 AI：Go 多核 Expectimax + 自博弈 n-tuple TD 学习模型 + 慢放复盘与 AI 思考可视化。5x5 unlimited 2048 solver with Expectimax, TD learning, SSE replay & explainable AI visu"
+l0d0v1c/2048-solver,0,HTML,8379,2026-08-22,"Le jeu 2048 en webapp : tuiles animées, solveur expectimax, autoplay — et une version ZX Spectrum 1982"
+l3Dl3D/Solver2048,0,C++,65,2020-12-14,A tiny solver for the game 2048.
+latioswang/game_players,0,Python,122,2026-05-26,"Game AI players: Expectimax for 2048, Slay the Spire in progress"
+Lauritz-Caleb/2048---Monte-Carlo-solution,0,Python,1,2026-09-30,
+lazuxd/AI-course-project-2,0,Python,5,2019-10-26,Playing 2048 game with minimax algorithm
+lbr77/DQN-2048,0,Python,12,2023-10-23,
+lcomissaire/2048_DQN,0,Jupyter Notebook,22690,2020-03-08,
+Lee-1009/DQN-2048-,0,-,0,2022-01-02,
+lenciel/2048bot,0,-,0,2015-12-09,Just another bot playing 2048...what a lonely world....
+lenyanjgk/len2048,0,JavaScript,4521,2026-10-28,2048 AI 推算器 🚀 Expectimax 搜索 + 64 位 bitboard + 查找表 + 概率截断，纯 Python 标准库、前端零依赖零构建，输入任意局面毫秒级给出最优着法。四套主题 🎨 + SQLite 对局记录与回放 💾，可离线运行 📴。
+leognon/2048Bots,0,Python,96,2019-07-14,"A bunch of my attempts at creating a Python bot that plays 2048. The best bot was the one titled 2048 Player, it was able to get 2048 multiple times, and even g"
+leonardmarkgalivo/ai_2048_game,0,Python,23,2025-06-26," AI 2048 Master, this project is a Python implementation of the game 2048 with a graphical interface built using Tkinter. An AI agent powered by Monte Carlo Tre"
+Leynere/2048,0,Java,36,2015-12-09,Student project: the 2048 game and solver
+lhk/2048Bot,0,C#,144,2014-05-03,
+liandy1028/2048-Solver,0,Python,10,2021-10-26,Solves 2048 using a selenium webdriver.
+liaowenqi123/DQN-2048,0,Python,4313,2026-01-04,"DQN agent for the 2048 game - action masking, K-step lookahead, Double DQN, 8x symmetry augmentation"
+likhity/2048-dqn,0,Jupyter Notebook,980,2025-04-21,DQN Agent that plays 2048
+liltarv/2048Game,0,Python,10341,2026-03-08,A 2048 game with a solver. 
+linasp/game-2048-rl,0,Python,11,2026-12-04,Reinforcement learning playground project (using Game 2048).
+linhusp/bot-2048,0,Python,217,2018-12-01,Bot try to play 2048 written in Python
+LisaDaVinchie/2048_RL,0,Jupyter Notebook,4664,2026-12-27,Reinforcement learning final project
+Lixiyao-meow/Reinforcement-Learning-for-2048,0,Jupyter Notebook,798,2023-02-25,Two different approche to solve the 2048 game
+lizequn/2048solver,0,CSS,428,2014-04-23,
+Lizhecheng02/UCSD-CSE257-2048,0,Python,6287,2025-02-12,Implement a game AI for the 2048 game based on expectimax search.
+lndamaral/2048-ai,0,Python,5160,2026-08-19,"AI agents for 2048: DQN, Expectimax, and N-Tuple Networks. Comparative study with 87%+ win rate."
+LoganBradley787/2048-rl,0,Python,6235,2026-12-04,"Self-taught 2048 players: afterstate TD learning, n-tuple networks in C, expectimax and beam search, plus a cool mode where the AI places its own tiles"
+Logic2501/2048lite-with-bot-multiterminal,0,HTML,85,2026-03-30,经典 2048 规则与配色，40KB 超轻量单 HTML，内置 Bot，浏览器本地运行，平滑动画，支持 PC / 移动端多终端。
+lolhibro/2048-solver,0,Python,14,2019-10-09,Minimax algorithm for solving 2048
+lordofprograms/2048_AI_Game_Solver,0,Python,5,2018-10-28,2048 AI Game Solver based on minimax alpha-beta pruning algorithm and some heuristic functions
+LorisMercier/Jeu_2048,0,Java,63,2023-10-11,Implémentation du jeu 2048 avec une IA de résolution inspirée du Monte Carlo Tree Search (MCTS)
+lou-ky/2048baseB,0,Jupyter Notebook,8991,2026-12-22,Deep Q-Learning and Expectimax search on base-b 2048
+lsartran/2048,0,Haskell,6,2016-04-06,Reinforcement learning for 2048 in Haskell
+lty-lty/2048_TD_n-tuple,0,Python,26466,2022-01-09,
+lucas-burdell/2048-Bot,0,JavaScript,333,2018-04-20,An exploration of web-based artificial intelligence using the game 2048.
+lukemetz/2048-rust-ai,0,Rust,152,2014-05-30,A modified expectimax ai for 2048 written in rust
+lunatikub/bot2048,0,Go,139,2020-10-01,A bot player of the game 2048
+lutelute/2048-td-learning,0,JavaScript,1801,2026-02-08,2048 AI using N-tuple network and TD learning
+luuthlong/2048,0,Python,13,2026-01-08,"2048, Python, Expectimax"
+LuxB2000/2048-solver,0,CSS,392,2014-07-19,A simple 2048 AI solver
+LW56e2/Expectimax-2048,0,Python,3015,2026-06-11,An implementation of the Expectimax algorithm applied to Gabriele Cirulli's 2048 game.
+Lwallace3/2048_Solver,0,Python,8,2020-08-09,An individual AI project in Python to create an AI which can achieve the 2048 tile. I used expectimax and was able to comfortably obtain the 4096 tile and occas
+m4nvisharma/2048Game-Solver,0,Python,10,2023-04-03,
+m7mdGNo/2048_monte_carlo,0,Python,12,2022-03-30,
+maadhavgupta7/2048-Reinforcement-Learning,0,Jupyter Notebook,4935,2025-04-30,Reinforcement learning mini-project
+Maanuj-Vora/2048-AI-Minimax,0,Python,12,2021-12-01,
+MachineLearning-Dev/2048ML-Bot,0,Python,25,2026-06-10,Machine learning bot that plays 2048 for you!
+mahesh-kakde/2048-ai,0,JavaScript,4179,2026-12-01,"A browser-based 2048 AI that reaches the 16,384 tile using WebAssembly expectimax search"
+maleshep/ai-agent-2048,0,-,0,2026-06-06,AI agent that plays 2048 using expectimax search and heuristic evaluation
+maliahamir/DQN-2048_Game,0,Jupyter Notebook,302,2026-01-19,"Train a reinforcement learning model, using the DQN algorithm, that can effectively play the 2048  game."
+mandark97/2048Solver,0,Jupyter Notebook,429,2020-06-07,Reinforcement Learning solution for 2048 game 
+mansurmuaz/2048_game_bot,0,Python,1,2019-01-25,A game bot for 2048
+mapspiral/ai-managed-2048,0,TypeScript,339,2026-05-30,"A minimal 2048 game built with Tauri, used as a vehicle for proving out an AI-driven SDLC workflow"
+marbleville/2048_Bot,0,JavaScript,16,2021-10-09,
+marcauberer/2048-game-bot,0,Batchfile,4054,2020-06-03,Small & simple 2048 game bot
+marekpinto/2048solver,0,Java,3,2021-12-03,Create various algorithms to solve 2048 as far as possible.
+marinov98/CSCI-350-Project-2048,0,Python,2219,2020-05-28,"AI Final Project: A multifaceted approach to 2048 including evolutionary strategies, neural networks, and reinforcement learning"
+MarkAltCoding/2048-Bot,0,Python,339451,2026-05-29,Deep Q-Network (DQN) trained to play 2048 with adaptive strategies and prioritized replay.
+markcarew2/2048solver,0,Python,13,2020-12-14,
+MarkRathbone/2048solver,0,Python,9,2025-06-18,2048 solver
+marktanner1331/2048-Solver,0,C#,48286,2023-10-30,AI that can play 2048
+markyang0613/2048AI,0,Python,11,2025-01-13,"In this project, I developed python model of a game trees. I implemented minimax and alpha-beta pruning codes with mathematic and strategic planning to build he"
+MarlianaM/2048Solver,0,-,0,2025-06-15,
+Marlon-Gomes/2048,0,Python,9,2026-11-16,"A replica of the ""2048"" game. Future plans to create an AI bot to beat it."
+MatiasDiBernardo/RF_2048-game,0,Python,2007,2024-02-25,Reinforcement learning neuronal network with PyTorch applied to the game 2048 with pygame implementation.
+mattcodeins/RL-2048,0,Python,2,2024-02-24,WIP: Reinforcement learning agent to solve the game 2048.
+MatTew-png/2048-Alpha-AI,0,Python,12,2026-09-08,Superhuman Expectimax Tree Search Solver & real-time Grandmaster heuristic coach for 2048 (Python).
+Matthew-Eucaristo/rl-2048,0,Go,6734,2026-11-09,"A 2048 agent that learns by self-play on a laptop in 20 minutes: n-tuple TD learning + expectimax, in Go"
+matthewc423/2048-RL,0,Python,23052,2023-07-22,Reinforcement Learning in 2048
+maximillian0612/2048-ai,0,Python,18014,2026-12-09,"Four ways to play 2048: expectimax search, evolutionary computation, supervised learning and Double DQN"
+Maximo91/UV2048-ICI,0,CSS,440,2015-04-10,Autoplay 2048
+MaximPodgore/2048-solver,0,Python,6203,2025-09-09,"AI-powered 2048 built with the Expectimax algorithm, exploring game tree search, probabilistic outcomes, and heuristics to create a strong autonomous player."
+MaxNeira/bot-2048,0,CSS,392,2015-03-30,
+mcshahn/AI2048Solver,0,Python,5,2022-11-11,Uses an expectimax algorithm using heuristics including monotonicity and smoothness to solve the 2048 game. 
+mdaniyalalam/2048-Expectimax-AI,0,Python,1995,2026-11-21,"2048 AI agent using Expectimax search with weighted heuristics, compared against random and greedy baselines. AL-2002 AI Lab semester project, FAST-NUCES Karach"
+mecca831/2048solver,0,Groovy,2,2018-05-23,
+Meghanapujari123/2048-GAME-AI-,0,JavaScript,17653,2026-03-14,2048 Game with AI auto-play using Expectimax
+melinteflxrin/AI-Plays-2048,0,Python,52871,2025-10-21,"AI learns to play the game 2048 through reinforcement learning, using N-tuple networks and temporal difference learning."
+mennafarg/Ai_Project,0,Python,139,2025-04-29,"This project is a fully autonomous AI agent that plays the 2048 game using the Expectimax algorithm. The AI analyzes the board, predicts future moves, and selec"
+mert1ylmz/Mini-Games-Hub,0,JavaScript,18,2026-03-29,"Glassmorphism mini-games hub in vanilla JS — Snake, 2048, Flappy Bird, Memory Match and an unbeatable Minimax Tic-Tac-Toe AI."
+merttereci/2048-ai,0,Python,3749,2026-11-01,"Alpha-Beta and Expectimax search agents for 2048, compared over seeded runs. Numba-compiled search, six heuristics, Pygame interface."
+mhoveida/2048-Expectiminimax-Agent,0,Python,16,2026-07-06,"Intelligent 2048 game agent using Expectiminimax, alpha-beta pruning, and heuristic evaluation for optimal move selection."
+MicahMaphet/2048Bot,0,Python,10,2022-09-28,"It plays 2048, it doesn't press random buttons, it reads the board"
+michael-russo-eng/ai-2048,0,Python,60,2026-07-21,Playing 2048 with Reinforcement Learning
+michalmoninec/2048_pygame,0,Python,105,2024-12-20,2048 game using pygame and monte carlo simulation method
+MiguelCPereira/2048ReinforcementLearning,0,C++,20281,2022-08-08,An AI that learns how to play the game 2048 through deep reinforcement learning.
+mikailustuner/2048-konsey,0,C++,327,2026-10-13,RL konseyi + expectimax + oyun sonu tablolarıyla 2048 rekor denemesi
+Miku7767/ai2048,0,HTML,9,2026-12-15,AI 2048 单文件滑动版 · 内置 Expectimax AI 托管
+mimiCrai/2048Solver,0,Python,12,2025-01-08,This code aims to maximize the chance to obtain higher score in 2048 game
+Mingoose/2048Bot,0,Python,5,2022-11-28,ML for 2049
+minjunxjang/2048-ntuple-expectimax,0,Python,56967,2026-09-29,2048 agent reaching the 32768 tile: 8-bit quantized N-tuple value function + time-bounded expectimax
+Miserabl/RL-2048,0,Python,99,2024-01-12,A pygame implementation of 2048 and training a reinforcement learning model to play it
+mllejuly/2048-AI,0,Python,33,2020-10-29,Advanced version of classical game 2048 with Monte Carlo Tree Search.
+mllobet/2048-rl,0,Python,6,2018-02-12,Reinforcement learning agent playing 2048
+mochakai/TDL2048,0,C++,12,2019-05-27,Temporal Difference Learning for Game 2048
+mod0/2048-drl,0,Python,19,2018-01-22,Solving 2048 using Deep Reinforcement Learning
+Moinahmed7777/2048_puzzle_solver,0,Python,14,2021-05-19,Using Minimax with alpha-beta pruning. *(desc. incomplete)
+montezuma93/2048-Solver,0,Python,24339,2019-05-12,
+Mordokay/Solver2048,0,Swift,736,2026-04-08,A solver of 2048 specifically for the game Backpack Brawl
+morganwl/2048-solver,0,Python,5637,2024-11-03,"A 2048 artificial intelligence solver built using adversarial expectimax search, with a curses interface."
+mortdu1234/2048-AI,0,Python,11215,2025-01-22,projet de bot 2048
+moshval/2k48solver,0,Python,2,2021-05-11,Deterministic 2048 Game Solver. 
+MotoShin/DQN_2048,0,Python,10,2019-06-08,
+MouryaNaru18/wids_2048_R,0,Jupyter Notebook,23631,2023-01-29,2048 Reinforcement Learning
+Mrfive1001/DQN2048,0,Python,3002,2018-01-16,利用深度强化学习玩2048
+mrmagic2020/Magic-2048,0,Python,649,2024-12-02,A personal Python project using Expectimax and CMA-ES to optimise the 2048 game.
+MrPio/2048-Minimax,0,Prolog,18,2024-01-01,An implementation of the 2048 famous game using Minimax in prolog
+msrisujan/2048-Reinforcement-Learning,0,Jupyter Notebook,65,2024-07-10,
+munk/play2048,0,Python,176,2014-06-19,2048 Solver
+Mustapha-Belkacim/2048AI,0,CSS,23791,2018-06-11,An AI that plays 2048 game using reinforcement learning
+mw54/dqn-2048,0,Python,8905,2026-04-25,Deep Q-Network with transformer architecture to solve the 2048 game
+mxweir/RL-GAME-2048,0,Python,35,2024-11-22,This project is a 2048 game with an integrated reinforcement learning agent that learns to play and improve its performance over time.
+my-gam/2048,0,TypeScript,249,2026-12-21,"A framework-agnostic 2048 game engine with first-class Vue 3 and React 18/19 adapters. Ships ESM, CJS, UMD and IIFE builds; expectimax AI included. Playground o"
+mystoryfantacy/2048Solver,0,Python,8416,2019-05-12,
+nalin-mathur15/2048bot,0,TypeScript,137,2026-03-31,
+nandinishah/2048-Puzzle,0,Python,324,2015-02-20,Minimax with alpha beta pruning and heuristics in Python
+Natumsol/2048-ai,0,Python,6568,2026-10-09,"A browser-only 2048 game with bilingual UI, PixiJS rendering, and local AI autoplay powered by a PyTorch-trained DAgger policy and ONNX Runtime Web."
+naveengowdaj03/playing-2048-using-reinforcement-learning,0,-,1,2023-01-28,
+nax1016cs/2048,0,C++,6030,2019-10-28,Apply the N-tuple Network in 2048.
+nazariinyzhnyk/2048RL,0,Jupyter Notebook,11,2019-04-15,2048 Reinforcement Learning
+NeelRaina/2048Solver,0,Python,5,2021-05-16,An AI that solves the game 2048.
+Neha-Reddy-16/2048-AI,0,HTML,1218,2025-08-22,"This project is a modern implementation of the classic 2048 game, enhanced with an AI-powered gameplay mode. It allows users to either play manually or watch th"
+nessmamd/2048Solver,0,Python,23,2026-01-27,"cant beat 2048 but maybe my computer will! using selenium, gymnasium, and pytorch"
+nIBOP/finargot-2048-bot,0,Python,127,2026-07-20,2048 mini-game automation bot
+Nichjc123/2048Solver-2020-,0,Python,1,2022-11-08,
+nicholaslyu/MiniMax-Tree-and-Heuristic-Evaluations-in-2048-Solver,0,Python,6212,2024-11-24,
+NickH2017/2048_Game_AI,0,Python,49,2020-11-24,The 2048 Game with an Expectimax AI algorithm
+NickHan-cs/Alpha2048,0,Python,15977,2021-06-26,Reinforcement Learning for 2048 Game. Project of BUAA 'Deep Learning' Course.
+Nicola-Bini/2048_solver,0,Python,78,2021-10-06,Solving 2048 using Markov Chain Monte Carlo
+NicolasPrimeau/Scruffy,0,Python,109,2023-06-01,AI for 2048 using reinforcement learning
+nidhisharma0160/Reinforcement-Learning-Agent-for-2048-Game-using-Deep-Q-Networks,0,Jupyter Notebook,24182,2026-02-13,"I have built a Deep Q-Network (DQN) agent that learns to play 2048 using a CNN Q-network, replay memory, target network, and epsilon-greedy exploration, with a "
+nigeljyong/ai2048,0,Python,7,2025-09-26,An AI Algorithm to play the game 2048 optimally
+NightShadeII/2048-DQN,0,Python,8,2018-12-19,a deep Q-learning network attempting to solve 2048
+Nikhil-Khetani/2048,0,Python,10503,2026-09-13,"A version of the popular game ""2048"" that can be played in the command line and several versions of a reinforcement learning algorithm with a DQN network that c"
+nkasmanoff/2048-bot,0,Python,410,2026-01-02,desktop toy I can watch play 2048
+nnirmall/2048-Game,0,Python,5,2020-04-12,This is a mini project for Artificial intelligence. we are going to develop the solver using Expectimax technique. This technique solves the 2048 problem with t
+nodb/2048DQN,0,Jupyter Notebook,5692,2024-06-07,Deep Q-Network(DQN)을 적용한 2048 게임
+noga-fr/2048_ai,0,Python,281,2025-09-30,"Implementations of multiple intelligent agents for the game 2048, utlizing search techniques and an effective evaluation function."
+Nonoreve/2048Solver,0,Python,107,2018-06-27,
+noroot/2048-bot,0,JavaScript,144,2014-04-04,2048 game bot
+NOVSivakumarS23/2048AI,0,Python,6,2026-09-10,A minimax algorithm which uses alpha beta pruning and score function to play 2048
+nriley-14/2048-reinforcement-learning,0,Python,237647,2025-12-05,
+ntiensiit/2048-expectimax,0,Python,10,2026-09-06,
+NubSh0t/2048,0,Python,7,2025-01-31,2048 game using windows library for gui and expectimax algorithm to code ai
+nurhossain2301/2048,0,Python,12,2020-09-08,Playing 2048 game with minimax algorithm
+nvphong-ai/2048-Game-Reinforcement-Learning,0,Python,1901,2026-09-05,
+NYCU311706009/2023-reinforcement-learning-lab01-2048,0,C++,2410,2023-11-24,
+oaklandmurphy/2048_Solver,0,Python,7,2021-12-07,An algorithm that plays the mobile game 2048 using an expectimax algorithm with heuristics generated by monte carlo search trees
+od-89/capped-2048-agent,0,C++,87,2026-08-02,"n-tuple network agent for capped 2048 — the game ends the instant a 2048 tile is made. Scores 50,484, and documents why twenty interventions failed to go higher"
+ograuperas/2048GameSolver,0,C#,1968,2021-05-28,2048 game developed in Unity with an artificial inteligence that solve it
+Omar-Ceesay/2048-AI,0,JavaScript,424,2022-03-05,An AI built using the monte-carlo tree search algorithm
+OmKhare/2048_ReinforcementLearning,0,Python,224,2024-05-28,
+OMSMASNE/AI-2048-solver-minimax-algorithm-with-gradients-heuristic-technique,0,Python,6,2021-09-17,AI 2048 solver (Minimax algorithm with gradients heuristic technique).
+onnbrian/2048Solver,0,Python,172,2015-10-05,
+ootomonaiso/ai2048,0,Python,57,2026-10-27,"Strongest-practical 2048 AI: N-tuple value net (TD-afterstate+TC self-play, multistage) + transposition-table expectimax search. numba-JIT bitboard core."
+Operator-X/2048RL,0,Python,7060,2025-06-17,2048 RL implementation with DQN architecture
+orez-/2048,0,Python,132,2014-03-15,Python-bot-interfacible version of 2048.
+OriolFernandezPena/2048-Game-Reinforcement-Learning,0,Python,6,2021-12-16,Implementing 2048 game and applying Reinforcement Learning to win.
+Orion-L/Reinforced2048,0,Java,212,2021-05-24,Reinforcement Learning for 2048
+OrmondHugh/2048Bot,0,Python,15,2017-10-12,A simple bot which plays the 2048 game
+OualidElHajouji/Reinforcement-Learning-2048,0,Jupyter Notebook,23246,2020-11-05,RL agent to play the game 2048
+Pabasaraminnath/MergeMind,0,Python,15,2026-12-21,A Python-powered 2048 puzzle game featuring an AI player using the Expectimax algorithm.
+palash2404/2048-in-Java,0,Java,12,2025-07-27,A Java implementation of the 2048 game with an intelligent AI player using the Expectimax algorithm.
+palu2234/2048_python_ai,0,Python,12,2024-12-10,Expectimax dynamic depth search tree AI to win the popular game 2048.
+PalumboN/2048-bot,0,JavaScript,10,2019-03-16,Bot que resuelve el 2048. http://murgo.github.io/2048/
+Panagiotis-Zachos/2048_AutoPlay,0,C,4,2018-01-26,A small programm that tries to solve the 2048 game via statistical analysis.
+paolomostardi/2048_ai,0,Python,10,2023-08-16,an ai that learns to play 2048 with reinforcement learning 
+patrick-gu/ai2048,0,Python,125,2026-03-26,Playing 2048 with Reinforcement Learning
+patromi/2048AiSolver,0,Python,225,2024-09-02,
+patsals/2048_reinforcement_learning,0,Python,2976,2024-03-22,
+paul6290/2048Game_With_Deep_Reinforcement_Learning,0,C,1147,2018-09-02,"My private project on Summer break, 2018. And I apply DQN on this game. "
+paulaaditya/2048-Bot-using-Expectimax,0,Python,9,2026-04-10,
+PClough/Reinforcement_learning_2048,0,Python,27,2023-11-18,A programme that uses tensorforce reinforcement learning to solve the 2048 game. 
+pemmyz/js_2048_bot_solver,0,JavaScript,169,2025-04-26,"2048 Bot Solver (HTML5) – A smart, browser-based twist on 2048 with AI bots (Expectimax, MCTS, heuristics), move history, undo after game over, and customizable"
+peterzhukovsky/2048_AI,0,Python,14,2020-01-05,A python implementation of the 2048 game with a Monte Carlo Tree Search algorithm 
+Phil9l/2048-bot,0,Python,6,2017-01-29,Trying deap-python lib.
+philchandy/2048_DeepQLearning,0,Python,2040,2026-07-05,"Implementation of 2048 with an agent for expectimax, expectiminimax, and deep q learning"
+phoanghuong86/2048_puzzle_game_autoplay,0,JavaScript,7,2026-06-20,"the js to autoplay 2048 game, demonstrate using AI to write algorithm and make improvement"
+photonjack/2048-rl,0,Python,21,2026-05-13,reinforcement learning to play the 2048 game
+piercecunneen/2048,0,C++,136,2015-05-23,"Recreation of 2048 Tile game, along with an implementation of an Expectimax algorithm that plays 2048 "
+PierreLemmel/Bot2048,0,C#,27,2018-06-24,A bot for automating the 2048 game.
+Pikalchemist/2048solver,0,-,14,2016-04-07,
+Pneuma00/2048-Bot,0,JavaScript,1187,2022-09-11,A discord bot version of 2048
+pokerlover77/2048solver,0,Python,9242,2019-04-15,Simple NN with GA
+Porraryd/2048-AI,0,CSS,27779,2015-12-11,AI agent that learns how to play 2048 by using reinforcement learning techniques. 
+pourya2008j-ui/zarbat2048,0,JavaScript,28,2026-01-01,bot
+pradeep-kumar-r/2048-ai,0,Python,40,2025-07-08,An AI agent trained using reinforcement learning (RL) to play the game of 2048
+Pragjnesh/2048RL,0,C++,13,2018-04-09,Reinforcement Learning for 2048 Game with C++
+prakharps1305-dev/2048,0,Python,11,2026-07-20,Creating a 2048 game in terminal and then traininig a bot to beat it 
+pranav-singh-rathore/2048-AI-master,0,Makefile,161,2025-07-06,2048 in C++/Qt with an Expectimax AI player
+PranavOak12/2048-solver,0,-,1,2025-03-30,Developing an Optimal Algorithm for the game 2048
+pranjalchoudhary/AI-for-2048-Game,0,Python,8,2021-06-30,2048  is a single-player sliding tile puzzle video game written by Italian web developer Gabriele Cirulli and published on GitHub. The objective of the game is 
+PrateekNeema/Final-2048-dqn,0,Python,211,2021-07-25,
+pratikpaul/2048-Expectimax-AI-Game,0,Python,263,2022-12-18,
+pratyush-n/googol-2048-rl,0,Python,52,2026-12-06,C-accelerated 2048 simulator scaling to Googol (10^100) with live parallel RL training (N-Tuple TD & PyTorch DQN) and web visualizer
+professorcode1/2048_bot,0,Python,17140,2021-08-05,
+ProgrammingAac/2048-monte-carlo-solver,0,JavaScript,299,2020-11-12,
+ProgrammingIncluded/MCTS-2048,0,C++,390,2018-03-16,Monte Carlo Tree search implementation for 2048 AI Solver.
+pseemaJohn/2048puzzle,0,Python,10,2020-05-13,implement 2048 using minimax algorithm and a heuristic
+pstefa1707/2048-AI,0,Python,8,2019-09-21,Monte Carlo Search Tree implementation for 2048 written in python && 2048 clone using pygame
+psycoxer/2048Solver,0,Rust,37,2026-05-10,
+Q1y1ng/2048-ai,0,C++,2846,2026-10-25,2048 AI：bitboard 期望最大引擎（4x4 均分 231.9k / 16384 率 39%）+ n-tuple TD 自博弈训练器 + 可交互回放
+Qsd6917/2048-desktop,0,JavaScript,567,2026-11-19,2048 桌面版：4/5/6 三尺寸 × 经典/限时/障碍三模式，expectimax AI 托管，零依赖单页应用
+Quaan5/2048-bot,0,JavaScript,5,2026-06-15,A bot that uses Expectimax to predict the next 2 moves and decide which is the best move
+qubitorium/2048-SDL2-AI,0,C,10195,2025-10-21,"2048 clone in C using SDL2, featuring AI autoplay and player-vs-AI and player modes."
+raffayrowland/2048-bot,0,Python,136088,2026-09-13,"A bot which plays the game 2048, choosing moves using the expectimax algorithm. Learns scoring parameters using a genetic algorithm"
+rafiamb/2048-mcts-expectimax,0,Python,76,2026-02-26,Comparing MCTS vs. Expectimax AI agents on a 3×3 variant of 2048. Built for CPSC 474 at Yale.
+rahmanwolied/pygame-2048-ai,0,-,0,2024-07-26,An implementation of the expectimax algorithm to play the game 2048
+rahulrajaram/2048_bot,0,Python,15,2025-04-18,2048_bot automatically plays the 2048 game at https://play2048.co a 100 times by making random movements.
+rain-yyy/2048-DQN,0,-,0,2026-05-01,
+rajat1994/2048-AI,0,Python,13,2016-06-22,DQN to play 2048
+rakeshr99/2048-Game-AI-Based-Solver,0,Python,93,2019-01-14,2048 Game AI Based Solver
+ramprabumithra/Expectimax-2048,0,Python,142,2026-03-23,
+rasgs/RL_2048,0,Python,461,2026-09-22,A project to do reinforcement learning on the game 2048
+ray24724919/Deep_RL_Labs,0,Python,2373,2026-08-21,"NYCU Selected Topics in Reinforcement Learning coursework: TD learning (2048), DQN (Atari), PPO (Atari), and TD3 (CarRacing)."
+rbugoo131/2048bot,0,C++,144,2014-07-07,An auto run for 2048
+rd11490/2048-expectimax,0,Python,4,2021-03-11,
+RDelg/rl-2048,0,Jupyter Notebook,94,2020-05-17,Reinforcement learning applied to n-dimensional 2048 game
+reimidd7/2048-AgentExpectimax,0,JavaScript,299,2024-06-05,
+Reiwa-111/ai-destruct-2048,0,Python,121,2026-11-22,"Experimental 2048 AI combining a TD-trained N-Tuple value function, Expectimax search, and a native C++ backend."
+Remfan/genshin-2048-bot,0,Python,62,2026-11-21,自动玩《原神》网页活动 2048：Windows 原生、零第三方依赖、expectimax 求解
+Rhamill7/2048,0,Java,152,2015-05-10,AI solver for the 2048 game
+rhuam/2048_RL,0,Python,4,2019-07-04,Reinforcement Learning Algorithm for Game 2048
+richie-rich90454/TwoZeroFourEight,0,Java,280,2026-10-23,"2048 in Java Swing, featuring an Expectimax AI, autoplay, move hints, undo, and optimized board-search algorithms. Java 8+ · Maven · MIT"
+rickyplouis/2048-bot,0,CSS,502,2019-05-03,Learning about algorithms by building a bot for 2048
+rimikadhara67/Game-2048-Expectimax,0,Python,564,2025-12-19,
+Ripper004/2048-Game-Solver-Using-AI,0,Python,10541,2026-11-01,Used Minimax with Alpha-Beta Pruning approach (AI) to solve the 2048 game.
+riverflows2333/2048_RL,0,Python,324,2026-03-26,"A deep reinforcement learning agent playing 2048 using PPO, Action Masking, and Custom Reward Shaping."
+Rizhiy/2048_DQN,0,Python,10,2017-09-07,AI for 2048 using DQN
+rj-7/2048-minimax_algorithm,0,Python,5,2017-10-13,A terminal 2048 puzzle game 
+RobbertSinclair/2048-bot,0,Python,3,2020-06-04,A bot which plays 5 games of 2048 and then gives the means of the scores
+RobertKeeling/2048-Expectimax-python,0,-,0,2020-06-01,"expectimax agent for the game 2048, developed in python."
+RoccoGiampetruzzi/2048-bot,0,Jupyter Notebook,3523,2026-12-21,
+RogerFyc/CS181-project-2048,0,Python,18863,2026-01-16,A simple and brief realization of the changed 2048 accompanied with some classic agents training methods like minimax.
+rohanreddy1201/AI-Group-Project-Summer-2023,0,Python,651,2024-03-27,"This is a group project that build on the Expectimax, Minimax and MCTS algorithms to implement  the AI 2048 game."
+Romain-02/2048,0,Java,126,2026-02-09,Reproduction d'un 2048 à l'identique avec un bot intégré 
+romainjayles/2048-Solver,0,C,13,2016-11-21,Solving 2048 game using Minimax method
+romanpro23/AI2048,0,Python,1569,2024-08-30,A dynamic 2048 game environment to explore the capabilities of reinforcement learning agents. Real-time monitoring of important learning indicators and a pleasa
+ronakbudania17-create/2048-android-app,0,Java,22,2026-09-15,"2048 game — mobile app edition with splash screen, 5 themes, grid sizes, AI hint & autoplay. Builds an installable APK via GitHub Actions."
+rondyy/2048_dqn,0,-,0,2025-01-17,
+rorycochrane/DQN-2048,0,Jupyter Notebook,32,2024-09-25,Deep Q Network trained to play the game 2048
+RosesAreMerry/2048-EM,0,JavaScript,298,2024-05-26,Expectimax implementation for TCSS 435
+Roxxik/SSolver,0,Haskell,1148,2015-11-15,2048 Solver
+Rrrayy/2048,0,C++,2241,2026-12-17,"方格智算 · 2048 | A C++20 and Qt 6 desktop game with Expectimax AI, interactive move analysis, and reproducible benchmarks across 10,000 seeded games."
+rshetty22166145/csc311_RLproject,0,Python,1318,2023-12-18,2048 with Reinforcement Learning
+rushk99/reinforcement-learning-2048,0,Jupyter Notebook,3822,2023-03-31,
+RuurdBijlsma/2048-lib,0,Nim,6,2023-02-01,"Nim library that runs 2048, exports to Python lib for future reinforcement learning purposes"
+ryan99han/2048,0,Python,17,2018-03-22,2048 GUI & Solver
+ryaniskandar57-maker/BlastAI,0,Java,28,2026-08-11,AI bot untuk 2048 Blast
+RyGuy101/2048Solver,0,Java,132,2014-05-17,A solver for 2048 that uses someone else's 2048 game code
+s10266075/2048_bot,0,Python,8380,2026-02-05,Self created reinforcement learning model to play 2048
+saatweek/2048_rl_automation,0,Jupyter Notebook,2,2023-10-04,Attempting to automate 2048 using various reinforcement learning techniques
+SadmanSal1m/2048-bot,0,JavaScript,309,2026-12-19,"A Windows bot that plays 2048 in a real Chrome window, with macroxue's 2048-ai engine choosing every move."
+SafeMemoryZone/2048,0,C++,280,2024-08-07,Replica of the game 2048 with an AI based on the principles of MCTS.
+saika-m/2048-ai,0,Python,64,2025-02-16,AI using expectimax optimization to beat 2048
+Sakaizd/2048,0,Python,77,2026-12-16,2048 Reinforcement Learning: MaskablePPO baseline vs GPU Afterstate TD(0)
+SakuraPuare/RL-2048,0,Python,436,2025-03-16,基于强化学习的 2048 游戏 AI | Reinforcement learning agent for the 2048 game
+SalarC123/2048-AI,0,Python,5,2022-07-17,Training reinforcement learning agent on custom-made 2048 game (pygame) using RL algorithms and techniques to maximize score
+salmaalawi/2048solver,0,Python,14,2024-10-17,Expectimax search solver of 2048
+saltypal/2048-Reinforcement-Learning,0,Python,312449,2025-10-27,We are making an RL agent playing 2048 using different algorithms and comparing each algorithm to find the best.
+SalvatoreZagaria/2048_expectimax,0,Python,4,2024-10-06,
+samfatz/2048--AI,0,Java,170,2018-11-08,AI to solve the game 2048 using the monte carlo tree search
+SamRCawley/2048_bot,0,JavaScript,640,2014-04-25,
+Samyuktha13-06/2048GameBotRL,0,Python,2597,2026-01-25,created a 2048 game bot uisng DQN algorithm
+SanatanaReddy/2048,0,Python,27,2019-09-01,2048 Game with Monte Carlo style AI
+sanjaynatesan/2048-solver,0,Python,8,2023-06-01,An AI-involved 2048 solver
+SanskrutiKulkarni/2048,0,Python,5,2024-05-31,2048 game using Minimax Algorithm and py game
+saprax9s/2kib,0,Python,31,2026-08-06,2048 Monte Carlo Solver
+sarphiv/dtu-intro-ai-lab-02,0,Python,2,2020-09-29,Embarrassingly parallel Monte Carlo AI for 2048 ran on DTU Compute's HPCs
+saurabh-masal45/2048-game-ai-bot,0,Python,6,2020-12-18,using monte carlo tree search
+saurabhr97/2048RL,0,Python,23510,2018-04-03,Creating a Deep RL bot which plays the game 2048
+savage20021/2048-solver,0,Python,187,2026-10-12,Expectimax 2048 solver that reads the board off the screen and plays play2048.co; C engine with 5-bit tiles so 65536+ is representable
+schalappe/simulate_2048,0,Python,23593,2026-11-01,2048 game for Reinforcement Learning
+schatzkara/2048Bot,0,Python,411,2020-05-12,Senior Seminar Project
+scherven/2048-reinforcement,0,Python,2,2018-10-22,A reinforcement learning environment for 2048
+scissorsneedfoodtoo/2048-bot,0,Python,3,2017-11-08,
+Scizor777/2048-DQN,0,Python,139,2026-05-26,
+Scollison6/2048Bot,0,Python,4,2018-10-07,
+SEA99/bot2048,0,Pascal,965,2019-03-04,bot plays 2048 game. Delphi 7
+seb5666/2048RL,0,Python,3,2017-07-22,Applying some reinforcement learning algorithms to the 2048 game
+Sebastian-Abramowski/2048,0,Python,21446,2023-08-21,"The clone of 2048 game using pygame, Python with Expectimax algorithm"
+seccopower/2048pythonBOT,0,-,0,2024-03-30,is random 2048 better than a strategic 2048 play
+Sel68/2048-animated,0,TypeScript,8185,2025-09-03,classic 2048 game with expectimax solver
+serkanyldrm/AI-Playing-2048-Game,0,Python,2,2022-04-22,AI Playing 2048 Game with Monte Carlo Algorithm
+Sethdf6/Comp-560-Final,0,Python,9873,2026-12-02,2048 solver using expectimax search to evaluate decision making
+sg2nq/CS4710-AI-2048,0,TeX,6743,2019-12-03,Expectimax Agent Implemented to play 2048 for CS 4710 Artificial Intelligence Course at the University of Virginia
+SgtFinley/2048,0,-,0,2018-12-10,solving 2048
+shachey/2048,0,Java,4492,2014-03-28,Solver for 2048
+Shalioner/2048-bonk-bonk-tribe,0,C++,38539,2026-11-23,"Локальный ADB-бот для «Звёздного провидения»: Python, распознавание поля и C++ expectimax"
+sharma-n/2048_Reinforcement,0,Python,35245,2020-06-18,Reinforcement Learning to play 2048!
+ShellMonster/huaxia-2048-jev,0,HTML,3129,2026-12-23,华夏帝王谱 2048 — 15-tier Chinese Emperor synthesis game comparing TypeSafe Jev (/v1/systemone) vs local 65536-LUT Bitboard Expectimax vs LLM
+shin9751/2048_DQN,0,-,0,2018-12-02,2048+tensorflow+kerasのAIでパズル攻略
+shine-sri/2048-dqn,0,Python,786,2026-06-23,A PyTorch-based Deep Q-Network agent trained to autonomously master 2048 using custom action masking and reward shaping.
+shivanigattigorlaprof-gif/AI-Driven-Strategies-with-Monte-Carlo-Tree-Search-for-2048,0,Jupyter Notebook,1298,2025-10-16,"AI-powered Monte Carlo Tree Search (MCTS) for 2048, inspired by AlphaGo Zero. Custom MCTS tests three value functions, proving long-term strategic play (total s"
+Shobini12/2048Solver,0,Python,7,2025-11-10,Adversarial search agent to play the 2048-puzzle game
+Siddhi264/2048-minimax,0,MATLAB,1,2025-11-05,
+sikefield3/g2048-bot,0,C++,144,2014-07-18,just some bot playing 2048
+silas-gross/expectimax_alphabeta_2048,0,Python,24,2022-04-09,Python player AI for 2048 game using expectimax with alpha beta pruning
+silthecodeman/2048_Bot,0,Python,4,2021-09-09,
+SimplyFaisal/minimax_tutorial,0,Python,11,2019-04-27,2048 minimax assignment taken from EdX AI course
+SISKR/Bcoln2048-auto-bot,0,-,30,2024-07-16,"Our team has long been involved in various software development, and it used to be paid, but because of the great support you were able to produce we were able "
+siudarren/2048-DQN,0,Python,1259273,2026-01-07,
+sivasanjeevs/2048-Ai,0,JavaScript,164,2025-03-25,"A 2048 game implementation with AI using the Expectimax algorithm. Built with React, Express, and Tailwind CSS."
+sizzle0121/2048-Game-and-AI,0,Python,83013,2020-05-12,A 2048 game platform made with Python & the AI of the game trained by reinforcement learning
+skedenpio/bot-2048,0,JavaScript,65,2016-12-03,
+Skye-31/2048-bot,0,TypeScript,163,2026-07-19,A 2048 discord bot
+skywhyperfect/ai-2048,0,HTML,5543,2026-12-10,ИИ сам играет в плитки и собирает 2048 (expectimax)
+sltlala/2048verse-ai,0,JavaScript,768,2026-10-03,2048verse 4x4 auto-play AI: Expectimax search + iterative deepening + numeric-hash transposition table
+sluenenglish/2048RL,0,Python,3,2015-11-26,Playing 2048 with reinforcement learning
+so1ken/cashback-merge-simulation,0,Java,349,2026-11-01,Консольная игра на Java в духе 2048 с симуляцией игровых партий методом Monte Carlo для оценки распределения призовых выплат.
+sonorousduck/2048-Reinforcement-Agent,0,Python,5,2022-06-14,A reinforcement learning agent to play 2048 in Python
+sophiereznik/Expectimax-2048,0,JavaScript,619,2025-05-05,This repository stores code and data collection for the UMN CSCI 4511W Final Project by Sophie Reznik and Ilana Andrev. Code from @Wahab16 was modified for our 
+sophiereznik/Minimax-2048,0,Python,19,2025-05-05,This repository stores code and data collection for the UMN CSCI 4511W Final Project by Sophie Reznik and Ilana Andrev. Code from @SrinidhiRaghavanwas modified 
+sour4bh/2048,0,Python,103,2019-07-30,Bot plays 2048
+Sparkx120/2048Solver,0,CSS,294,2018-02-21,A solver for the game 2048 by Gabriele Cirulli
+spinspectrum/2048solver,0,-,7,2020-12-14,2048 Solver that I wrote for a contest in NUS's CS1010X Programming Methodology
+spiowm/2048-solver,0,Rust,2737,2026-12-01,"Offline 2048 solver with a Rust simulator, n-tuple models and an Android board reader."
+spirosbax/2048-ai,0,Python,814,2018-03-11,"An AI player for the game ""2048"" using Minimax, Alpha-Beta pruning and heuristics."
+Sputnik103/2048-reinforcement-learning,0,Python,18110,2026-11-06,research on reinforcement learning for 2048 game
+srkacha/bot-2048,0,Python,1227,2019-02-06,A project assignment where me and my bud Djuka are implementing a bot that plays the game 2048.
+sronters/rainbow-dqn-2048,0,Python,15399,2026-04-26,Rainbow DQN agent with Reinforcement learning (RL) for the 2048 puzzle game
+ss892714028/2048-DQN,0,Python,27,2021-02-22,2048-ReinforcementLearning-DQN
+ssl105/2048-Remake,0,Java,64,2020-12-22,"This is my personalized remake of the game 2048 I made in 2018 for a class project. After taking an intro course in AI in Fall of 2020, I went back to this proj"
+stashorph/2048-Solver,0,Python,53384,2025-07-31,AI that plays the game 2048 using N-tuple network and temporal-difference learning. Scripts for both training the model and playing the game are pushed below :3
+StathisChatziloizos/2048-MonteCarloTreeSearch,0,Python,208,2025-04-15,
+Stayinmymagic/RL-2048,0,Python,21,2022-08-29,First assignment in deep reinforcement learning course
+stevanovicdjordje/DQN-2048,0,Python,3854,2026-09-15,
+steventung-coder/2048,0,HTML,55,2026-12-23,2048 game with expectimax hint and demon mode. A testbed to compare different 2048 algorithms.
+Sudhanshu1304/2048_BOT,0,Python,92,2020-08-02,Play 2048 On Computer and Beat The BOT if YOU Can.
+Sue408/2048AI,0,Python,589,2026-09-14,"2048 game AI with Expectimax, MCTS, bitwise state updates, and Pygame visualization"
+sumayyahc1/2048-bot,0,Python,3,2021-08-03,Bot that plays 2048.
+sunsettheory/2048_autoplay,0,-,0,2015-04-02,
+supakar24-ops/2048-AI-Hint-Portfolio,0,TypeScript,76,2026-11-04,2048 Puzzle Game with Expectimax AI Hint
+SvetaLadigin/IntroToAI-2048game,0,Python,164,2022-05-25,"2048 game with different player strategies: Greedy, Min-Max, prouning minmax, expectimax, improved greedy"
+swaftmc/2048-ai,0,Python,349,2026-12-25,"2048 agent whose decisions come from linear/logistic regression only: an expectimax teacher generates the labels, a ridge + logistic student learns them, and a "
+swatiIIIT/Deep-Reinforcement-Learning-for-2048,0,-,1,2018-10-07,
+syitong/dqn2048,0,Python,3647,2018-12-23,Implement a dqn agent to play 2048
+T0T0R/minimax2048,0,TeX,166,2019-12-20,
+takshilbharadwaj/2048-using-Expectimax-AI,0,Python,4,2021-05-06,
+takzarr/2048MCTS,0,Python,30,2025-12-13,Solving 2048 Using MCTS
+tanayko/2048-expectimax,0,Python,31,2025-04-23,Creating an specialized expectimax algorithm to play 2048
+tanmoy-khan-akash/2048_AI_with_WebAssembly,0,C++,69,2026-08-26,A very efficient Expectimax 2048 AI utilizes a WebAssembly algorithm for optimal performance.
+tapan0007/2048-with-Expectimax,0,Python,6212,2021-11-27,
+tarikm2/2048-AI,0,-,0,2016-11-28,An ExpectiMax Algorithm to beat the game 2048. 
+Tarmk/2048-Solver,0,Python,136,2026-12-25,"2048 with Expectimax, Minimax and MCTS agents on a bitboard engine, a Pygame UI and a benchmark (Expectimax reaches 2048 in 20/20 games)"
+teddyholappa/rl_2048,0,Python,6,2021-02-15,Reinforcement Learning: Teaching an agent to play 2048
+teja1729/2048-using-reinforcement-learning,0,Jupyter Notebook,24283,2023-01-29,
+tfwe/3106-project,0,Python,2134,2023-12-08,Exploring 2048 Game Playing Agent using Monte Carlo Tree Search and Deep Q-Learning
+tganderson0/2048-rl,0,Python,5448,2022-07-28,Some practice using ddpg reinforcement learning to play 2048
+thanhauco/deep-2048,0,Python,8506,2026-09-06,"Production-grade Deep Reinforcement Learning engine (Dueling Double DQN, D4 Dihedral Symmetry, PER) & modern React 19 web dashboard for 2048"
+thanhauco/train-game-2048,0,Python,8506,2026-09-06,"Production-grade Deep Reinforcement Learning engine (Dueling Double DQN, D4 Dihedral Symmetry, PER) & modern React 19 web dashboard to train neural network for "
+That1Nooblet/2048-Solver,0,Python,19,2026-03-03,Visualize a 2048 solver.
+thecoolwinter/2048,0,Swift,995,2024-05-10,Yet another 2048 solver (in Swift) (Incomplete)
+TheL0L/2048-Python,0,Python,529,2024-04-22,"A python clone of the game 2048, written to compare the expectimax algorithm agaist a custom neural network."
+theohebert/2048_game,0,-,1577,2026-03-27,Jeu 2048 avec solver
+TheRealKS/2048-solver,0,Jupyter Notebook,813,2022-08-24,Improving Reinforcement Learning performance in 2048 using expert knowledge
+thiennlse/2048_bot,0,Python,1454,2025-09-06,
+thinisde/2048-rl,0,Python,38960,2026-02-13,Using reinforcement learning to train agent how to play 2048
+thisisnotyunsen-dotcom/2048-markov-monte-carlo,0,C++,274,2026-10-30,Mathematical analysis of a simplified 2048 game using Monte Carlo simulation and Markov chains
+Thomas-Christie/2048,0,Python,7,2020-09-25,2048 Game written in Python with a Monte Carlo Agent
+ThomasAsmar/2048_bot,0,Processing,27709,2019-06-16,Temporal Difference Learning approach to 2048
+ThomasJackDalby/2048,0,Python,2,2024-05-05,Quick & dirty 2048 solver
+thorsemi/Heuristic-2048-Agent,0,Python,14,2025-08-16,AI agent for the 2048 board game using heuristics and Expectimax algorithm for decision making.
+ThotDjehuty/magic-number-2048-monte-carlo,0,Python,16,2024-02-16,Monte-Carlo Simulation of the so-called 2048 game using numba as input of Markov-Chain-Monte-Carlo algorithm
+tia88na/2048,0,Python,970,2026-04-27,2048 Game With Reinforcement Learning Master planner
+tientnc/2048Solver,0,Python,9,2026-03-19,
+Timothy-Ho0203/2048-solver,0,Python,122,2025-12-28,
+timstengelin/2048-Expectimax-Agent,0,Python,306,2026-01-04,"ExpectiMax-based agent for 2048 with snake, monotonicity, and smoothness heuristics."
+tingyushi/2048_Expectimax,0,Python,10,2025-02-20,Implement Expectimax on 2048 Game
+tjmers/2048,0,C++,318,2026-02-03,Solver and others for 2048
+tmunavver-code/2048-deep-reinforcement-learning,0,Jupyter Notebook,6405,2026-12-09,
+Tom-Tom/2048-Scrap,0,-,132,2014-03-17,Bot resolve game
+tombo314/MonteCarlo_2048,0,C++,496,2024-11-23,
+Tomer-Daloomi/AI_ex_2,0,Python,306,2018-05-10,"MiniMax, alpha-beta pruning, and expectimax implementations for Ex2 (2048) under Introduction to AI course at the Hebrew University of jerusalem"
+tomhosking/2048,0,Python,2,2016-07-25,Solvers for 2048
+tomk11/2048-AI,0,Python,29,2017-03-17,A implementation of the minimax algorithm to play 2048
+ToniLommez/2048_With_Monte_Carlo_Tree_Search,0,JavaScript,276,2023-11-05,Metodo de Árvore de Monte Carlo aplicado ao jogo 2048
+tonygwu/2048-bot,0,Python,652,2026-02-23,Playwright bot that plays 2048 using Expectimax AI with power-up support
+toshan-luktuke/2048ai,0,Python,8,2022-10-31,A 2048 Solver using the MinMax algorithm with alpha-beta pruning
+TousTarm/Neural_2048,0,Python,148,2026-10-26,Reinforcement learning experiment: a CNN Q-network learning to play 2048 (PyTorch)
+trentsummerfield/2048-ai,0,Common Lisp,136,2014-03-23,A simple minimax implementation in common lisp to play 2048.
+TrialNeo/rust-2048game-with-solver,0,Rust,1644,2026-10-30,"Rust 2048 desktop game with an Expectimax solver, BitBoard engine, undo/redo, and replay."
+Trygve705/2048-Rl,0,Python,16754,2026-10-17,Forsøker å løse spillet 2048 ved hjelp av reinforcement learning og nevrale nettverk.
+Turtlelord26/2048Bot,0,F#,82,2022-12-22,2048-playing bot from a Seattle University AI course
+TuviDev/rl-2048,0,Python,15135,2026-08-22,"Deep Reinforcement Learning 2048 Solver with MaskablePPO, CNN & Expectimax Engine"
+twoutlook/lab-ml-008,0,Python,1032,2026-08-26,2048 × afterstate TD learning + expectimax — 系列第一個隨機環境；一張 n-tuple 查表贏過 130 萬參數的 CNN
+udhayaakash/2048-BOT,0,Python,2,2018-08-04,
+ulsbai/cs11rl2048_public,0,Python,19,2026-02-04,"Reinforcement learning for the game of 2048, for my Computer Science 11 course."
+Umer-1707/AI-2048-Game,0,Python,1724,2026-07-21,"Classic 2048 game built with Python and Tkinter, enhanced with an AI move advisor using the Expectimax algorithm."
+Umme-R/2048-Solver,0,Python,5,2026-01-29,2048 Solver using BaseAI
+undo76/2048-drl-agent,0,Jupyter Notebook,20375,2022-10-07,A DQN for playing 2048
+UNICORN-2887/2048-ai,0,Python,35,2026-07-17,2048 AI — Expectimax + DQN on MuMu Android Emulator
+UnknownUnit/2048SolverC,0,C,3,2018-04-20,
+uranian97/ai-2048,0,Python,14,2019-11-09,2480 solver
+v/re2048,0,C,1340,2014-04-27,Reinforcement Learning for 2048
+vadimistar/tg2048,0,Go,6,2022-07-06,2048 Clone Telegram Bot
+vaibhavhaldia/2048-deep-reinforcement-learning,0,-,38119,2018-09-19,Trained A Convolutional Neural Network To Play 2048 using Deep-Reinforcement Learning
+VaishnavRathod/2048-ai-expectimax,0,Python,34760,2026-08-18,"AI-powered 2048 game using Expectimax search, heuristic evaluation, stochastic simulation, and quantitative performance analysis."
+ValeriaJahzeel/2048-bot,0,-,0,2026-07-12,Bot que aprende a jugar 2048 hasta ganar
+valeriocomo/2048,0,JavaScript,15,2017-01-17,Bot per giocare a 2048
+Vane4ka2k2/flutter_2048,0,Dart,1351,2026-07-28,"A sleek, optimized 2048 game built with Flutter featuring a Grandmaster Expectimax AI Bot"
+vanshreddy/2048Reinforcement,0,Python,103139,2021-10-23,2048 solver using Reinforcement learning
+VarunThfc/Game-Playing-Agent-for-2048-using-Deep-Reinforcement-Learning,0,-,0,2023-01-30,
+VasilijeJukic01/2048-CV-Bot,0,Python,3202,2025-04-08,A bot that solves 2048 using computer vision and the minimax algorithm.
+vdhamodaran/2048-using-Expectimax,0,JavaScript,353,2015-03-26,
+veleritas/4d_2048,0,C++,29,2018-03-30,4D 2048 Solver
+venk8/2048,0,Python,6,2017-07-06,2048 AI Solver
+Vibrane/2048Solver,0,Python,4,2018-03-26,
+vibrioh/2048,0,Python,473,2017-05-19,2048 game solver
+victoriaono/2048-reinforcement-learning,0,Python,14,2023-12-10,CS184 Final Project
+vighneshbirodkar/rl2048,0,Python,95,2018-06-08,An attempt at playing 2048 using Reinforcement Learning
+vigneshgawali/2048-SolverJS,0,JavaScript,295,2017-01-05,
+VincentLiu1999/dqn-2048,0,-,0,2022-04-08,
+vishnu-sainadh/2048-Game-Using-Deep-Reinforcement-Learning,0,Jupyter Notebook,8314,2026-08-02,"Deep RL agent that learns to play 2048 from scratch, reaching the 1024 tile. Compares DQN and Dueling DQN in PyTorch with Optuna hyperparameter tuning."
+vivekkrishna/2048,0,Python,9,2017-04-02,"Minimax, Adverserial search"
+vkmanojk/2048bot,0,Python,4,2018-09-10,
+vltanh/rl-2048,0,Python,5,2023-01-02,Project on Reinforcement Learning algorithms applied on the 2048 game
+Vollkorn01/2048-DQN,0,Python,6144,2018-01-02,
+Vollkorn01/DQN-2048,0,Jupyter Notebook,6189,2018-01-10,
+voloha-mil/2048-expectimax-numpy,0,Python,7,2019-10-20,My implementation of 2048 game using pygame with expectimax based AI.  
+VRanaV/2048-Game-minimax-algorithm,0,Prolog,5,2019-06-01,
+vubaochau-coder/game-2048,0,Dart,1553,2026-11-19,"2048 sliding tile puzzle built with Flutter & BLoC. Auto-play AI (expectimax), saves your game in progress and best score, English/Vietnamese UI. Runs on Androi"
+vudang0217/2048_solver,0,Python,8,2020-10-15,2048 artificial intelligence project
+wafflehops/2048solver,0,Python,121,2022-11-11,
+walle-liao/2048-expectimax-endgame-drills,0,JavaScript,5,2026-11-29,Zero-dependency 2048 Expectimax evaluator + 12 mathematically verified endgame & 0-empty dead-board rescue drills
+Wang-Siyuan/2048GameSolver,0,Java,51049,2016-12-29,AI solver for the game 2048
+wanglolly/DeepLearningLab05_RL1_2048,0,C++,2929,2018-05-29,DeepLearning Lab05 Reinforcement Learning in 2048
+Waseem-Ullah/Multi-stage-TDL-2048,0,C++,6,2019-05-25,This repository contains my undergraduate thesis source code for Multi-stage Temporal Difference Learning with 2048 as an AI testbed. I reimagined my original C
+wbhamilt/2048bot,0,Python,2,2018-09-08,"Opens a browser window, navigates to the page for the game 2048, mashes keys, and reports the score. More of an exercise in interacting with a webpage/scraping "
+WhatRaSudeep/2048_DQN,0,Python,8,2024-09-28,Implementing a simple DQN network on a 2048 game 
+whyvishy/term2048,0,TypeScript,49,2026-12-05,"2048 in the terminal, with a built-in expectimax AI. Zero runtime dependencies."
+will-anderson1/2048-expectimax,0,Python,21,2024-05-03,
+wilswer/2048-RL,0,Python,5321,2022-10-11,2048 Reinforcement Learning
+Windalfr/2048Solver,0,-,140,2014-04-24,[Contest GftT] Solver for the game 2048
+wmitc/2048-Solver,0,TypeScript,217,2026-07-02,Remember 2048? Let's see far how far we can go by making optimal moves.
+WSTRN/Bot_2048,0,C++,262,2025-11-16,
+wwyl1234/autoplay-2048,0,Python,7,2020-10-20,A python script to autoplay the game 2048. 
+wylieagab/2048ai,0,Python,6,2019-06-10,Implementation of Expectimax w/ ab tuning 
+X312yu/2048-ai-selenium-automation,0,Python,60,2026-08-20,"2048 網頁原版 AI 自動化決策系統，基於 Python、Selenium 與 Expectimax 演算法，並具備互動式 HUD 監控介面。  An automated 2048 game AI agent built with Python, Selenium, and Expectimax search al"
+Xaveee/2048_RL,0,-,1,2022-04-02,Reinforcement Learning for 2048
+xheng-cs/tile-2048-ai,0,JavaScript,42,2026-09-19,2048 网页小游戏 · AI 托管版：Expectimax 搜索 + 启发式评估，零依赖、打开即玩
+xuzy8888/2048-game-solver,0,Python,9,2024-01-10,A game AI for the 2048 game based on expectimax search
+yadnyesh111/AutoPlayAI,0,-,7,2026-12-27,Android 2048 Solver
+YaromyrS/2048-solver,0,TypeScript,1028,2026-12-21,"2048 AI solver: tells you the best next move for the 2048 game you're playing. Expectimax search, runs entirely in your browser."
+yashp216/2048-Game-AI-Reinforcement-Learning,0,Python,3,2026-03-29,
+ybchen00/2048,0,Python,22,2020-04-14,2048 Solver
+ybharatu/2048-bot,0,Python,78,2022-10-31,
+YC-CLT/2048ai,0,Python,35,2026-03-01,play 2048 with n-Tuple Newrok
+YeeChuen/2048-AI-bot,0,Python,80,2023-01-11,"2048 AI bot is a course project. 2048 AI bot built with the framework of Monte Carlo Tree Search and Deep Reinforced Learning, similar to the framework of Alpha"
+yehezkelab-lab/2048-ntuple-td,0,Python,662,2026-12-26,"C-based 6-tuple N-Tuple TD agent for 2048 (366,280 peak score, 16384+8192+4096 tiles) with 1:1 Playwright UI showcase and milestone snapshots."
+Yellow2392/Agent-2048-RL,0,Python,5315,2026-02-28,Reinforcement Learning Agent for playing 2048 game
+yelnady/2048-Buzzle-Solver-AI,0,Prolog,210,2021-12-05,"An intelligent agent to solve the 2048 game using minimax and uninformed search algorithms; Prolog as backend, and Java GUI as frontend."
+Yeosangho/2048DQN,0,Python,33164,2017-08-25,
+yetty123/2048-AI-Final,0,CSS,274,2016-04-25,An implementation of a 2048 AI that uses alpha-beta pruning on minimax and iterative deepening
+yildiz-mert/2048-bot,0,Python,9771,2026-12-23,
+yinggarykairui/2048-Bot,0,Python,5,2026-02-22,2048 bot that achieves the 2048 tile with >98% accuracy.
+yiocean/Reinforcement-Learning-of-2048-Game,0,Python,569,2024-01-10,
+yohanderose/2048-game-bot,0,Python,97,2018-12-10,A Reinforcement learning agent that plays 2048.
+yotamsali/2048Solver,0,C++,5,2021-01-09,"AI-based solver for 2048 game, implemented in C++"
+YoussefMP/2048_DQN_Solver,0,Python,10,2025-06-08,
+yuchio506/2048_rl,0,Python,205,2018-05-05,A reinforcement learning project on 2048
+yufeiyufei888/2048-unbounded,0,JavaScript,850,2026-09-16,"Unbounded 2048 (no merge cap) + high-throughput Expectimax AI: seeded experiment framework, 4,144 paired-seed games, verified TT-collision fix, and the 8192->16"
+Yunyang-Lu/2048bot-404_DNE-,0,Java,1072,2023-01-08,
+Yuriyzabegaev/2048-reinforcement-learning,0,Python,6,2024-04-08,
+yuvnahr/RL_2048_agent,0,Python,12,2025-08-17,This repository contains a Python-based reinforcement learning agent (agent.py) and a JavaScript API (api.js) for playing the 2048 game. The agent simulates mov
+yuweichieh/ParallelRL2048,0,C++,1022,2019-01-10,Parallel Reinforcement Learning with MPI library on game  2048 
+zacharyelewitz/Training-a-Reinforcement-Learning-Agent-to-Play-2048,0,Go,15,2019-10-16,Training a Reinforcement Learning Agent to Play 2048
+zalimannard/MonteCarlo2048,0,C++,4,2022-05-17,
+ZaynIkhlaq/2048AI-Solver,0,Python,14,2024-12-21,Boring 2048 Solver Project for AI Course.
+zenyarn/HW-DQN-2048,0,-,397,2023-06-06,用DQN来解决2048问题
+zeroblackalpha/2048-Dueling-DQN,0,Python,31108,2018-06-12,
+ZeroMemory/2048-vision-solver,0,Python,8,2026-11-14,Read 2048 board images with OCR and recommend legal moves using expectimax.
+zhouchunyuan/DQN2048,0,Python,8922,2020-02-01,
+zhy0/c2048,0,C,4,2017-01-14,Simple Expectimax AI for 2048 in C.
+zhzhang/2048-bot,0,Rust,107,2026-04-11,
+zie118/solver2048,0,JavaScript,204,2014-03-24,
+zihuaw2/2048-RL-Learner-Reinforcement-Learning-for-Autonomous-2048-Game-Strategy,0,-,0,2025-11-13,The goal is to use reinforcement learning to maximize the game score.
+zixeljupo/2048EvolvingNN,0,C++,34,2017-10-25,"2048 bot with neural network, genetic algorithm and tree search."
+zlozano/2048-AI,0,Python,17,2017-02-16,AI solver for 2048 puzzle
+Zolkyed/2048-bot,0,TypeScript,1116,2026-12-01,
+ZPI-2023-IST/Translator_2048,0,Python,22,2024-02-12,Translator is a intermediary between game and reinforcement learning models. The translator is a way to make game compatible with reinforcement learning models.
+zy0rg/2048,0,JavaScript,15,2020-11-19,solver for 2048
+zzhu247/Ace-2048-with-Model-Free-Deep-Reinforcement-Learning-Agent,0,Python,384226,2025-08-18,

@@ -1,6 +1,6 @@
 variant,bytes,games,seed,win_2048_pct,reach_1024_pct
 average over spawns replaced by overwriting every square,193,1000,20281228,74.3,96.9
-one slide pass and p**4 weights,209,5000,20281228,79.7,97.1
+one slide pass and p**4 weights,210,5000,20281228,79.7,97.1
 p weights,211,5000,20281228,89.1,98.7
 exact slide rules in the lookahead,-,5000,20281228,86.7,98.8
 sum instead of average (N=1),-,2000,20281228,8.0,70.7

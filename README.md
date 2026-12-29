@@ -30,6 +30,8 @@ It's the smallest solver I could find that wins like this, which isn't the same 
 
 Brackets are 95% intervals. These games were played by C++ copies that picked the same move as the Python on every board compared. The Python files themselves have played fewer full games: 8 of 8 won for the 340, 8 of 8 for the 355, 926 of 1,000 for the 249, and 364 of 400 for the 213.
 
+The path from the first try to the best, with code and an explanation for each step, is in [ITERATIONS.md](ITERATIONS.md).
+
 ## Try it
 
 You need Python 3.9 or later.
@@ -146,7 +148,7 @@ All on unseen games, from [results/ladder.csv](results/ladder.csv):
 |---|---|---|
 | **The 213-byte player** | **213** | **90.5%** |
 | Position instead of position squared | 211 | 89.1% |
-| One slide pass instead of three, position to the 4th power | 209 | 79.7% |
+| One slide pass instead of three, position to the 4th power | 210 | 79.7% |
 | A 2 dropped on every square, even full ones | 193 | 74.3% |
 | Looking ahead one round instead of two | 213 | 78.3% |
 | Adding up the replies instead of averaging them | | 8.0% |
@@ -165,6 +167,7 @@ python evaluate.py --player player_249.py --games 1000 --tag final249
 
 ## More
 
+- [ITERATIONS.md](ITERATIONS.md): ten versions, from the first try to the best
 - [SURVEY.md](SURVEY.md): existing 2048 players, from tiny to strongest
 - [RELATED.md](RELATED.md): other famous problems squeezed into tiny programs, and which of their tricks worked here
 

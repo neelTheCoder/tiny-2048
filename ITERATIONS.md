@@ -13,7 +13,7 @@ Each of these is a complete player you can run, in [iterations/](iterations). Th
 | [7](#7-drop-the-rule-about-order) | Drop the rule about order | 286 | 98.8% of 1,135 | practice |
 | [8](#8-reward-order-and-expect-4s) | Reward order, and expect 4s | 355 | 99.9% of 5,000 | unseen |
 | [9](#9-spend-a-budget-on-likely-futures) | Spend a budget on likely futures | 340 | 100% of 10,000 | unseen |
-| [10](#10-let-the-budget-do-the-averaging) | Let the budget do the averaging | 309 | still being tested on 10,000 unseen games | unseen |
+| [10](#10-let-the-budget-do-the-averaging) | Let the budget do the averaging | 309 | 99.9% of 1,000 | unseen |
 
 "Unseen" games were first played after the design was fixed. "Practice" games were used to choose between designs, so they flatter a little. The games were played by C++ copies. Each copy picked the same moves as the Python file on every board compared.
 
@@ -188,7 +188,7 @@ def f(b,d=1e3,*v):
 
 ## 10. Let the budget do the averaging
 
-**309 bytes. Still being tested on 10,000 unseen games.** Code: [iterations/10_shrunk_309.py](iterations/10_shrunk_309.py). Reference: [player_309.py](player_309.py).
+**309 bytes. Reached 2048 in 99.9% of 1,000 unseen games.** Code: [iterations/10_shrunk_309.py](iterations/10_shrunk_309.py). Reference: [player_309.py](player_309.py).
 
 ```python
 def f(b,d=9,*v):
@@ -203,7 +203,7 @@ def f(b,d=9,*v):
 
 **What it does.** The same idea with less code. Each path's score is multiplied by its share of the budget, so adding them up is already the average. A 2 and a 4 get equal shares. The score is position squared times the smallest of a tile and its right and lower neighbors, which rewards size, place, and order in one go.
 
-**What it taught.** Three separate rules turned into one. A version that saved bytes in another spot (310 bytes at the time) lost 2 of 664 practice games, so that cut was undone.
+**What it taught.** Three separate rules turned into one. A version that saved bytes in another spot (310 bytes at the time) lost 2 of 664 practice games, so that cut was undone. This one still lost 1 of its first 1,000 unseen games, so its test was stopped and number 9 kept the top spot. The merged rule was the weak part: in fast practice games it lost about three times as often. A 327-byte version with number 9's rule put back is being tested now.
 
 ## Everything else
 

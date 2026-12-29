@@ -1,12 +1,12 @@
 # What already existed
 
-Searched December 28, 2026, before any building. The question: has anyone published a tiny program that reliably reaches the 2048 tile?
+Searched December 28, 2026, before any building, and again on December 29. The question: has anyone published a tiny program that reliably reaches the 2048 tile?
 
-**I didn't find one.** The strong players are large. The small players don't win. That is "none that I could find", not proof that none exists: X posts can't be searched from here, most READMEs in the GitHub list were not opened, and Code Golf Stack Exchange was only readable through a mirror.
+**I didn't find one.** The strong players are large. The small players don't win. That is "none that I could find", not proof that none exists: X posts can't be searched from here, and Code Golf Stack Exchange was only readable through a mirror.
 
 ## Where I looked
 
-- **GitHub:** 23 repository searches, giving 1,767 repositories. Filtering names and descriptions for AI words left the list in [survey/github_repos.csv](survey/github_repos.csv). It is a keyword filter, so expect some strays and some misses. Code search was also tried for very small files, without a useful hit.
+- **GitHub:** 23 repository searches, giving 1,767 repositories. Filtering names and descriptions for AI words left the list in [survey/github_repos.csv](survey/github_repos.csv). It is a keyword filter, so expect some strays and some misses. A second, deeper pass then opened the repos themselves: see [Ten solvers by other people](#ten-solvers-by-other-people).
 - **Forums, papers, blogs, and gists:** the pages linked below.
 
 ## Small code
@@ -44,21 +44,36 @@ One building block does have a golfed record: merging a single row takes [61 byt
 | Expectimax, 4 to 7 deep, three-part board score | 92.8% | 250 | [LK Forge](https://lkforge.com/games/2048/blog-how-the-ai-solver-works) |
 | Language model evolving its own scoring code | 5.3% | see paper | [arXiv 2510.20205](https://arxiv.org/html/2510.20205v1) |
 
-## Size against win rate
+## Ten solvers by other people
 
-Of eight repositories opened to measure their code, these had both a published win rate and a clear main file.
+The closest rivals I found to a tiny player that never loses. Sizes are source files as published, with comments and unshrunk. None of them was trying to be small.
 
-| Player | Main player file | Reaches 2048 |
-|---|---|---|
-| [nneonneo](https://github.com/nneonneo/2048-ai) | 15,746 bytes, C++ | [all 1,000 games](https://www.randalolson.com/2015/04/27/artificial-intelligence-has-crushed-all-human-records-in-2048-heres-how-the-ai-pulled-it-off/) |
-| [LK Forge](https://github.com/lucian-devops/2048-ai-solver) | 9,909 bytes, JavaScript | [92.8% of 250 games](https://lkforge.com/games/2048/blog-how-the-ai-solver-works) |
-| [ronzil](https://github.com/ronzil/2048-AI) | 2,206 bytes plus its game code, JavaScript | 80% |
-| `player_340.py` here | 340 bytes, Python | 100% of 10,000 games |
-| `player_355.py` here | 355 bytes, Python | 99.9% of 5,000 games |
-| `player_249.py` here | 249 bytes, Python | 93.2% of 20,000 games |
-| `player.py` here | 213 bytes, Python | 90.5% of 10,000 games |
+| | Solver | Main player file | Reaches 2048 | How it works |
+|---|---|---|---|---|
+| 1 | [JoaoVictor-C](https://github.com/JoaoVictor-C/2048-game-AI) | 8,950 bytes with its window code. The player, its rules, and its scoring come to about 7,500 | 100 of 100 games | Plays many random games from each of the four moves and keeps the best average |
+| 2 | [henrlly](https://github.com/henrlly/2048-solver) | 12,411 bytes, Python | 100 of 100 games | Expectimax, with a separate script for tuning the scoring weights |
+| 3 | [nneonneo](https://github.com/nneonneo/2048-ai) | 15,746 bytes, C++ | [1,000 of 1,000 games](https://www.randalolson.com/2015/04/27/artificial-intelligence-has-crushed-all-human-records-in-2048-heres-how-the-ai-pulled-it-off/) | Expectimax with tables made in advance. It skips unlikely futures, the same idea as the budget here |
+| 4 | [DavidAlpert11](https://github.com/DavidAlpert11/Auto2048) | 38,393 bytes, JavaScript | 99.8%, about 1,000 games | A player added to the web game |
+| 5 | [oh-kei](https://github.com/oh-kei/2048) | 7,072 bytes over two files, Python | Claims 100% at its deepest setting, with no game count. **Rebuilt here, it won 96.7% of 945** | Expectimax |
+| 6 | [guiyang882](https://github.com/guiyang882/player-infinity) | 8,540 bytes plus its game file, Python | Claims 100%, with no game count. Not tested here | Expectimax |
+| 7 | [darkKnight386](https://github.com/darkKnight386/2048-ai-solver) | 14,499 bytes, C++ | Claims 100%. Its own test is 10 games | Expectimax with snake-shaped weights and a memory of boards it has seen |
+| 8 | [kcwu](https://github.com/kcwu/2048-c) | 18,484 bytes, C++ | Claims 100%, game count not checked | A C++ search player |
+| 9 | [GolfOscarr](https://github.com/GolfOscarr/2048-agent-game) | 20,049 bytes, C | 100% of 10 to 50 games | A C engine called from Python |
+| 10 | [LK Forge](https://github.com/lucian-devops/2048-ai-solver) | 9,909 bytes, JavaScript | [92.8% of 250 games](https://lkforge.com/games/2048/blog-how-the-ai-solver-works) | Expectimax with a three-part board score |
 
-These are ordinary source files with comments. Their authors weren't trying to be small.
+For comparison, `player_340.py` here is 340 bytes and won 10,000 of 10,000. That's more than 20 times smaller than number 1, the smallest one I found with a perfect score over at least 100 games.
+
+**Smaller, but not perfect:** [ronzil](https://github.com/ronzil/2048-AI), 2,206 bytes plus its game code, 80%.
+
+**Left out:** players trained on many games, such as [Matthew-Eucaristo](https://github.com/Matthew-Eucaristo/rl-2048) and [lutelute](https://github.com/lutelute/2048-td-learning). They report 100% and some have short code, but they need a file of trained weights.
+
+### How the search was done
+
+- **1,647 repos with 2048 in the name** were opened and their code files measured. The sizes are in [survey/repos_measured.csv](survey/repos_measured.csv). In about 200 repos, some files couldn't be measured.
+- **53 GitHub code searches** by file size and wording, covering about 2,600 files. None of the matches under 400 bytes was a player that searches ahead.
+- **Web searches** of code golf sites, gists, papers, and forums.
+
+What this can't rule out: X can't be searched from here, private code can't be seen, and a repo that doesn't state its win rate was measured but not tested. So the claim is "the smallest I could find".
 
 ## The strongest players
 

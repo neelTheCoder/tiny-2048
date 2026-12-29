@@ -8,13 +8,28 @@ from game import play
 HERE = pathlib.Path(__file__).parent
 
 
-def load(path, depth=2):
+def load(path, depth=2, cache=False):
     src = pathlib.Path(path).read_text()
     if depth != 2:
         src = src.replace("d=2", f"d={depth}").replace("d>1", f"d>{depth - 1}")
     space = {}
     exec(src, space)
-    return space["f"]
+    if not cache:
+        return space["f"]
+    # Remember boards already worked out during this move. Same moves, less waiting.
+    f, seen = space["f"], {}
+
+    def remember(b, d=0):
+        if not d:
+            seen.clear()
+            return f(b)
+        key = (*b.values(), d)
+        if key not in seen:
+            seen[key] = f(b, d)
+        return seen[key]
+
+    space["f"] = remember
+    return remember
 
 
 def wilson(wins, n, z=1.96):
@@ -24,8 +39,8 @@ def wilson(wins, n, z=1.96):
 
 
 def job(a):
-    path, depth, tag, i, stop = a
-    return (f"{tag}-{i}", *play(load(path, depth), f"{tag}-{i}", stop))
+    path, depth, tag, i, stop, cache = a
+    return (f"{tag}-{i}", *play(load(path, depth, cache), f"{tag}-{i}", stop))
 
 
 if __name__ == "__main__":
@@ -35,9 +50,10 @@ if __name__ == "__main__":
     ap.add_argument("--depth", type=int, default=2)
     ap.add_argument("--tag", default="demo")
     ap.add_argument("--stop-at", type=int, default=2048)
+    ap.add_argument("--cache", action="store_true", help="for players whose default is d=0")
     ap.add_argument("--out")
     o = ap.parse_args()
-    jobs = [(o.player, o.depth, o.tag, i, o.stop_at) for i in range(o.games)]
+    jobs = [(o.player, o.depth, o.tag, i, o.stop_at, o.cache) for i in range(o.games)]
     rows = []
     with multiprocessing.Pool() as pool:
         for r in pool.imap_unordered(job, jobs):

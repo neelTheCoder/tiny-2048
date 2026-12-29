@@ -44,6 +44,31 @@ It wins more and takes less than half the time per move. When the board is nearl
 
 These games were played by the C++ copy. The Python file itself won 926 of 1,000 unseen games: 92.6% (95% interval 90.8% to 94.1%).
 
+## One that almost never loses, in 355 bytes
+
+```python
+def f(b,d=0,*v):
+ e=d or 5-str(b).count(' 0')//3
+ for D in-5,-1,1,5:
+  c=b|{}
+  for i in 0,0,1,0:
+   for p in[*b][::D<0 or-1]:
+    if c.get(p+D)==i*c[p]:c[p+D]+=c[p];c[p]=0
+  v+=(c!=b and sum(c[p]<1 and(4*f(c|{p:2},e-1)+f(c|{p:4},e-1))/str(c).count(' 0')if e>1 else p*p*c[p]+99*sum(min(c[p],c.get(p+q,9e9))for q in(1,5))for p in c),D),
+ return max(v)[d<1]
+```
+
+It reached 2048 in **4,995 of 5,000** unseen games: 99.9% (95% interval 99.77% to 99.96%). It wins in about 969 moves on average, and no player can average below about 929.
+
+No player can promise every game, because the new tiles are random. These changes got it from 93% to 99.9%:
+
+- **It knows the real merging rule**, unlike the smaller two.
+- **It expects 4s as well as 2s.** It counts them as 1 in 5, more often than the real 1 in 10. That tested slightly better.
+- **It likes tiles that rise in order** toward the bottom right, not just big tiles sitting there. This helped the most.
+- **It looks up to four rounds ahead** on crowded boards.
+
+The price is time: about a third of a second per move, even with boards remembered during each move (`--cache`, which doesn't change the moves). The 5,000 games were played by a C++ copy that picked the same move as the Python on all 3,517 boards compared. The Python file itself has played only 8 full games, and won all of them.
+
 ## Try it
 
 You need Python 3.9 or later.
@@ -53,7 +78,7 @@ python watch.py                  # watch one game in the terminal
 python evaluate.py --games 20    # play 20 games and count the wins
 ```
 
-Each move takes about 15 thousandths of a second. Add `--player player_249.py` to test the stronger one.
+Each move takes about 15 thousandths of a second. Add `--player player_249.py` or `--player player_355.py --cache` to test the stronger ones.
 
 ## What the 213 bytes do
 

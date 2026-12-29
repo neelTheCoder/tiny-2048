@@ -18,3 +18,14 @@ The arguments are lookahead, slide passes, divisor (0 means average), whether to
 `TAB` sets the lookahead by the number of empty squares, from 0 to 16. `TAB=33322211100000000` is `player_249.py`.
 
 Practice runs used seeds 1, 7, 9, 31, 32, and 777. The seeds behind the published numbers were first used after the player was committed.
+
+## The 355-byte player
+
+`strong.cpp` was used to find it and to play its 5,000 games:
+
+```
+g++ -O3 -march=native -pthread search/strong.cpp -o strong
+P4=1 PW=.2 WP=1 PE=2 MN=99 PATH=0 LIM=1500 ./strong 44433322211100000 5000 20281230
+```
+
+The first argument is the lookahead by number of empty squares. `PW` is the share of 4s it expects, `PE` the power on position, `MN` the weight on tiles rising in order, and `LIM` a time limit in seconds. Practice seeds were 41 to 51.

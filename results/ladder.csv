@@ -10,3 +10,4 @@ the player,213,10000,20281228,90.5,98.8
 player_249.py,249,20000,20281229,93.2,99.2
 the 213-byte player on the same seed,213,5000,20281229,90.9,99.0
 the 213-byte player looking three rounds ahead,213,5000,20281229,94.5,99.5
+player_355.py,355,5000,20281230,99.9,

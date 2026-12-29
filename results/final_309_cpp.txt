@@ -1,0 +1,1 @@
+win  99.90  lost 1 of 1000  moves-to-win 965.7  boards/move 14027  452s

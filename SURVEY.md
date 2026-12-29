@@ -53,6 +53,7 @@ Of eight repositories opened to measure their code, these had both a published w
 | [nneonneo](https://github.com/nneonneo/2048-ai) | 15,746 bytes, C++ | [all 1,000 games](https://www.randalolson.com/2015/04/27/artificial-intelligence-has-crushed-all-human-records-in-2048-heres-how-the-ai-pulled-it-off/) |
 | [LK Forge](https://github.com/lucian-devops/2048-ai-solver) | 9,909 bytes, JavaScript | [92.8% of 250 games](https://lkforge.com/games/2048/blog-how-the-ai-solver-works) |
 | [ronzil](https://github.com/ronzil/2048-AI) | 2,206 bytes plus its game code, JavaScript | 80% |
+| `player_340.py` here | 340 bytes, Python | 100% of 10,000 games |
 | `player_355.py` here | 355 bytes, Python | 99.9% of 5,000 games |
 | `player_249.py` here | 249 bytes, Python | 93.2% of 20,000 games |
 | `player.py` here | 213 bytes, Python | 90.5% of 10,000 games |

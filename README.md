@@ -1,6 +1,6 @@
 # tiny-2048
 
-A 2048 player in 213 bytes of Python. It reaches the 2048 tile in about 9 out of 10 games.
+A 2048 player in 213 bytes of Python. It reaches the 2048 tile in about 9 out of 10 games. A slower one in [340 bytes](#one-that-won-all-10000-games-in-340-bytes) won all 10,000 of its test games.
 
 ```python
 def f(b,d=2,*v):
@@ -44,7 +44,28 @@ It wins more and takes less than half the time per move. When the board is nearl
 
 These games were played by the C++ copy. The Python file itself won 926 of 1,000 unseen games: 92.6% (95% interval 90.8% to 94.1%).
 
-## One that almost never loses, in 355 bytes
+## One that won all 10,000 games, in 340 bytes
+
+```python
+def f(b,d=1e3,*v):
+ for D in-5,-1,1,5:
+  c=b|{}
+  for i in 0,0,1,0:
+   for p in[*b][::D<0 or-1]:
+    if c.get(p+D)==i*c[p]:c[p+D]+=c[p];c[p]=0
+  k=str(c).count(' 0');q=d/-~k;v+=(c!=b and sum(c[p]<1 and(4*f(c|{p:2},q)+f(c|{p:4},q/4))/k/5 if q>1 else p*p*c[p]+99*sum(min(c[p],c.get(p+q,9e9))for q in(1,5))for p in c),D),
+ return max(v)[d>999]
+```
+
+It reached 2048 in **10,000 of 10,000** games it had never seen. The code and the seeds were [committed](https://github.com/neelTheCoder/tiny-2048/commit/0ddb87b) before the first of those games was played. It wins in about 964 moves on average, and no player can average below about 929.
+
+That isn't proof that it can never lose, because the new tiles are random. With no losses in 10,000, the real win rate is very likely (95%) above 99.97%.
+
+What changed from the 355-byte player below is where it spends its thinking. That one looks equally far ahead down every path. This one starts each move with a budget of 1,000 and splits it among the empty squares at every step, with a quarter as much for a 4 as for a 2. When a path's budget runs out, it judges the board and stops. So it looks far ahead when few things can happen, which is when games are lost, and doesn't waste time on unlikely tiles.
+
+The 10,000 games were played by a C++ copy (`search/budget.cpp`) that picked the same move as the Python on all 800 boards compared. The Python file itself has played only 8 full games, and won all of them. It takes about half a second per move with `--cache`, which remembers boards during each move and doesn't change the moves.
+
+## The one before it, in 355 bytes
 
 ```python
 def f(b,d=0,*v):
@@ -78,7 +99,7 @@ python watch.py                  # watch one game in the terminal
 python evaluate.py --games 20    # play 20 games and count the wins
 ```
 
-Each move takes about 15 thousandths of a second. Add `--player player_249.py` or `--player player_355.py --cache` to test the stronger ones.
+Each move takes about 15 thousandths of a second. Add `--player player_249.py` or `--player player_340.py --cache` to test the stronger ones.
 
 ## What the 213 bytes do
 

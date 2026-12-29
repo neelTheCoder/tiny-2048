@@ -29,3 +29,25 @@ P4=1 PW=.2 WP=1 PE=2 MN=99 PATH=0 LIM=1500 ./strong 44433322211100000 5000 20281
 ```
 
 The first argument is the lookahead by number of empty squares. `PW` is the share of 4s it expects, `PE` the power on position, `MN` the weight on tiles rising in order, and `LIM` a time limit in seconds. Practice seeds were 41 to 51.
+
+## The 340-byte player
+
+`budget.cpp` was used to find it and to play its 10,000 games. Seeds were 20281300 to 20281309, 1,000 games each:
+
+```
+g++ -O3 -march=native -pthread search/budget.cpp -o budget
+P4=1 PW=.2 WP=1 PE=2 MN=99 QB=1000 LIM=99999 ./budget 33322211100000000 1000 20281300
+```
+
+`QB` is the thinking budget. Practice seeds were 60 to 82.
+
+By this point ordinary games were lost too rarely to learn from, so versions were compared on `near_lost.txt`: 285 boards taken 12 to 60 moves before a loss in practice games. Add `CR=search/near_lost.txt` to measure how often a version dies within 100 moves of them. The share that died, with boards searched per move:
+
+| Version | Died | Boards per move |
+|---|---|---|
+| Even lookahead, up to 4 rounds (table 33322...) | 14.1% | 2,093 |
+| Even lookahead, up to 5 rounds (table 44332...) | 10.9% | 9,541 |
+| Even lookahead, up to 6 rounds (table 55332...) | 8.2% | 74,841 |
+| Budget 100 | 10.9% | 1,471 |
+| Budget 300 | 8.1% | 6,610 |
+| Budget 1,000 | 5.5% | 33,629 |

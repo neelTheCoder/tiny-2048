@@ -1,0 +1,10 @@
+win 100.00  lost 0 of 1000  moves-to-win 964.8  boards/move 24515  437s
+win 100.00  lost 0 of 1000  moves-to-win 964.0  boards/move 24462  447s
+win 100.00  lost 0 of 1000  moves-to-win 963.6  boards/move 24522  466s
+win 100.00  lost 0 of 1000  moves-to-win 964.8  boards/move 24487  430s
+win 100.00  lost 0 of 1000  moves-to-win 962.9  boards/move 24504  500s
+win 100.00  lost 0 of 1000  moves-to-win 964.2  boards/move 24479  489s
+win 100.00  lost 0 of 1000  moves-to-win 964.1  boards/move 24489  433s
+win 100.00  lost 0 of 1000  moves-to-win 965.4  boards/move 24481  465s
+win 100.00  lost 0 of 1000  moves-to-win 963.8  boards/move 24452  451s
+win 100.00  lost 0 of 1000  moves-to-win 965.2  boards/move 24469  431s

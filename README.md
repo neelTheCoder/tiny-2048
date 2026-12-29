@@ -56,6 +56,8 @@ python watch.py                                               # watch the 213-by
 
 It wins in about 964 moves on average. No player can average below about 929.
 
+**Past 2048:** left to play until they lost, 200 separate games all reached at least 4,096. The best tile was 16,384 in 49 of them (24.5%), 8,192 in 140, and 4,096 in 11. None reached 32,768. These ran on the C++ copy of the 340-byte version, seed 20281400, and each game is in [results/past_2048.csv](results/past_2048.csv).
+
 ## What the bytes cover
 
 They choose the moves, and nothing else. They hold their own picture of how tiles slide, the search, and the judging of boards. The game itself lives in [game.py](game.py) and isn't counted. Neither is Python.

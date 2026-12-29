@@ -63,3 +63,7 @@ WP=1 PE=2 MN=150 WN=99 MT=0 P2=.5 QB=9 TH=.006 LIM=99999 ./shrink 33322211100000
 ```
 
 `MT` picks a shorter way of judging boards, and `TH` is where the budget runs out. Practice seeds were 90 to 112.
+
+## Playing past 2048
+
+To play until the game is lost, change `while(top(b)<11){H.push_back(b)` to `while(top(b)<15){H.push_back(b)` in `budget.cpp`, then run the 340-byte settings above with 200 games and seed 20281400.

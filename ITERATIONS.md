@@ -1,6 +1,6 @@
 # Ten iterations, from first try to best
 
-Each of these is a complete player you can run, in [iterations/](iterations). They're in the order of the idea, which is also roughly weakest to strongest. About 500 designs were compared for the 213-byte player and roughly 150 more after it. These are the ten that taught the most, including two that were dropped.
+Each of these is a complete player you can run, in [iterations/](iterations). They're in the order of the idea, which is also roughly weakest to strongest. About 500 designs were compared for the 213-byte player and roughly 150 more after it. These are the ten that taught the most, plus two that went too far.
 
 | # | What changed | Bytes | Reached 2048 | Games were |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Each of these is a complete player you can run, in [iterations/](iterations). Th
 | [7](#7-drop-the-rule-about-order) | Drop the rule about order | 286 | 98.8% of 1,135 | practice |
 | [8](#8-reward-order-and-expect-4s) | Reward order, and expect 4s | 355 | 99.9% of 5,000 | unseen |
 | [9](#9-spend-a-budget-on-likely-futures) | Spend a budget on likely futures | 340 | 100% of 10,000 | unseen |
-| [10](#10-let-the-budget-do-the-averaging) | Let the budget do the averaging | 309 | 99.9% of 1,000 | unseen |
+| [10](#10-say-the-same-thing-in-fewer-bytes) | Say the same thing in fewer bytes | 337 | 100% of 10,000 (played by number 9) | unseen |
 
 "Unseen" games were first played after the design was fixed. "Practice" games were used to choose between designs, so they flatter a little. The games were played by C++ copies. Each copy picked the same moves as the Python file on every board compared.
 
@@ -186,9 +186,30 @@ def f(b,d=1e3,*v):
 
 **What it taught.** This was the breakthrough. On near-lost boards it survived more often than even lookahead with about a sixth of the work, and it took fewer bytes.
 
-## 10. Let the budget do the averaging
+## 10. Say the same thing in fewer bytes
 
-**309 bytes. Reached 2048 in 99.9% of 1,000 unseen games.** Code: [iterations/10_shrunk_309.py](iterations/10_shrunk_309.py). Reference: [player_309.py](player_309.py).
+**337 bytes. Reached 2048 in 100% of 10,000 unseen games, played by number 9.** Code: [iterations/10_same_moves_337.py](iterations/10_same_moves_337.py). Reference: [player_337.py](player_337.py).
+
+```python
+def f(b,d=1,*v):
+ for D in-5,-1,1,5:
+  c=b|{}
+  for i in 0,0,1,0:
+   for p in[*b][::-D//9|1]:
+    if c.get(p+D)==i*c[p]:c[p+D]+=c[p];c[p]=0
+  k=str(c).count(' 0');q=d*-~k;v+=(c!=b and sum(c[p]<1 and(4*f(c|{p:2},q)+f(c|{p:4},q*4))/k/5 if q<1e3 else p*p*c[p]+99*sum(min(c[p],c.get(p+q,9e9))for q in(1,5))for p in c),D),
+ return max(v)[d<2]
+```
+
+**What it does.** The same solver as number 9, making the same moves. Instead of dividing a budget down from 1,000, it multiplies a count up from 1, which makes three of its numbers shorter.
+
+**What it taught.** Changing only how it's written keeps the result. The 10,000 games were played by number 9. This one picked the same move on all 341 boards compared, and the cutoff was checked for every value it can reach.
+
+## Two cuts that went too far
+
+Both change how it plays, not just how it is written, and both lost a game they had never seen.
+
+**309 bytes: lost 1 of 1,000.** It merges the three rules for judging a board into one: position squared times the smallest of a tile and its right and lower neighbors. In fast practice games that lost about three times as often. It also treats 2s and 4s as equally likely. Code: [iterations/too_far_309.py](iterations/too_far_309.py).
 
 ```python
 def f(b,d=9,*v):
@@ -201,9 +222,18 @@ def f(b,d=9,*v):
  return max(v)[d>8]
 ```
 
-**What it does.** The same idea with less code. Each path's score is multiplied by its share of the budget, so adding them up is already the average. A 2 and a 4 get equal shares. The score is position squared times the smallest of a tile and its right and lower neighbors, which rewards size, place, and order in one go.
+**327 bytes: lost 1 of 2,000.** It puts back the way number 9 judges boards, but still treats 2s and 4s as equally likely. Code: [iterations/too_far_327.py](iterations/too_far_327.py).
 
-**What it taught.** Three separate rules turned into one. A version that saved bytes in another spot (310 bytes at the time) lost 2 of 664 practice games, so that cut was undone. This one still lost 1 of its first 1,000 unseen games, so its test was stopped and number 9 kept the top spot. The merged rule was the weak part: in fast practice games it lost about three times as often. A 327-byte version with number 9's rule put back is being tested now.
+```python
+def f(b,d=9,*v):
+ for D in-5,-1,1,5:
+  c=b|{}
+  for i in 0,0,1,0:
+   for p in[*b][::-D//9|1]:
+    if c.get(p+D)==i*c[p]:c[p+D]+=c[p];c[p]=0
+  v+=(c!=b and sum(c[p]<1 and f(c|{p:2},q)+f(c|{p:4},q)if(q:=d/2/str(c).count(' 0'))>.006 else d*sum(p*p*c[p]/300+min(c[p],c.get(p+i,9e9))for i in(1,5))for p in c),D),
+ return max(v)[d>8]
+```
 
 ## Everything else
 

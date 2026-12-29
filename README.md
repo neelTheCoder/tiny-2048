@@ -1,19 +1,21 @@
 # tiny-2048
 
-A 2048 solver in **340 bytes** of Python. It reached the 2048 tile in **10,000 out of 10,000** test games.
+A 2048 solver in **337 bytes** of Python. It reached the 2048 tile in **10,000 out of 10,000** test games.
 
 ```python
-def f(b,d=1e3,*v):
+def f(b,d=1,*v):
  for D in-5,-1,1,5:
   c=b|{}
   for i in 0,0,1,0:
-   for p in[*b][::D<0 or-1]:
+   for p in[*b][::-D//9|1]:
     if c.get(p+D)==i*c[p]:c[p+D]+=c[p];c[p]=0
-  k=str(c).count(' 0');q=d/-~k;v+=(c!=b and sum(c[p]<1 and(4*f(c|{p:2},q)+f(c|{p:4},q/4))/k/5 if q>1 else p*p*c[p]+99*sum(min(c[p],c.get(p+q,9e9))for q in(1,5))for p in c),D),
- return max(v)[d>999]
+  k=str(c).count(' 0');q=d*-~k;v+=(c!=b and sum(c[p]<1 and(4*f(c|{p:2},q)+f(c|{p:4},q*4))/k/5 if q<1e3 else p*p*c[p]+99*sum(min(c[p],c.get(p+q,9e9))for q in(1,5))for p in c),D),
+ return max(v)[d<2]
 ```
 
 No imports, no training, no stored weights. It uses expectimax: try every move, imagine the tiles that could land next, and pick the move with the best average outcome.
+
+Those games were played with [`player_340.py`](player_340.py), a 340-byte version of the same solver. This one is the same search written more briefly, so it makes the same moves: both picked the same move on all 341 boards compared, and the cutoff matches in every case it can reach.
 
 The code and the seeds were [committed](https://github.com/neelTheCoder/tiny-2048/commit/0ddb87b) before the first of those games was played. That isn't proof that it can never lose, because the new tiles are random. With no losses in 10,000, the real win rate is very likely (95%) above 99.97%.
 
@@ -23,7 +25,8 @@ It's the smallest solver I could find that wins like this, which isn't the same 
 
 | Player | Bytes | Reached 2048 | Games | Time per move |
 |---|---|---|---|---|
-| **[`player_340.py`](player_340.py)** | **340** | **100%** (at least 99.96%) | 10,000 | about 500 ms with `--cache` |
+| **[`player_337.py`](player_337.py)** | **337** | **100%** (at least 99.96%) | 10,000, played as the 340 | about 500 ms with `--cache` |
+| [`player_340.py`](player_340.py) | 340 | 100% (at least 99.96%) | 10,000 | about 500 ms with `--cache` |
 | [`player_355.py`](player_355.py) | 355 | 99.9% (99.77% to 99.96%) | 5,000 | about 360 ms with `--cache` |
 | [`player_249.py`](player_249.py) | 249 | 93.2% (92.9% to 93.5%) | 20,000 | about 6 ms |
 | [`player.py`](player.py) | 213 | 90.5% (89.9% to 91.1%) | 10,000 | about 15 ms |
@@ -37,18 +40,18 @@ The path from the first try to the best, with code and an explanation for each s
 You need Python 3.9 or later.
 
 ```
-python evaluate.py --player player_340.py --cache --games 1   # the 340-byte solver, about 8 minutes a game
+python evaluate.py --player player_337.py --cache --games 1   # the 337-byte solver, about 8 minutes a game
 python evaluate.py --games 20                                 # the 213-byte one, much faster
 python watch.py                                               # watch the 213-byte one play in the terminal
 ```
 
 `--cache` remembers boards already worked out during a move. It saves time and doesn't change the moves.
 
-## How the 340 bytes work
+## How the 337 bytes work
 
 1. **Try all four moves.** For each one, slide the tiles twice, merge equal neighbors once, and slide again. That is the real 2048 rule.
 2. **Imagine the next tile.** Put a 2, and then a 4, on every empty square, and find the best reply to each. A 4 counts as 1 in 5, more often than the real 1 in 10, which tested slightly better.
-3. **Spend a budget.** Each move starts with a budget of 1,000. At every step it is divided by the number of empty squares plus one, and by 4 more for a 4. When it falls to 1 or below, stop and judge the board. So it skips futures less likely than roughly 1 in 1,000, and looks furthest ahead when the board is almost full, which is when games are lost.
+3. **Skip unlikely futures.** Each path keeps a count of how unlikely it is, starting at 1. At every step it is multiplied by the number of empty squares plus one, and by 4 more for a 4. When it reaches 1,000, stop and judge the board. So it skips futures less likely than roughly 1 in 1,000, and looks furthest ahead when the board is almost full, which is when games are lost. (The 340-byte version does the same thing backward, dividing down from 1,000.)
 4. **Judge the board.** Each tile scores its value times its position squared, so big tiles belong at the bottom right. Neighbors that rise in order toward that corner score extra.
 
 It wins in about 964 moves on average. No player can average below about 929.

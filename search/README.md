@@ -51,3 +51,15 @@ By this point ordinary games were lost too rarely to learn from, so versions wer
 | Budget 100 | 10.9% | 1,471 |
 | Budget 300 | 8.1% | 6,610 |
 | Budget 1,000 | 5.5% | 33,629 |
+
+## Trying to go shorter
+
+`shrink.cpp` was used to test two shorter players that failed on unseen games:
+
+```
+g++ -O3 -march=native -pthread search/shrink.cpp -o shrink
+WP=1 PE=2 MN=0 WN=1 MT=4 P2=.5 QB=9 TH=.01 LIM=99999 ./shrink 33322211100000000 1000 20281310     # 309 bytes, lost 1 of 1,000
+WP=1 PE=2 MN=150 WN=99 MT=0 P2=.5 QB=9 TH=.006 LIM=99999 ./shrink 33322211100000000 1000 20281321  # 327 bytes, lost 1 of 1,000 here, 0 of 1,000 on 20281320
+```
+
+`MT` picks a shorter way of judging boards, and `TH` is where the budget runs out. Practice seeds were 90 to 112.

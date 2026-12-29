@@ -61,7 +61,7 @@ The closest rivals I found to a tiny player that never loses. Sizes are source f
 | 9 | [GolfOscarr](https://github.com/GolfOscarr/2048-agent-game) | 20,049 bytes, C | 100% of 10 to 50 games | A C engine called from Python |
 | 10 | [LK Forge](https://github.com/lucian-devops/2048-ai-solver) | 9,909 bytes, JavaScript | [92.8% of 250 games](https://lkforge.com/games/2048/blog-how-the-ai-solver-works) | Expectimax with a three-part board score |
 
-For comparison, `player_340.py` here is 340 bytes and won 10,000 of 10,000. That's more than 20 times smaller than number 1, the smallest one I found with a perfect score over at least 100 games.
+For comparison, `player_337.py` here is 337 bytes, and the same solver won 10,000 of 10,000. That's more than 20 times smaller than number 1, the smallest one I found with a perfect score over at least 100 games.
 
 **Smaller, but not perfect:** [ronzil](https://github.com/ronzil/2048-AI), 2,206 bytes plus its game code, 80%.
 

@@ -31,7 +31,7 @@ It's the smallest solver I could find that wins like this, which isn't the same 
 | [`player_249.py`](player_249.py) | 249 | 93.2% (92.9% to 93.5%) | 20,000 | about 6 ms |
 | [`player.py`](player.py) | 213 | 90.5% (89.9% to 91.1%) | 10,000 | about 15 ms |
 
-Brackets are 95% intervals. These games were played by C++ copies that picked the same move as the Python on every board compared. The Python files themselves have played fewer full games: 8 of 8 won for the 340, 8 of 8 for the 355, 926 of 1,000 for the 249, and 364 of 400 for the 213.
+Brackets are 95% intervals. These games were played by C++ copies that picked the same move as the Python on every board compared. The Python files themselves have played fewer full games: 4 of 4 won for the 337, 8 of 8 for the 340, 8 of 8 for the 355, 926 of 1,000 for the 249, and 364 of 400 for the 213.
 
 The path from the first try to the best, with code and an explanation for each step, is in [ITERATIONS.md](ITERATIONS.md).
 

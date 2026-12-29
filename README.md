@@ -1,50 +1,6 @@
 # tiny-2048
 
-A 2048 player in 213 bytes of Python. It reaches the 2048 tile in about 9 out of 10 games. A slower one in [340 bytes](#one-that-won-all-10000-games-in-340-bytes) won all 10,000 of its test games.
-
-```python
-def f(b,d=2,*v):
- for D in-5,-1,1,5:
-  c=b|{}
-  for p in[*b]*3:
-   if c.get(p+D)in(0,c[p]):c[p+D]+=c[p];c[p]=0
-  v+=((c!=b)*sum(p*p*c[p]or d and f(c|{p:2},d-1)/str(c).count(' 0')for p in c),D),
- return max(v)[d>1]
-```
-
-No imports, no training, no stored weights.
-
-| Test, on games it had never seen | Games | Reached 2048 |
-|---|---|---|
-| `player.py` itself | 400 | 91.0% (95% interval 87.8% to 93.4%) |
-| A C++ copy that picks the same moves | 10,000 | 90.5% (95% interval 89.9% to 91.1%) |
-
-It's the smallest reliable 2048 player I could find, which isn't the same as a world record. [SURVEY.md](SURVEY.md) lists what already existed and where I couldn't look. If you can beat it, please do.
-
-## A stronger one in 249 bytes
-
-```python
-def f(b,d=0,*v):
- e=d or 4-str(b).count(' 0')//3
- for D in-5,-1,1,5:
-  c=b|{}
-  for p in[*b]*3:
-   if c.get(p+D)in(0,c[p]):c[p+D]+=c[p];c[p]=0
-  v+=(c!=b and sum(p*p*c[p]or 1<e and f(c|{p:2},e-1)/str(c).count(' 0')for p in c),D),
- return max(v)[d<1]
-```
-
-It wins more and takes less than half the time per move. When the board is nearly empty there's little to work out, so it looks one round ahead or less. When the board is crowded it looks three rounds ahead.
-
-| Player | Bytes | Reached 2048 | Games | Time per move |
-|---|---|---|---|---|
-| `player.py` | 213 | 90.5% | 10,000 | about 15 ms |
-| **`player_249.py`** | **249** | **93.2%** (92.9% to 93.5%) | 20,000 | about 6 ms |
-| `player.py` with `d=3` and `d>2` | 213 | 94.5% (93.8% to 95.1%) | 5,000 | about 325 ms |
-
-These games were played by the C++ copy. The Python file itself won 926 of 1,000 unseen games: 92.6% (95% interval 90.8% to 94.1%).
-
-## One that won all 10,000 games, in 340 bytes
+A 2048 solver in **340 bytes** of Python. It reached the 2048 tile in **10,000 out of 10,000** test games.
 
 ```python
 def f(b,d=1e3,*v):
@@ -57,15 +13,62 @@ def f(b,d=1e3,*v):
  return max(v)[d>999]
 ```
 
-It reached 2048 in **10,000 of 10,000** games it had never seen. The code and the seeds were [committed](https://github.com/neelTheCoder/tiny-2048/commit/0ddb87b) before the first of those games was played. It wins in about 964 moves on average, and no player can average below about 929.
+No imports, no training, no stored weights. It uses expectimax: try every move, imagine the tiles that could land next, and pick the move with the best average outcome.
 
-That isn't proof that it can never lose, because the new tiles are random. With no losses in 10,000, the real win rate is very likely (95%) above 99.97%.
+The code and the seeds were [committed](https://github.com/neelTheCoder/tiny-2048/commit/0ddb87b) before the first of those games was played. That isn't proof that it can never lose, because the new tiles are random. With no losses in 10,000, the real win rate is very likely (95%) above 99.97%.
 
-What changed from the 355-byte player below is where it spends its thinking. That one looks equally far ahead down every path. This one starts each move with a budget of 1,000 and splits it among the empty squares at every step, with a quarter as much for a 4 as for a 2. When a path's budget runs out, it judges the board and stops. So it looks far ahead when few things can happen, which is when games are lost, and doesn't waste time on unlikely tiles.
+It's the smallest solver I could find that wins like this, which isn't the same as a world record. [SURVEY.md](SURVEY.md) lists what already existed and where I couldn't look. If you can beat it, please do.
 
-The 10,000 games were played by a C++ copy (`search/budget.cpp`) that picked the same move as the Python on all 800 boards compared. The Python file itself has played only 8 full games, and won all of them. It takes about half a second per move with `--cache`, which remembers boards during each move and doesn't change the moves.
+## All the players
 
-## The one before it, in 355 bytes
+| Player | Bytes | Reached 2048 | Games | Time per move |
+|---|---|---|---|---|
+| **[`player_340.py`](player_340.py)** | **340** | **100%** (at least 99.96%) | 10,000 | about 500 ms with `--cache` |
+| [`player_355.py`](player_355.py) | 355 | 99.9% (99.77% to 99.96%) | 5,000 | about 360 ms with `--cache` |
+| [`player_249.py`](player_249.py) | 249 | 93.2% (92.9% to 93.5%) | 20,000 | about 6 ms |
+| [`player.py`](player.py) | 213 | 90.5% (89.9% to 91.1%) | 10,000 | about 15 ms |
+
+Brackets are 95% intervals. These games were played by C++ copies that picked the same move as the Python on every board compared. The Python files themselves have played fewer full games: 8 of 8 won for the 340, 8 of 8 for the 355, 926 of 1,000 for the 249, and 364 of 400 for the 213.
+
+## Try it
+
+You need Python 3.9 or later.
+
+```
+python evaluate.py --player player_340.py --cache --games 1   # the 340-byte solver, about 8 minutes a game
+python evaluate.py --games 20                                 # the 213-byte one, much faster
+python watch.py                                               # watch the 213-byte one play in the terminal
+```
+
+`--cache` remembers boards already worked out during a move. It saves time and doesn't change the moves.
+
+## How the 340 bytes work
+
+1. **Try all four moves.** For each one, slide the tiles twice, merge equal neighbors once, and slide again. That is the real 2048 rule.
+2. **Imagine the next tile.** Put a 2, and then a 4, on every empty square, and find the best reply to each. A 4 counts as 1 in 5, more often than the real 1 in 10, which tested slightly better.
+3. **Spend a budget.** Each move starts with a budget of 1,000. At every step it is divided by the number of empty squares plus one, and by 4 more for a 4. When it falls to 1 or below, stop and judge the board. So it skips futures less likely than roughly 1 in 1,000, and looks furthest ahead when the board is almost full, which is when games are lost.
+4. **Judge the board.** Each tile scores its value times its position squared, so big tiles belong at the bottom right. Neighbors that rise in order toward that corner score extra.
+
+It wins in about 964 moves on average. No player can average below about 929.
+
+## What the bytes cover
+
+They choose the moves, and nothing else. They hold their own picture of how tiles slide, the search, and the judging of boards. The game itself lives in [game.py](game.py) and isn't counted. Neither is Python.
+
+The board goes in as a dict of position to tile, 0 for empty, in order. Positions are counted on a grid 5 wide:
+
+```
+ 1  2  3  4
+ 6  7  8  9
+11 12 13 14
+16 17 18 19
+```
+
+The answer is a step on that grid: `-1` left, `1` right, `-5` up, `5` down. An illegal move raises an error. There are no undos or retries.
+
+# The other players
+
+## 355 bytes: wins 99.9%
 
 ```python
 def f(b,d=0,*v):
@@ -90,33 +93,40 @@ No player can promise every game, because the new tiles are random. These change
 
 The price is time: about a third of a second per move, even with boards remembered during each move (`--cache`, which doesn't change the moves). The 5,000 games were played by a C++ copy that picked the same move as the Python on all 3,517 boards compared. The Python file itself has played only 8 full games, and won all of them.
 
-## Try it
+## 249 bytes: wins 93.2%, and the fastest
 
-You need Python 3.9 or later.
-
-```
-python watch.py                  # watch one game in the terminal
-python evaluate.py --games 20    # play 20 games and count the wins
-```
-
-Each move takes about 15 thousandths of a second. Add `--player player_249.py` or `--player player_340.py --cache` to test the stronger ones.
-
-## What the 213 bytes do
-
-They choose the moves, and nothing else. They hold their own picture of how tiles slide, the search, and the judging of boards. The game itself lives in [game.py](game.py) and isn't counted. Neither is Python.
-
-The board goes in as a dict of position to tile, 0 for empty, in order. Positions are counted on a grid 5 wide:
-
-```
- 1  2  3  4
- 6  7  8  9
-11 12 13 14
-16 17 18 19
+```python
+def f(b,d=0,*v):
+ e=d or 4-str(b).count(' 0')//3
+ for D in-5,-1,1,5:
+  c=b|{}
+  for p in[*b]*3:
+   if c.get(p+D)in(0,c[p]):c[p+D]+=c[p];c[p]=0
+  v+=(c!=b and sum(p*p*c[p]or 1<e and f(c|{p:2},e-1)/str(c).count(' 0')for p in c),D),
+ return max(v)[d<1]
 ```
 
-The answer is a step on that grid: `-1` left, `1` right, `-5` up, `5` down. An illegal move raises an error. There are no undos or retries.
+It wins more than the 213-byte player and takes less than half the time per move. When the board is nearly empty there's little to work out, so it looks one round ahead or less. When the board is crowded it looks three rounds ahead.
 
-## How it works
+| Player | Bytes | Reached 2048 | Games | Time per move |
+|---|---|---|---|---|
+| `player.py` | 213 | 90.5% | 10,000 | about 15 ms |
+| **`player_249.py`** | **249** | **93.2%** (92.9% to 93.5%) | 20,000 | about 6 ms |
+| `player.py` with `d=3` and `d>2` | 213 | 94.5% (93.8% to 95.1%) | 5,000 | about 325 ms |
+
+These games were played by the C++ copy. The Python file itself won 926 of 1,000 unseen games: 92.6% (95% interval 90.8% to 94.1%).
+
+## 213 bytes: wins 90.5%
+
+```python
+def f(b,d=2,*v):
+ for D in-5,-1,1,5:
+  c=b|{}
+  for p in[*b]*3:
+   if c.get(p+D)in(0,c[p]):c[p+D]+=c[p];c[p]=0
+  v+=((c!=b)*sum(p*p*c[p]or d and f(c|{p:2},d-1)/str(c).count(' 0')for p in c),D),
+ return max(v)[d>1]
+```
 
 1. **Try all four moves.** For each one, push every tile along, one square at a time.
 2. **Judge the board.** Each tile scores its value times its position squared, so big tiles belong at the bottom right.
@@ -128,13 +138,13 @@ The gap in the grid saves the most code. Stepping off the edge lands on 5, 10, o
 
 **It has the rules slightly wrong.** In the player's head, a tile that has just merged can merge again in the same move. The real rule takes more code, and it didn't help: with the real rule in the lookahead it won 86.7% of 5,000 games.
 
-## What each byte buys
+### What each of the 213 bytes buys
 
 All on unseen games, from [results/ladder.csv](results/ladder.csv):
 
 | Player | Bytes | Reached 2048 |
 |---|---|---|
-| **This one** | **213** | **90.5%** |
+| **The 213-byte player** | **213** | **90.5%** |
 | Position instead of position squared | 211 | 89.1% |
 | One slide pass instead of three, position to the 4th power | 209 | 79.7% |
 | A 2 dropped on every square, even full ones | 193 | 74.3% |
@@ -144,7 +154,7 @@ All on unseen games, from [results/ladder.csv](results/ladder.csv):
 
 ## How it was tested
 
-About 500 designs were compared on practice games. The player was then committed, and only after that were the final games run. The 249-byte player was found later and tested the same way, on new seeds. All the Python games are listed in [results/](results), so anyone can replay them:
+About 500 designs were compared on practice games to find the 213-byte player, and more for each one after it. Each player was committed before its final games were run, on seeds it had never seen. All the Python games are listed in [results/](results), so anyone can replay them:
 
 ```
 python evaluate.py --games 400 --tag final

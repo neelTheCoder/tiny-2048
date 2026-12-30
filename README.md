@@ -1,6 +1,6 @@
 # tiny-2048
 
-A 2048 solver in **337 bytes** of Python. It reached the 2048 tile in **10,000 out of 10,000** test games.
+A 2048 solver in **337 bytes** of Python. It reached the 2048 tile in **19,999 out of 20,000** test games: all of the first 10,000, and 9,999 of a second 10,000.
 
 ```python
 def f(b,d=1,*v):
@@ -15,9 +15,11 @@ def f(b,d=1,*v):
 
 No imports, no training, no stored weights. It uses expectimax: try every move, imagine the tiles that could land next, and pick the move with the best average outcome.
 
-Those games were played with [`player_340.py`](player_340.py), a 340-byte version of the same solver. This one is the same search written more briefly, so it makes the same moves: both picked the same move on all 341 boards compared, and the cutoff matches in every case it can reach.
+The first 10,000 were played with [`player_340.py`](player_340.py), a 340-byte version of the same solver. This one is the same search written more briefly, so it makes the same moves: both picked the same move on all 341 boards compared, and the cutoff matches in every case it can reach.
 
-The code and the seeds were [committed](https://github.com/neelTheCoder/tiny-2048/commit/0ddb87b) before the first of those games was played. That isn't proof that it can never lose, because the new tiles are random. With no losses in 10,000, the real win rate is very likely (95%) above 99.97%.
+The code and the seeds were [committed](https://github.com/neelTheCoder/tiny-2048/commit/0ddb87b) before the first of those games was played. The second 10,000 used new seeds and a second C++ copy, written from a 336-byte rewrite that someone posted on X and that makes the same moves.
+
+**It can lose.** One game in the second run got stuck at 512 after 469 moves. Replayed in Python, this version picks the same move on all 469 boards, so it loses that game too. Every board is in [results/lost_game.txt](results/lost_game.txt). Over both runs that is 99.995%, and the real win rate is very likely (95%) between 99.97% and 99.999%.
 
 It's the smallest solver I could find that wins like this, which isn't the same as a world record. [SURVEY.md](SURVEY.md) lists what already existed and where I couldn't look. If you can beat it, please do.
 
@@ -25,8 +27,8 @@ It's the smallest solver I could find that wins like this, which isn't the same 
 
 | Player | Bytes | Reached 2048 | Games | Time per move |
 |---|---|---|---|---|
-| **[`player_337.py`](player_337.py)** | **337** | **100%** (at least 99.96%) | 10,000, played as the 340 | about 500 ms with `--cache` |
-| [`player_340.py`](player_340.py) | 340 | 100% (at least 99.96%) | 10,000 | about 500 ms with `--cache` |
+| **[`player_337.py`](player_337.py)** | **337** | **99.995%** (99.97% to 99.999%) | 20,000, played by copies that make the same moves | about 500 ms with `--cache` |
+| [`player_340.py`](player_340.py) | 340 | 99.995%, same moves as the 337 | 20,000 | about 500 ms with `--cache` |
 | [`player_355.py`](player_355.py) | 355 | 99.9% (99.77% to 99.96%) | 5,000 | about 360 ms with `--cache` |
 | [`player_249.py`](player_249.py) | 249 | 93.2% (92.9% to 93.5%) | 20,000 | about 6 ms |
 | [`player.py`](player.py) | 213 | 90.5% (89.9% to 91.1%) | 10,000 | about 15 ms |

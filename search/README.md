@@ -67,3 +67,7 @@ WP=1 PE=2 MN=150 WN=99 MT=0 P2=.5 QB=9 TH=.006 LIM=99999 ./shrink 33322211100000
 ## Playing past 2048
 
 To play until the game is lost, change `while(top(b)<11){H.push_back(b)` to `while(top(b)<15){H.push_back(b)` in `budget.cpp`, then run the 340-byte settings above with 200 games and seed 20281400.
+
+## The second 10,000 games
+
+`second_run.cpp` was written separately, from the 336-byte rewrite. `./second_run 1000 20281500` plays one batch, with seeds up to 20281509. `./second_run 1000 20281509 826` prints the one lost game, a step and a board per line. Boards are 16 hex digits, one per square from the bottom right to the top left, each a power of 2.

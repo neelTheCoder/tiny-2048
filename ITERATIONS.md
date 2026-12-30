@@ -235,6 +235,10 @@ def f(b,d=9,*v):
  return max(v)[d>8]
 ```
 
+## A later loss
+
+A second 10,000 games, with new seeds, had one loss. Numbers 9 and 10 make the same moves, so their record together is 19,999 of 20,000. The lost game is in [results/lost_game.txt](results/lost_game.txt).
+
 ## Everything else
 
 - [results/ladder.csv](results/ladder.csv): scores of the versions tested on unseen games

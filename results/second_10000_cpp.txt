@@ -1,0 +1,11 @@
+seed 20281500: won 1000 of 1000, moves to win 965.0, boards per move 24530, 456s
+seed 20281501: won 1000 of 1000, moves to win 964.1, boards per move 24477, 468s
+seed 20281502: won 1000 of 1000, moves to win 964.6, boards per move 24523, 490s
+seed 20281503: won 1000 of 1000, moves to win 963.6, boards per move 24445, 528s
+seed 20281504: won 1000 of 1000, moves to win 964.4, boards per move 24452, 471s
+seed 20281505: won 1000 of 1000, moves to win 964.4, boards per move 24430, 495s
+seed 20281506: won 1000 of 1000, moves to win 963.1, boards per move 24491, 434s
+seed 20281507: won 1000 of 1000, moves to win 964.2, boards per move 24436, 467s
+seed 20281508: won 1000 of 1000, moves to win 963.4, boards per move 24486, 473s
+LOSS seed 20281509 game 826 top 512 after 469 moves
+seed 20281509: won 999 of 1000, moves to win 964.4, boards per move 24522, 499s

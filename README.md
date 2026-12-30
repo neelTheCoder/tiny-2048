@@ -21,7 +21,7 @@ The code and the seeds were [committed](https://github.com/neelTheCoder/tiny-204
 
 **It can lose.** One game in the second run got stuck at 512 after 469 moves. Replayed in Python, this version picks the same move on all 469 boards, so it loses that game too. Every board is in [results/lost_game.txt](results/lost_game.txt). Over both runs that is 99.995%, and the real win rate is very likely (95%) between 99.97% and 99.999%.
 
-It's the smallest solver I could find that wins like this, which isn't the same as a world record. [SURVEY.md](SURVEY.md) lists what already existed and where I couldn't look. If you can beat it, please do.
+When this was published, it was the smallest solver I could find that wins like this, which isn't the same as a world record. The 336-byte rewrite is now one byte smaller. [SURVEY.md](SURVEY.md) lists what already existed and where I couldn't look. If you can beat it, please do.
 
 ## All the players
 
